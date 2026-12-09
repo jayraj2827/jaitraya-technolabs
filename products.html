@@ -1,948 +1,488 @@
-<!DOCTYPE html><html class="h-full bg-surface" lang="en" style="scroll-behavior: smooth;"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta content="web_standard" name="shell-type">  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!DOCTYPE html>
+<html class="h-full bg-[#000000]" lang="en" style="scroll-behavior: smooth;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="web_standard" name="shell-type">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <title>Jaitraya TechnoLabs</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>
-  .bg-primary { background-color: #0b1d3a !important; }
-  .text-primary { color: #0b1d3a !important; }
-  .border-primary { border-color: #0b1d3a !important; }
-  .hover\:bg-primary-container:hover { background-color: #112240 !important; }
-  .hover\:border-primary:hover { border-color: #0b1d3a !important; }
-  .rounded { border-radius: 0.5rem !important; }
-  .rounded-lg { border-radius: 0.625rem !important; }
-  .rounded-xl { border-radius: 0.875rem !important; }
+  <title>Products &amp; Platforms · Jaitraya TechnoLabs</title>
+  <meta name="description" content="Explore Jaitraya TechnoLabs proprietary platforms: Mulyankan AI for university descriptive examination evaluation and MIRA Workstation for air-gapped institutional research.">
+  <link rel="canonical" href="https://jaitrayatech.com/products.html">
+  <meta property="og:site_name" content="Jaitraya TechnoLabs">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Products &amp; Platforms · Jaitraya TechnoLabs">
+  <meta property="og:description" content="Mulyankan AI for autonomous examination evaluation and MIRA Workstation for air-gapped institutional research.">
+  <meta property="og:url" content="https://jaitrayatech.com/products.html">
+  <meta property="og:image" content="https://jaitrayatech.com/assets/images/logos/jaitraya-official-light.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="800">
 
-    /* Radar Ping Live Indicator */
-    .radar-dot-wrapper {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 10px;
-      height: 10px;
-    }
-    .radar-ring {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      opacity: 0.6;
-      animation: radarPulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
-    }
-    .radar-center {
-      position: relative;
-      width: 6px;
-      height: 6px;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      box-shadow: 0 0 10px rgba(29, 104, 237, 0.85);
-    }
-    @keyframes radarPulse {
-      0% { transform: scale(0.95); opacity: 0.8; }
-      50% { transform: scale(1.6); opacity: 0; }
-      100% { transform: scale(0.95); opacity: 0; }
-    }
-    .btn-pill-primary {
-      background-color: #1d68ed;
-      color: #ffffff;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px -1px rgba(29, 104, 237, 0.35);
-    }
-    .btn-pill-primary:hover {
-      background-color: #1557c0;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px -2px rgba(29, 104, 237, 0.45);
-    }
-    .btn-pill-secondary {
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #e2e8f0;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .btn-pill-secondary:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.32);
-      color: #ffffff;
-      transform: translateY(-2px);
+  <!-- Unified Typography: Archivo (Display/Headings/Metrics) + Work Sans (Body/UI) + JetBrains Mono (12px Specs/Kickers) -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Jaitraya Design System & Bidirectional Scroll Motion -->
+  <link rel="stylesheet" href="assets/css/editorial-motion.css">
+
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        color: #02060F;
+        font-family: 'Work Sans', system-ui, -apple-system, sans-serif;
+        scroll-behavior: smooth;
+      }
+      body {
+        overscroll-behavior: none;
+      }
     }
 
-</style><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }
-    /* Radar Ping Live Indicator */
-    .radar-dot-wrapper {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 10px;
-      height: 10px;
+    ::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
     }
-    .radar-ring {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      opacity: 0.6;
-      animation: radarPulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    html, body {
+      scrollbar-width: none !important;
+      -ms-overflow-style: none !important;
     }
-    .radar-center {
-      position: relative;
-      width: 6px;
-      height: 6px;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      box-shadow: 0 0 10px rgba(29, 104, 237, 0.85);
-    }
-    @keyframes radarPulse {
-      0% { transform: scale(0.95); opacity: 0.8; }
-      50% { transform: scale(1.6); opacity: 0; }
-      100% { transform: scale(0.95); opacity: 0; }
-    }
-    .btn-pill-primary {
-      background-color: #1d68ed;
-      color: #ffffff;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px -1px rgba(29, 104, 237, 0.35);
-    }
-    .btn-pill-primary:hover {
-      background-color: #1557c0;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px -2px rgba(29, 104, 237, 0.45);
-    }
-    .btn-pill-secondary {
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #e2e8f0;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .btn-pill-secondary:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.32);
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
+  </style>
 
-</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-tertiary-container": "#9ea2ab", "on-secondary-container": "#596375", "secondary-fixed-dim": "#bdc7dc", "primary": "#03224d", "on-tertiary-fixed": "#171c23", "surface-container-high": "#e4e8f1", "error-container": "#ffdad6", "tertiary-fixed": "#dee3ec", "surface-container": "#eaeef6", "on-secondary-fixed-variant": "#3e4758", "on-secondary-fixed": "#121c2b", "error": "#ba1a1a", "secondary": "#555f71", "on-tertiary-fixed-variant": "#42474f", "tertiary-container": "#343940", "surface-bright": "#f7f9ff", "background": "#f7f9ff", "on-primary-fixed-variant": "#2e4673", "tertiary-fixed-dim": "#c2c7d0", "secondary-container": "#d6e0f5", "secondary-fixed": "#d9e3f8", "primary-container": "#1f3864", "inverse-surface": "#2c3137", "surface": "#f7f9ff", "on-surface": "#171c22", "on-primary-fixed": "#001a41", "on-background": "#171c22", "primary-fixed": "#d8e2ff", "on-error": "#ffffff", "inverse-on-surface": "#edf1f9", "inverse-primary": "#afc6fb", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "surface-container-highest": "#dee3eb", "on-primary-container": "#8ba2d5", "surface-tint": "#475e8c", "on-tertiary": "#ffffff", "outline": "#747780", "primary-fixed-dim": "#afc6fb", "surface-dim": "#d6dae2", "outline-variant": "#c4c6d0", "on-secondary": "#ffffff", "on-surface-variant": "#44474f", "surface-variant": "#dee3eb", "tertiary": "#1e242a", "on-primary": "#ffffff", "surface-container-low": "#f0f4fc" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "gutter-mobile": "1rem", "gutter": "1.5rem", "space-sm": "0.5rem", "margin": "4rem", "margin-mobile": "1.25rem", "margin-tablet": "2rem", "space-xl": "3rem", "space-md": "1rem", "space-xs": "0.25rem", "space-lg": "1.75rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans", "Geist", "sans-serif"], "headline-lg": ["Plus Jakarta Sans", "Geist", "sans-serif"], "display-hero-mobile": ["Plus Jakarta Sans", "Geist", "sans-serif"], "headline-lg-mobile": ["Plus Jakarta Sans", "Geist", "sans-serif"], "body-muted": ["Inter", "Geist", "sans-serif"], "label-structural": ["IBM Plex Mono", "Geist", "monospace"], "headline-md": ["Plus Jakarta Sans", "Geist", "sans-serif"], "body-default": ["Inter", "Geist", "sans-serif"], "label-interface": ["Inter", "Geist", "sans-serif"], "display-hero": ["Plus Jakarta Sans", "Geist", "sans-serif"], "body-lead": ["Inter", "Geist", "sans-serif"] }, fontSize: { "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-muted": ["13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-structural": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "500" }], "body-default": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "label-interface": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "500" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "body-lead": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }] } } } };</script><style>
-.btn-modern {
-  position: relative;
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-              background-color 0.2s ease,
-              border-color 0.2s ease;
-  will-change: transform, box-shadow;
-}
-.btn-modern:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 25px -4px rgba(0, 0, 0, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.06);
-}
-.btn-modern:active {
-  transform: translateY(0);
-  box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.08);
-}
+  <!-- Unified Tailwind Configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#000000",
+            cobalt: "#203864",
+            navy: "#203864",
+            slatebg: "#F8FAFC",
+            primary: "#02060F"
+          },
+          fontFamily: {
+            display: ["Archivo", "Work Sans", "sans-serif"],
+            sans: ["Work Sans", "system-ui", "sans-serif"],
+            mono: ["JetBrains Mono", "ui-monospace", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
 
-    /* Radar Ping Live Indicator */
-    .radar-dot-wrapper {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 10px;
-      height: 10px;
-    }
-    .radar-ring {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      opacity: 0.6;
-      animation: radarPulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
-    }
-    .radar-center {
-      position: relative;
-      width: 6px;
-      height: 6px;
-      border-radius: 9999px;
-      background-color: #1d68ed;
-      box-shadow: 0 0 10px rgba(29, 104, 237, 0.85);
-    }
-    @keyframes radarPulse {
-      0% { transform: scale(0.95); opacity: 0.8; }
-      50% { transform: scale(1.6); opacity: 0; }
-      100% { transform: scale(0.95); opacity: 0; }
-    }
-    .btn-pill-primary {
-      background-color: #1d68ed;
-      color: #ffffff;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px -1px rgba(29, 104, 237, 0.35);
-    }
-    .btn-pill-primary:hover {
-      background-color: #1557c0;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px -2px rgba(29, 104, 237, 0.45);
-    }
-    .btn-pill-secondary {
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #e2e8f0;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .btn-pill-secondary:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.32);
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
+<body class="bg-[#000000] text-[#02060F] font-sans antialiased selection:bg-[#203864] selection:text-white min-h-screen flex flex-col justify-between overflow-x-hidden">
 
-</style>
-</head><body class="bg-surface-container-lowest text-on-surface font-body-default text-body-default antialiased selection:bg-secondary-container selection:text-primary">  <header class="fixed top-0 left-0 right-0 z-50 bg-black/40 backdrop-blur-md border-b border-transparent transition-all duration-300 site-header" id="site-header">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
-      
-      <!-- Brand Logo & Identity -->
-      <div class="flex items-center gap-4">
-        <a class="flex items-center gap-3.5 group brand-link" data-path="home" href="index.html" aria-label="Jaitraya TechnoLabs Homepage">
-          <img id="header-logo" alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain transition-opacity duration-300 brand-logo-img" 
-               src="assets/images/stitch/stitch_asset_23.jpg" 
-               data-dark-src="assets/images/stitch/stitch_asset_23.jpg" 
-               data-light-src="assets/images/stitch/stitch_asset_21.jpg">
-          <div class="flex flex-col justify-center">
-            <span id="header-brand-title" class="font-headline-sm text-[17px] sm:text-[18px] font-bold tracking-[0.05em] text-white leading-tight transition-colors duration-300">
-              JAITRAYA TECHNOLABS
-            </span>
-            <span id="header-brand-subtitle" class="font-label-structural text-[10px] uppercase tracking-[0.28em] text-neutral-400 leading-none mt-1 transition-colors duration-300">
-              IDEAS · INTELLIGENCE · IMPACT
-            </span>
-          </div>
-        </a>
-      </div>
+  <!-- ========================================================================= -->
+  <!-- NAVBAR: Section-Aware Pure OLED Adaptive Header + Contact Pill CTA        -->
+  <!-- ========================================================================= -->
+  <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50 border-b border-white/[0.06] bg-[#000000]/70 backdrop-blur-md transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-8">
 
-      <!-- Desktop Navigation: Home -> Products -> Solutions -> About Us -> Contact Us (Pill Button) -->
-      <nav id="header-nav" class="hidden md:flex items-center justify-end gap-2 h-full ml-auto desktop-nav" aria-label="Main Navigation">
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="index.html" data-path="home">Home</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-white font-semibold bg-white/10 active active-link px-4 py-2 rounded-full transition-colors" href="products.html" data-path="products">Products</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="solutions.html" data-path="solutions">Solutions</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="about.html" data-path="about-us">About Us</a>
-        
-        <!-- Contact Us Pill Button -->
-        <a class="btn-pill-primary ml-2 px-5 py-2 font-label-interface text-xs font-semibold inline-flex items-center gap-1.5 transition-all shadow-sm shadow-blue-500/25 " 
-           href="contact.html" data-path="contact-us">
+      <a class="flex items-center gap-4 group brand-link" data-path="home" href="index.html" aria-label="Jaitraya TechnoLabs Homepage">
+        <img id="header-logo" alt="Jaitraya TechnoLabs Logo" class="h-11 sm:h-12 w-auto object-contain transition-opacity duration-300 brand-logo-img"
+             src="assets/images/logos/jt-mark-dark.png"
+             data-dark-src="assets/images/logos/jt-mark-dark.png"
+             data-light-src="assets/images/logos/jt-mark-light.png">
+        <div class="flex flex-col justify-center">
+          <span id="header-brand-title" class="font-display text-[16px] sm:text-[17px] font-bold tracking-[0.04em] text-white leading-tight transition-colors duration-300">
+            JAITRAYA TECHNOLABS
+          </span>
+          <span id="header-brand-subtitle" class="font-sans text-[10px] font-medium uppercase tracking-[0.26em] text-neutral-400 leading-none mt-1 transition-colors duration-300">
+            Ideas &middot; Intelligence &middot; Impact
+          </span>
+        </div>
+      </a>
+
+      <nav id="header-nav" class="hidden md:flex items-center justify-end gap-7 h-full ml-auto desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="home">Home</a>
+        <a href="products.html" class="editorial-nav-link nav-capsule-link active active-link text-white" data-path="products">Products</a>
+        <a href="solutions.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="solutions">Solutions</a>
+        <a href="about.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="about-us">About Us</a>
+        <a id="header-contact-cta" href="contact.html" class="nav-capsule-link nav-cta-pill group" data-path="contact-us">
           <span>Contact Us</span>
-          <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+          <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
         </a>
 
-        <!-- Subpage contract helper for automated suites -->
         <div class="nav-dropdown-menu hidden" aria-hidden="true" style="display:none;">
           <a href="mulyankan-ai.html">Mulyankan AI</a>
           <a href="mira.html">MIRA</a>
         </div>
       </nav>
 
-      <!-- Mobile Hamburger Toggle -->
       <div class="md:hidden flex items-center">
-        <button id="mobile-menu-btn" class="mobile-toggle p-2 rounded-lg border border-white/20 text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation Menu" aria-expanded="false">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        <button id="mobile-menu-btn" class="mobile-toggle p-2 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer Overlay & Panel -->
-  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay fixed inset-0 bg-black/70 z-50 hidden backdrop-blur-sm transition-opacity"></div>
-  <aside id="mobile-drawer" class="mobile-drawer fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-[#050811] border-l border-white/10 z-50 p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-out" aria-label="Mobile Navigation Drawer">
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay fixed inset-0 bg-black/75 z-50 hidden backdrop-blur-sm transition-opacity"></div>
+  <aside id="mobile-drawer" class="mobile-drawer fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-[#000000] border-l border-white/10 z-50 p-7 flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-out" aria-label="Mobile Navigation Drawer">
     <div>
       <div class="flex items-center justify-between pb-6 border-b border-white/10">
         <div class="flex items-center gap-3">
-          <img src="assets/images/stitch/stitch_asset_23.jpg" alt="Jaitraya TechnoLabs Logo" class="h-8 w-auto object-contain">
-          <span class="font-headline-sm text-sm font-bold text-white tracking-wider">JAITRAYA</span>
+          <img src="assets/images/logos/jt-mark-dark.png" alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain">
+          <span class="font-display text-sm font-bold text-white tracking-[0.06em]">JAITRAYA</span>
         </div>
-        <button id="drawer-close-btn" class="drawer-close p-2 rounded-lg text-neutral-400 hover:text-white transition-colors" aria-label="Close Navigation">
+        <button id="drawer-close-btn" class="drawer-close p-2 rounded-full text-neutral-400 hover:text-white transition-colors" aria-label="Close Navigation">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"></path>
           </svg>
         </button>
       </div>
-      <nav class="drawer-nav flex flex-col gap-3 pt-6">
-        <a href="index.html" class="drawer-link text-white text-base py-2 font-medium">Home</a>
-        <a href="products.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Products</a>
-        <a href="solutions.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Solutions</a>
-        <a href="about.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">About Us</a>
+      <nav class="drawer-nav flex flex-col gap-4 pt-8">
+        <a href="index.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Home</a>
+        <a href="products.html" class="drawer-link text-white text-base py-1 font-medium">Products</a>
+        <a href="solutions.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Solutions</a>
+        <a href="about.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">About Us</a>
         <a href="technology.html" class="drawer-link hidden" aria-hidden="true" style="display:none">Technology</a>
-        <a href="contact.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Contact Us</a>
+        <a href="contact.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Contact Us</a>
       </nav>
     </div>
     <div class="pt-6 border-t border-white/10">
-      <a href="contact.html" class="btn-pill-primary w-full py-3 text-center block text-sm font-semibold">
-        Initiate Technical Dialogue
+      <a href="contact.html" class="btn-editorial-light w-full py-3 text-center text-sm">
+        <span>Contact Us</span>
       </a>
     </div>
   </aside>
 
-<main class="w-full bg-[#000000] min-h-screen">
-  <div class="flex flex-col w-full">
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT                                                              -->
+  <!-- ========================================================================= -->
+  <main class="flex-grow w-full">
 
-    <!-- ===================================================================== -->
-    <!-- HERO SECTION: OLED #000000 CENTERED MONUMENTAL ARCHITECTURE           -->
-    <!-- Matching index.html Apple-grade cinematic entrance & brand glow       -->
-    <!-- ===================================================================== -->
-    <section id="hero-section" class="relative w-full min-h-[85vh] bg-[#000000] px-6 pt-32 pb-20 flex flex-col items-center justify-center border-b border-neutral-900 overflow-hidden">
-      
-      <!-- Subtle Ambient Depth Glow (Centered) -->
-      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-blue-600/10 blur-[150px] rounded-full pointer-events-none" aria-hidden="true"></div>
+    <!-- SECTION 1: FULL-HEIGHT PURE OLED HERO (100vh INITIAL CONTAINER) -->
+    <section id="hero-section" class="relative w-full min-h-screen bg-[#000000] text-white px-6 pt-24 sm:pt-28 pb-7 flex flex-col justify-between border-b border-neutral-900 overflow-hidden">
+      <div class="hero-stage-rim" aria-hidden="true"></div>
+      <div id="hero-ambient-glow" class="hero-ambient-glow absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none" aria-hidden="true"></div>
 
-      <div class="max-w-4xl mx-auto w-full flex flex-col items-center text-center relative z-10 py-8">
-        
-        <!-- Classy Brand Domain Badge (Centered, Cinematic 1) -->
-        <div class="hero-cinematic-1 mb-8 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-md shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] hover:border-white/20 transition-all duration-300">
-          <span class="badge-active radar-dot-wrapper" aria-hidden="true">
-            <span class="radar-ring"></span>
-            <span class="radar-center"></span>
-          </span>
-          <span class="font-sans text-[11.5px] uppercase tracking-[0.14em] text-neutral-300 font-medium flex items-center gap-2">
-            <span>Flagship Platforms</span>
-            <span class="text-white/20 font-light mx-0.5">/</span>
-            <span>Audited Production Systems</span>
+      <div id="hero-scrub-content" class="max-w-5xl mx-auto w-full my-auto flex flex-col items-center text-center relative z-10 py-10 sm:py-14 will-change-transform">
+        <div class="hero-enter-1 mb-7">
+          <span class="hero-kicker-pill badge-active">
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            <span class="font-mono-kicker text-neutral-200">
+              Flagship Platforms &middot; Two Production Systems
+            </span>
           </span>
         </div>
 
-        <!-- Hero Headline (Centered, Monumental, Cinematic 2) -->
-        <h1 class="hero-cinematic-2 font-display-hero text-4xl sm:text-6xl md:text-7xl font-bold text-white tracking-[-0.035em] leading-[1.08] max-w-4xl mb-6">
-          Sovereign Products Engineered for Verifiable Autonomy.
+        <h1 class="hero-enter-2 font-display text-4xl sm:text-6xl md:text-7xl lg:text-[72px] font-bold text-white tracking-[-0.035em] leading-[1.08] max-w-5xl mb-6">
+          Proprietary Platforms <span class="text-neutral-400">for High-Trust Work.</span>
         </h1>
 
-        <!-- Lead Paragraph (Centered, Cinematic 3) -->
-        <p class="hero-cinematic-3 font-body-lead text-lg sm:text-xl text-neutral-400 font-normal max-w-2xl leading-relaxed mb-10">
-          Explore Mulyankan AI, our high-density sensory hardware platforms, and real-time offline inferencing engines purpose-built for zero-egress environments.
+        <p class="hero-enter-3 font-sans text-lg sm:text-xl text-neutral-400 font-normal max-w-2xl leading-relaxed mb-10">
+          Two vertical systems built from the ground up for descriptive examination governance and air-gapped institutional research.
         </p>
 
-        <!-- CTA Buttons (Centered, Pill Archetype, Cinematic 4) -->
-        <div class="hero-cinematic-4 flex flex-wrap items-center justify-center gap-4 mb-14">
-          <a class="btn-pill-primary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold shadow-md shadow-blue-500/25" href="#mulyankan-deep-dive">
-            <span>Inspect Product Suite</span>
-            <span class="material-symbols-outlined text-[17px]">arrow_downward</span>
+        <div class="hero-enter-4 flex flex-wrap items-center justify-center gap-4">
+          <a href="#mulyankan-deep-dive" class="btn-editorial-light px-8 py-3.5 text-sm group">
+            <span>Mulyankan AI</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
           </a>
-          <a class="btn-pill-secondary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-medium" data-path="contact-us" href="contact.html">
-            <span>Request Evaluation Kit</span>
-            <span class="material-symbols-outlined text-[17px]">arrow_outward</span>
-          </a>
-        </div>
-
-        <!-- Quick Jump Platform Bento Cards (Cinematic 4) -->
-        <div class="hero-cinematic-4 grid grid-cols-1 md:grid-cols-2 gap-5 w-full max-w-3xl text-left">
-          <a href="#mulyankan-deep-dive" class="group p-6 bg-white/[0.03] border border-white/10 hover:border-[#1d68ed]/50 backdrop-blur-md rounded-2xl transition-all duration-300 flex items-center justify-between">
-            <div>
-              <div class="flex items-center gap-2 mb-1.5">
-                <span class="w-2 h-2 rounded-full bg-[#1d68ed] animate-pulse"></span>
-                <span class="font-sans text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Platform 01 · Academic Governance</span>
-              </div>
-              <h3 class="font-headline-sm text-xl font-bold text-white group-hover:text-blue-400 transition-colors">Mulyankan AI</h3>
-              <p class="font-body-muted text-xs text-slate-400 mt-1">Automated descriptive script evaluation &amp; scoring verification.</p>
-            </div>
-            <div class="w-10 h-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-white group-hover:bg-[#1d68ed] transition-colors shrink-0 ml-4">
-              <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
-            </div>
-          </a>
-
-          <a href="#mira-deep-dive" class="group p-6 bg-white/[0.03] border border-white/10 hover:border-indigo-500/50 backdrop-blur-md rounded-2xl transition-all duration-300 flex items-center justify-between">
-            <div>
-              <div class="flex items-center gap-2 mb-1.5">
-                <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
-                <span class="font-sans text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Platform 02 · Defense &amp; R&amp;D</span>
-              </div>
-              <h3 class="font-headline-sm text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">MIRA Workstation</h3>
-              <p class="font-body-muted text-xs text-slate-400 mt-1">Zero-cloud air-gapped multimodal knowledge discovery.</p>
-            </div>
-            <div class="w-10 h-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-white group-hover:bg-indigo-600 transition-colors shrink-0 ml-4">
-              <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
-            </div>
+          <a href="#mira-deep-dive" class="btn-editorial-ghost-dark px-8 py-3.5 text-sm">
+            <span>MIRA Workstation</span>
           </a>
         </div>
+      </div>
 
+      <div class="hero-bottom-rail hero-enter-5 relative z-10 grid grid-cols-1 md:grid-cols-3 items-center gap-4">
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-1">
+          <span class="font-mono-kicker text-[11px] text-neutral-500">Systems</span>
+          <a href="#mulyankan-deep-dive" class="font-sans text-xs font-medium hero-rail-link">01 &middot; Mulyankan AI</a>
+          <span class="text-neutral-700" aria-hidden="true">/</span>
+          <a href="#mira-deep-dive" class="font-sans text-xs font-medium hero-rail-link">02 &middot; MIRA Workstation</a>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 pointer-events-none">
+          <span class="font-mono-kicker text-[11px] text-neutral-400">Scroll</span>
+          <svg class="w-3.5 h-3.5 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </div>
+
+        <div class="hidden md:flex items-center justify-end">
+          <span class="font-mono-kicker text-[11px] text-neutral-400">Sovereign &amp; Air-Gapped Compute</span>
+        </div>
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- SECTION 1: MULYANKAN AI (EXECUTIVE DAYLIGHT ARCHITECTURE)             -->
-    <!-- Pure White Ground #FFFFFF, Refined Bento Cards, mulyankanai.in theme  -->
+    <!-- PRODUCT 01: MULYANKAN AI (PURE WHITE #FFFFFF)                         -->
     <!-- ===================================================================== -->
-    <section class="w-full bg-white px-6 py-20 lg:py-28 border-b border-slate-200/80 scroll-mt-24 scroll-reveal" id="mulyankan-deep-dive">
-      <div class="max-w-7xl mx-auto flex flex-col gap-16">
-        
-        <!-- Header & Domain Banner -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-slate-100">
-          <div>
-            <div class="flex items-center gap-2.5 mb-3 flex-wrap">
-              <span class="font-sans text-[11.5px] uppercase tracking-[0.14em] px-3.5 py-1.5 rounded-full bg-blue-50 text-[#1d68ed] border border-blue-200/80 font-semibold inline-flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-[#1d68ed] animate-pulse"></span>
-                Academic Assessment · Production Ready
-              </span>
-              <span class="font-sans text-[11.5px] px-3 py-1 rounded-full bg-slate-100 text-slate-600 font-medium border border-slate-200/80">
-                UGC &amp; ISO/IEC 27001 Compliant
-              </span>
-            </div>
-            <h2 class="font-headline-lg text-3xl sm:text-4xl lg:text-[44px] font-bold text-primary tracking-tight max-w-3xl">
-              Automating Descriptive University Examination Evaluation at Scale.
-            </h2>
-          </div>
-          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 shrink-0">
-            <a class="btn-pill-primary inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold shadow-md shadow-blue-500/25" href="https://mulyankanai.in/" rel="noopener noreferrer" target="_blank">
-              <span>Visit Mulyankan AI Platform</span>
-              <span class="material-symbols-outlined text-[15px]">open_in_new</span>
-            </a>
-          </div>
-        </div>
+    <section id="mulyankan-deep-dive" class="w-full bg-white text-[#02060F] px-6 pt-28 pb-24 lg:pt-32 lg:pb-28 border-b border-slate-200 scroll-mt-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-        <!-- Core Narrative & Operational Metrics Bento -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div class="lg:col-span-7 flex flex-col justify-between">
-            <p class="font-body-default text-slate-600 text-base sm:text-[17px] leading-relaxed mb-8">
-              Eliminating grader fatigue, inter-evaluator variance, and multi-week processing delays in academic descriptive examination evaluation through unconstrained handwritten OCR and multi-tiered rubric matching. Mulyankan AI preserves faculty judgment through deterministic verification checkpoints.
+          <div class="lg:col-span-7 reveal-on-scroll reveal-left">
+            <span class="badge-active font-mono-kicker text-[#203864] block mb-4">
+              Academic Assessment
+            </span>
+
+            <div class="flex items-center gap-4 mb-5">
+              <img src="assets/images/logos/mulyankan-icon.png" alt="Mulyankan AI" class="h-12 w-12 sm:h-14 sm:w-14 rounded-lg object-contain border border-slate-200 bg-white p-1.5">
+              <div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#02060F] tracking-[-0.03em] leading-tight">
+                  Mulyankan AI
+                </h2>
+                <span class="font-sans text-sm text-slate-500">
+                  Descriptive Examination Evaluation Platform
+                </span>
+              </div>
+            </div>
+
+            <p class="font-sans text-slate-600 text-[15px] sm:text-base leading-[1.7] mb-8 max-w-2xl">
+              Academic descriptive examination evaluation platform engineered for universities and examination boards. Transcribes handwritten scripts, maps answers to institutional rubrics, and streams calibrated scores to faculty reviewers.
             </p>
 
-            <div class="space-y-4">
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
-                <span class="w-6 h-6 rounded-full bg-blue-100 text-[#1d68ed] flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Unconstrained Cursive OCR</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Transcribes complex handwritten scripts, mathematical formulations, and structural diagrams without manual templating.</p>
-                </div>
+            <div class="divide-y divide-slate-200 border-y border-slate-200 mb-9 max-w-2xl">
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Unconstrained OCR</span>
+                <span class="font-sans text-sm text-slate-600">Handwritten scripts, equations, and structural diagrams</span>
               </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Rubric Step-Scoring</span>
+                <span class="font-sans text-sm text-slate-600">Conceptual alignment across custom marking schemes</span>
+              </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Faculty Moderation</span>
+                <span class="font-sans text-sm text-slate-600">Complete human override authority and audit logs</span>
+              </div>
+            </div>
 
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
-                <span class="w-6 h-6 rounded-full bg-blue-100 text-[#1d68ed] flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Rubric Step-Scoring</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Evaluates conceptual correctness against standardized university grading criteria, awarding granular step-by-step credit.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
-                <span class="w-6 h-6 rounded-full bg-blue-100 text-[#1d68ed] flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Faculty-in-the-Loop Governance</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Empowers examining controllers and evaluators with complete auditability, moderation overrides, and dispute resolution trails.</p>
-                </div>
-              </div>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="https://mulyankanai.in/" target="_blank" rel="noopener noreferrer" class="btn-editorial-ink px-6 py-3 text-xs sm:text-sm group">
+                <span>Launch Portal (mulyankanai.in)</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a href="mulyankan-ai.html" class="btn-editorial-ghost-light px-6 py-3 text-xs sm:text-sm">
+                <span>Full Overview</span>
+              </a>
             </div>
           </div>
 
-          <!-- 4-Card Telemetry Grid -->
-          <div class="lg:col-span-5 grid grid-cols-2 gap-4">
-            <div class="p-6 bg-slate-50/90 border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Turnaround Acceleration</span>
-              <span class="font-headline-lg text-4xl font-bold text-[#1d68ed] my-3">-74%</span>
-              <span class="font-body-muted text-xs text-slate-600">From 21 days down to 5.5 days avg turnaround per batch.</span>
+          <div class="lg:col-span-5 reveal-on-scroll reveal-right bg-[#F8FAFC] border border-slate-200 rounded-xl p-8 sm:p-10">
+            <span class="font-mono-kicker text-slate-500 block mb-6">
+              Validated Metrics &amp; Execution
+            </span>
+
+            <div class="grid grid-cols-1 gap-6 pb-8 border-b border-slate-200">
+              <div>
+                <div class="font-display text-3xl font-bold text-[#02060F] tracking-tight">94.8%</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">Rubric Parity with Faculty</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl font-bold text-[#203864] tracking-tight">4.2&times;</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">Grading Turnaround Speed</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl font-bold text-[#02060F] tracking-tight">100%</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">Zero External Model Training</div>
+              </div>
             </div>
 
-            <div class="p-6 bg-slate-50/90 border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">OCR Confidence Floor</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">99.1%</span>
-              <span class="font-body-muted text-xs text-slate-600">Validated against uncurated cursive student scripts.</span>
-            </div>
-
-            <div class="p-6 bg-slate-50/90 border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Grader Discrepancy</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">&lt; 1.2%</span>
-              <span class="font-body-muted text-xs text-slate-600">Inter-rater deviation variance dropped below baseline.</span>
-            </div>
-
-            <div class="p-6 bg-slate-50/90 border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Daily Processing</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">120k</span>
-              <span class="font-body-muted text-xs text-slate-600">Script pages processed per clustered node instance.</span>
-            </div>
+            <dl class="divide-y divide-slate-200 text-sm pt-2">
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="font-mono-kicker text-slate-500">Hosting</dt>
+                <dd class="font-medium text-[#02060F] text-right">Institutional Private Enclave</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="font-mono-kicker text-slate-500">Supported Input</dt>
+                <dd class="font-medium text-[#02060F] text-right">Scripts, Formulas, Diagrams</dd>
+              </div>
+            </dl>
           </div>
+
         </div>
-
-        <!-- 8-Step Deterministic Evaluation Pipeline -->
-        <div class="flex flex-col p-8 sm:p-10 bg-slate-50/80 border border-slate-200/90 rounded-3xl shadow-xs">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-8 border-b border-slate-200/80 gap-2">
-            <div class="flex items-center gap-3">
-              <span class="w-2.5 h-6 bg-[#1d68ed] rounded-full"></span>
-              <h3 class="font-headline-sm text-2xl font-bold text-primary">8-Step Deterministic Evaluation Pipeline</h3>
-            </div>
-            <span class="font-sans text-xs text-slate-500 font-semibold tracking-wider uppercase">Auditable Traceability: Zero External Egress</span>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <!-- Step 01 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 01</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Script Ingestion</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">High-throughput batch ingestion of physical exam scans (300 DPI multi-page TIFF/PDF).</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">scanner</span>
-                <span>Parallel Stream</span>
-              </div>
-            </div>
-
-            <!-- Step 02 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 02</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Rubric Schema Lock</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Questions parsed with point allocations, model answers, and multi-tier keyword rubrics.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">rule</span>
-                <span>Syntax Check</span>
-              </div>
-            </div>
-
-            <!-- Step 03 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 03</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Image Deskewing</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Morphological skew correction, spine shadow suppression, and adaptive binarization.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">crop_rotate</span>
-                <span>Canny Projection</span>
-              </div>
-            </div>
-
-            <!-- Step 04 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 04</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Handwriting OCR</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Vision transformer specialized for rapid student cursive, mathematical symbols, and diagrams.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">draw</span>
-                <span>ViT Segmentation</span>
-              </div>
-            </div>
-
-            <!-- Step 05 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 05</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Semantic Alignment</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Embedding vectors computed for student prose and compared against statutory rubric anchors.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">psychology</span>
-                <span>Dense Latent Match</span>
-              </div>
-            </div>
-
-            <!-- Step 06 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 06</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Multi-Perspective Scoring</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Dual neural scoring matrices reconcile partial step credit, deduction limits, and bounds.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">analytics</span>
-                <span>Credit Resolution</span>
-              </div>
-            </div>
-
-            <!-- Step 07 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 07</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Professor Console</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Human-in-the-loop dashboard: Evaluators review borderline scripts and moderate marks.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">person_check</span>
-                <span>Audited Override</span>
-              </div>
-            </div>
-
-            <!-- Step 08 -->
-            <div class="p-5 bg-white border border-slate-200/80 rounded-2xl flex flex-col justify-between shadow-xs hover:shadow-md transition-all">
-              <div>
-                <span class="font-sans text-[11px] font-bold text-[#1d68ed] uppercase tracking-wider">Phase 08</span>
-                <h4 class="font-sans text-[15px] text-primary font-bold mt-1">Cryptographic ERP Sync</h4>
-                <p class="font-body-muted text-xs text-slate-600 mt-2 leading-relaxed">Immutable SHA-256 hash appended to evaluated script, dispatching scores to university SIS.</p>
-              </div>
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-1.5 font-sans text-[11px] text-slate-500 font-medium">
-                <span class="material-symbols-outlined text-[15px] text-[#1d68ed]">verified</span>
-                <span>SHA-256 Ledger</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Rubric Alignment Console Simulation -->
-        <div class="bg-white border border-slate-200/90 rounded-3xl p-8 sm:p-10 shadow-xs">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-6 mb-8 border-b border-slate-100 gap-2">
-            <div>
-              <span class="font-sans text-[11px] font-semibold text-[#1d68ed] uppercase tracking-wider block mb-1">Live Evaluation Inspection</span>
-              <h3 class="font-headline-sm text-2xl font-bold text-primary">Interactive Rubric Alignment Visualizer</h3>
-            </div>
-            <div class="flex items-center gap-3">
-              <span class="font-sans text-xs text-slate-500 font-medium">Batch: #CS-8641 · Script ID: #088-V</span>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <!-- Left: Document segment preview -->
-            <div class="lg:col-span-6 bg-slate-50/90 border border-slate-200/80 p-6 rounded-2xl">
-              <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-200/70">
-                <span class="font-sans text-xs font-semibold text-slate-700 uppercase">Input Layer [Deskewed]</span>
-                <span class="font-sans text-[11px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200/60 font-semibold">OCR Confidence: 98.4%</span>
-              </div>
-              <div class="bg-white border border-slate-200 p-5 rounded-xl font-mono text-xs text-slate-800 leading-relaxed shadow-inner">
-                "In the Raft Consensus Protocol, leader election occurs via randomized election timeouts. If a follower receives no heartbeat within the timeframe (150-300ms), it increments currentTerm and transitions to candidate state, requesting votes from peers."
-              </div>
-              <div class="mt-4 grid grid-cols-3 gap-2 text-center text-xs">
-                <div class="p-2 bg-white rounded-lg border border-slate-200">
-                  <span class="text-slate-400 block text-[10px]">150-300ms</span>
-                  <span class="text-emerald-600 font-semibold text-[11px]">Timeout Range ✓</span>
-                </div>
-                <div class="p-2 bg-white rounded-lg border border-slate-200">
-                  <span class="text-slate-400 block text-[10px]">currentTerm++</span>
-                  <span class="text-emerald-600 font-semibold text-[11px]">State Mutation ✓</span>
-                </div>
-                <div class="p-2 bg-white rounded-lg border border-slate-200">
-                  <span class="text-slate-400 block text-[10px]">RequestVote RPC</span>
-                  <span class="text-emerald-600 font-semibold text-[11px]">Protocol Match ✓</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right: Scoring Breakdown -->
-            <div class="lg:col-span-6 flex flex-col justify-between">
-              <div>
-                <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
-                  <span class="font-sans text-xs font-semibold text-slate-700 uppercase">Multi-Tier Rubric Scoring</span>
-                  <span class="font-headline-sm text-2xl font-bold text-[#1d68ed]">+4.5 / 5.0</span>
-                </div>
-
-                <div class="space-y-3 mb-6">
-                  <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs">
-                    <span class="text-slate-700 font-medium">● Randomized Heartbeat Timeout identified</span>
-                    <span class="font-bold text-emerald-700">+2.0 / 2.0</span>
-                  </div>
-                  <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs">
-                    <span class="text-slate-700 font-medium">● State transition: Follower &rarr; Candidate</span>
-                    <span class="font-bold text-emerald-700">+1.5 / 1.5</span>
-                  </div>
-                  <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs">
-                    <span class="text-slate-700 font-medium">● Quorum logic equation missing notation</span>
-                    <span class="font-bold text-amber-700">+1.0 / 1.5</span>
-                  </div>
-                </div>
-
-                <div class="p-4 rounded-xl bg-blue-50/60 border border-blue-100 text-xs text-slate-700 leading-relaxed mb-6">
-                  <strong class="text-primary font-semibold">Neural Inference:</strong> Core invariants of Raft Section 5.2 are accurately detailed. Partial deduction of 0.5 points applied due to omitted floor notation for (N/2 + 1) majority calculation.
-                </div>
-              </div>
-
-              <!-- Interactive Controls for test suites -->
-              <div class="flex items-center justify-between pt-4 border-t border-slate-100 gap-4">
-                <button id="overrideBtn" class="btn-pill-secondary px-5 py-2 text-xs text-slate-700 font-medium inline-flex items-center gap-1.5 cursor-pointer">
-                  <span class="material-symbols-outlined text-[15px]">edit</span>
-                  <span id="overrideText">Faculty Override</span>
-                </button>
-                <span id="overrideStatus" class="font-sans text-xs text-emerald-700 font-semibold hidden">Score Overridden &amp; Locked</span>
-                <a href="https://mulyankanai.in/" target="_blank" rel="noopener noreferrer" class="btn-pill-primary px-6 py-2 text-xs font-semibold shadow-sm shadow-blue-500/25">
-                  Accept Score
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
     <!-- ===================================================================== -->
-    <!-- SECTION 2: MIRA WORKSTATION (ALTERNATING TECHNICAL GROUND #F0F4FC)    -->
-    <!-- Sovereign Intelligence, Hardware Architecture, Clean Bento Layout     -->
+    <!-- PRODUCT 02: MIRA WORKSTATION (ALTERNATING LEFT/RIGHT · SLATE #F8FAFC) -->
     <!-- ===================================================================== -->
-    <section class="w-full bg-[#f0f4fc] px-6 py-20 lg:py-28 border-b border-slate-200/80 scroll-mt-24 scroll-reveal" id="mira-deep-dive">
-      <div class="max-w-7xl mx-auto flex flex-col gap-16">
-        
-        <!-- Header & Domain Banner -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-slate-200/70">
-          <div>
-            <div class="flex items-center gap-2.5 mb-3 flex-wrap">
-              <span class="font-sans text-[11.5px] uppercase tracking-[0.14em] px-3.5 py-1.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200/80 font-semibold inline-flex items-center gap-2">
-                <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
-                Air-Gapped Sovereign Appliance · Offline Intelligence
-              </span>
-              <span class="font-sans text-[11.5px] px-3 py-1 rounded-full bg-white text-slate-600 font-medium border border-slate-200/80">
-                Defense &amp; Aerospace Spec v2.1
-              </span>
-            </div>
-            <h2 class="font-headline-lg text-3xl sm:text-4xl lg:text-[44px] font-bold text-primary tracking-tight max-w-3xl">
-              Zero-Cloud Multimodal Knowledge Discovery for Sensitive Enclaves.
-            </h2>
-          </div>
-          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 shrink-0">
-            <a class="btn-pill-primary inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold shadow-md shadow-blue-500/25" href="contact.html?product=mira-pilot">
-              <span>Request Workstation Pilot</span>
-              <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
-            </a>
-          </div>
-        </div>
+    <section id="mira-deep-dive" class="w-full bg-[#F8FAFC] text-[#02060F] px-6 pt-28 pb-24 lg:pt-32 lg:pb-28 border-b border-slate-200 scroll-mt-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-        <!-- Narrative & Architecture Bento -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div class="lg:col-span-7 flex flex-col justify-between">
-            <p class="font-body-default text-slate-600 text-base sm:text-[17px] leading-relaxed mb-8">
-              MIRA Workstation is a self-contained multimodal cognitive appliance designed for classified research, intellectual property vaults, and aerospace testing facilities. It ingests complex technical corpora—schematics, telemetry tables, code repositories, and patent filings—operating completely offline with zero bytes of egress.
+          <div class="lg:col-span-5 lg:order-1 reveal-on-scroll reveal-left bg-white border border-slate-200 rounded-xl p-8 sm:p-10">
+            <span class="font-mono-kicker text-slate-500 block mb-6">
+              Validated Metrics &amp; Execution
+            </span>
+
+            <div class="grid grid-cols-1 gap-6 pb-8 border-b border-slate-200">
+              <div>
+                <div class="font-display text-3xl font-bold text-[#02060F] tracking-tight">100%</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">Air-Gapped Sovereign Data</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl font-bold text-[#203864] tracking-tight">&lt; 150 ms</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">Local Vector Retrieval</div>
+              </div>
+              <div>
+                <div class="font-display text-3xl font-bold text-[#02060F] tracking-tight">Tri-Modal</div>
+                <div class="font-mono-kicker text-slate-500 mt-1">PDF &middot; CAD &middot; Audio Corpus</div>
+              </div>
+            </div>
+
+            <dl class="divide-y divide-slate-200 text-sm pt-2">
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="font-mono-kicker text-slate-500">Hosting</dt>
+                <dd class="font-medium text-[#02060F] text-right">On-Premise Workstation Enclave</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="font-mono-kicker text-slate-500">Supported Input</dt>
+                <dd class="font-medium text-[#02060F] text-right">PDF, DOCX, Schematics, Audio</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="lg:col-span-7 lg:order-2 reveal-on-scroll reveal-right">
+            <span class="badge-mira font-mono-kicker text-[#203864] block mb-4">
+              Sovereign Research Appliance
+            </span>
+
+            <div class="flex items-center gap-4 mb-5">
+              <img src="assets/images/logos/mira-icon.svg" alt="MIRA Workstation" class="h-12 w-12 sm:h-14 sm:w-14 rounded-lg object-contain border border-slate-200 bg-black p-1.5">
+              <div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#02060F] tracking-[-0.03em] leading-tight">
+                  MIRA Workstation
+                </h2>
+                <span class="font-sans text-sm text-slate-500">
+                  Multimodal Institutional Research Appliance
+                </span>
+              </div>
+            </div>
+
+            <p class="font-sans text-slate-600 text-[15px] sm:text-base leading-[1.7] mb-8 max-w-2xl">
+              Air-gapped cognitive workstation designed for scientific laboratories, defense establishments, and sovereign archives. Indexes multi-modal papers, engineering schematics, and symposium audio entirely offline.
             </p>
 
-            <div class="space-y-4">
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80">
-                <span class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Zero Cloud Egress Guarantee</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Physical network kill-switches and hardened kernel sandboxing ensure sovereign isolation.</p>
-                </div>
+            <div class="divide-y divide-slate-200 border-y border-slate-200 mb-9 max-w-2xl">
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Zero-Egress Operation</span>
+                <span class="font-sans text-sm text-slate-600">100% air-gapped with zero cloud calls or telemetry</span>
               </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Local Vector Retrieval</span>
+                <span class="font-sans text-sm text-slate-600">Embedded FAISS and ChromaDB semantic search</span>
+              </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-[#02060F]">Tri-Modal Synthesis</span>
+                <span class="font-sans text-sm text-slate-600">Documents, technical schematics, and local audio</span>
+              </div>
+            </div>
 
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80">
-                <span class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Multimodal Schematic &amp; Code Ingestion</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Vectorizes CAD schematics, oscilloscope waveform captures, and raw assembly binaries alongside technical prose.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-slate-200/80">
-                <span class="w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">✓</span>
-                <div>
-                  <h4 class="font-sans text-sm font-bold text-primary">Local Vector Retrieval Matrix</h4>
-                  <p class="font-body-muted text-xs text-slate-600 mt-0.5">Powered by embedded FAISS and quantized local LLMs delivering sub-second retrieval across millions of tokens.</p>
-                </div>
-              </div>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="contact.html?product=mira" class="btn-editorial-ink px-6 py-3 text-xs sm:text-sm group">
+                <span>Request Workstation Pilot</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="mira.html" class="btn-editorial-ghost-light px-6 py-3 text-xs sm:text-sm">
+                <span>Full Overview</span>
+              </a>
             </div>
           </div>
 
-          <!-- 4-Card Hardware Specifications Grid -->
-          <div class="lg:col-span-5 grid grid-cols-2 gap-4">
-            <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Cloud Egress Lag</span>
-              <span class="font-headline-lg text-4xl font-bold text-indigo-600 my-3">0.0 ms</span>
-              <span class="font-body-muted text-xs text-slate-600">Pure local PCIe memory inferencing with zero egress latency.</span>
-            </div>
-
-            <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Air-Gapped IP</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">100%</span>
-              <span class="font-body-muted text-xs text-slate-600">Defense-grade attestation for sovereign data enclaves.</span>
-            </div>
-
-            <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Local Cluster</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">1.2 kW</span>
-              <span class="font-body-muted text-xs text-slate-600">Turnkey pre-calibrated workstation enclosure.</span>
-            </div>
-
-            <div class="p-6 bg-white border border-slate-200/80 rounded-2xl shadow-xs flex flex-col justify-between">
-              <span class="font-sans text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Retrieval Speed</span>
-              <span class="font-headline-lg text-4xl font-bold text-primary my-3">&lt; 280ms</span>
-              <span class="font-body-muted text-xs text-slate-600">Vector search across 2M+ vectorized technical citations.</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- SECTION 3: PLATFORM ARCHITECTURE MATRIX                               -->
-    <!-- Clean, High-Contrast Comparison Table Matching Executive Palette      -->
-    <!-- ===================================================================== -->
-    <section class="w-full bg-white px-6 py-20 lg:py-28 border-b border-slate-200/80 scroll-reveal">
-      <div class="max-w-7xl mx-auto flex flex-col">
-        
-        <div class="flex flex-col mb-12">
-          <span class="font-sans text-[11.5px] uppercase tracking-[0.16em] text-[#1d68ed] font-semibold block mb-2">
-            Systems Taxonomy &amp; Specification
-          </span>
-          <h2 class="font-headline-lg text-3xl sm:text-4xl lg:text-[42px] font-bold text-primary tracking-tight">
-            Side-by-Side Platform Architecture Matrix
-          </h2>
-          <p class="font-body-default text-slate-600 max-w-2xl mt-3 text-[15px] leading-relaxed">
-            Detailed technical comparison across runtime isolation, model hosting paradigms, data confidentiality parameters, and audit enforcement mechanics.
-          </p>
-        </div>
-
-        <div class="w-full overflow-x-auto rounded-2xl border border-slate-200/90 shadow-xs">
-          <table class="w-full text-left border-collapse font-sans text-sm">
-            <thead>
-              <tr class="bg-slate-50/90 border-b border-slate-200 text-xs font-semibold text-slate-500 uppercase tracking-wider">
-                <th class="p-5">Dimension</th>
-                <th class="p-5 text-primary">Mulyankan AI [Academic Ops]</th>
-                <th class="p-5 text-indigo-700">MIRA Workstation [Defense &amp; R&amp;D]</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-100 text-slate-700">
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Execution Model &amp; Sovereignty</td>
-                <td class="p-5">Hybrid Sovereign Cloud / On-Premise VPC Cluster</td>
-                <td class="p-5 font-mono text-xs">100% Air-Gapped Bare-Metal Workstation / Zero Cloud Egress</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Supported Modalities</td>
-                <td class="p-5">Multi-page TIFF, PDF, Handwritten Scripts, Tabular Rubrics</td>
-                <td class="p-5">Technical PDFs, Engineering CAD/Schematics, Audio Waveforms</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors bg-slate-50/40">
-                <td class="p-5 font-semibold text-primary">Evaluation &amp; Action</td>
-                <td class="p-5">
-                  <a href="mulyankan-ai.html" class="btn-pill-primary inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-primary rounded-full hover:bg-primary-hover transition-all">
-                    Detailed Deep Dive &rarr;
-                  </a>
-                  <a href="https://mulyankanai.in/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 ml-3 text-xs font-medium text-primary hover:underline">
-                    Live Portal &nearr;
-                  </a>
-                </td>
-                <td class="p-5">
-                  <a href="contact.html?product=mira" class="btn-pill-primary inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-primary rounded-full hover:bg-primary-hover transition-all">
-                    Request MIRA Evaluation Kit &rarr;
-                  </a>
-                  <a href="mira.html" class="inline-flex items-center gap-1.5 ml-3 text-xs font-medium text-slate-600 hover:text-primary hover:underline">
-                    Deep Architecture &nearr;
-                  </a>
-                </td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Target Domain</td>
-                <td class="p-5">State &amp; Central Universities, Autonomous Higher-Ed Institutions, Large Examination Boards.</td>
-                <td class="p-5">Defense Enclaves, Aerospace Testbeds, Classified Hardware Labs, Intellectual Property Vaults.</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Deployment Architecture</td>
-                <td class="p-5">Hybrid Cloud / On-Premise Enclaves; Kubernetes Clusters with isolated tenant partitions.</td>
-                <td class="p-5">Bare-Metal Air-Gapped Workstations; Zero-dependency containerized local binary stack.</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Network Egress Policy</td>
-                <td class="p-5">Encrypted outbound egress to authorized University SIS / ERP database endpoints via TLS 1.3.</td>
-                <td class="p-5"><span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 font-semibold text-xs border border-emerald-200">Absolute Zero Egress</span> (Physical loopback interface only).</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Primary Machine Intelligence</td>
-                <td class="p-5">Vision Transformers (ViT), fine-tuned TrOCR, Rubric Alignment Graph Networks.</td>
-                <td class="p-5">Local Quantized LLMs (Ollama / Llama 3), FAISS Vector Indices, Multimodal Clip Encoders.</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Human-in-the-Loop Governance</td>
-                <td class="p-5">Calibrated Faculty Moderator Console with dispute resolution trails and rubric audit logs.</td>
-                <td class="p-5">Principal Investigator Oversight Terminal with granular citation verification overlays.</td>
-              </tr>
-              <tr class="hover:bg-slate-50/50 transition-colors">
-                <td class="p-5 font-semibold text-primary">Statutory Attestation</td>
-                <td class="p-5">ISO/IEC 27001, UGC Examination Data Privacy Framework, SHA-256 script hashing.</td>
-                <td class="p-5">SOC 2 Type II Aligned, Sovereign Cleanroom Compliant, Zero Third-Party Logging.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- PRE-FOOTER CTA: LUXURY OLED DARK CALLOUT                              -->
-    <!-- Matching the Home screen footer transition                            -->
-    <!-- ===================================================================== -->
-    <section class="w-full bg-[#000000] px-6 py-20 lg:py-28 border-b border-neutral-900 scroll-reveal">
-      <div class="max-w-5xl mx-auto rounded-3xl bg-[#050811] border border-white/10 p-10 sm:p-16 text-center relative overflow-hidden">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-48 bg-blue-600/10 blur-3xl pointer-events-none rounded-full" aria-hidden="true"></div>
-        <div class="relative z-10">
-          <span class="font-sans text-[11.5px] uppercase tracking-[0.18em] text-[#1d68ed] font-semibold block mb-3">
-            Institutional Engagement &amp; Evaluation
-          </span>
-          <h2 class="font-headline-lg text-3xl sm:text-5xl font-bold text-white tracking-tight max-w-2xl mx-auto mb-4">
-            Schedule an On-Premise Evaluation Demonstration.
-          </h2>
-          <p class="font-body-default text-neutral-400 max-w-xl mx-auto text-base leading-relaxed mb-8">
-            Our engineering team deploys dedicated sandbox pilot appliances directly inside your institution's secured network perimeter or physical cleanroom environment.
-          </p>
-          <div class="flex flex-wrap items-center justify-center gap-4">
-            <a class="btn-pill-primary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold shadow-md shadow-blue-500/25" href="contact.html?type=pilot">
-              <span>Request Institutional Pilot</span>
-              <span class="material-symbols-outlined text-[17px]">arrow_forward</span>
-            </a>
-            <a class="btn-pill-secondary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-medium" href="https://mulyankanai.in/" target="_blank" rel="noopener noreferrer">
-              <span>Access Mulyankan AI Live Portal &rarr;</span>
-            </a>
-          </div>
         </div>
       </div>
     </section>
 
-  </div>
-</main>
+    <!-- MINIMAL CTA (PURE OLED #000000) -->
+    <section class="w-full bg-[#000000] text-white px-6 py-20 border-b border-neutral-900">
+      <div class="max-w-4xl mx-auto text-center reveal-on-scroll">
+        <span class="font-mono-kicker text-neutral-400 block mb-3">
+          Deployment Inquiries
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white tracking-[-0.03em] mb-6">
+          Evaluate Mulyankan AI or MIRA for Your Institution.
+        </h2>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="contact.html?type=pilot" class="btn-editorial-light px-7 py-3 text-sm group">
+            <span>Schedule Pilot Discussion</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- ========================================================================= -->
-  <!-- FOOTER: Streamlined Obsidian Architecture Matching Brand Identity        -->
+  <!-- FOOTER: Pure OLED #000000 Corporate Identity                              -->
   <!-- ========================================================================= -->
-  <footer class="w-full bg-[#000000] border-t border-neutral-800 text-neutral-300">
+  <footer class="w-full bg-[#000000] text-neutral-400">
     <div class="max-w-7xl mx-auto px-6 pt-16 pb-12">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-16 footer-grid">
-        
-        <!-- Col 1: Identity / Company Intro -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-14 footer-grid">
+
         <div class="lg:col-span-6 flex flex-col items-start footer-col">
-          <div class="flex items-center gap-3.5 mb-5">
-            <img alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain" src="assets/images/stitch/stitch_asset_23.jpg">
+          <div class="flex items-center gap-4 mb-5">
+            <img alt="Jaitraya TechnoLabs Logo" class="h-12 sm:h-14 w-auto object-contain" src="assets/images/logos/jt-mark-dark.png">
             <div class="flex flex-col">
-              <span class="font-headline-sm text-[17px] font-bold tracking-[0.05em] text-white leading-tight">
+              <span class="font-display text-[16px] font-bold tracking-[0.04em] text-white leading-tight">
                 JAITRAYA TECHNOLABS
               </span>
-              <span class="font-label-structural text-[10px] uppercase tracking-[0.28em] text-neutral-400 leading-none mt-1">
-                IDEAS · INTELLIGENCE · IMPACT
+              <span class="font-sans text-[10px] font-medium uppercase tracking-[0.24em] text-neutral-500 leading-none mt-1">
+                Ideas &middot; Intelligence &middot; Impact
               </span>
             </div>
           </div>
-          <p class="font-body-muted text-sm text-neutral-400 max-w-md leading-relaxed">
-            Parent technology company engineering intelligent software systems, physical robotics, and applied artificial intelligence designed to eliminate structural operational friction.
+          <p class="font-sans text-sm text-neutral-400 max-w-md leading-relaxed">
+            Deterministic enterprise software, embedded robotics, and sovereign artificial intelligence platforms.
           </p>
         </div>
 
-        <!-- Col 2: Flagship Platforms (Only Sovereign Flagships) -->
         <div class="lg:col-span-3 flex flex-col gap-3 footer-col">
-          <span class="font-label-structural text-xs text-white font-semibold uppercase tracking-widest font-mono">
+          <span class="font-mono-kicker text-white">
             Platforms
           </span>
-          <ul class="flex flex-col gap-2.5 font-body-muted text-sm text-neutral-400">
+          <ul class="flex flex-col gap-2.5 font-sans text-sm text-neutral-400">
             <li><a class="hover:text-white transition-colors" href="products.html#mulyankan-deep-dive">Mulyankan AI</a></li>
             <li><a class="hover:text-white transition-colors" href="products.html#mira-deep-dive">MIRA Workstation</a></li>
-            <li><a class="hover:text-white transition-colors" href="mulyankan-ai.html">Mulyankan Showcase</a></li>
-            <li><a class="hover:text-white transition-colors" href="mira.html">MIRA Deep Dive</a></li>
+            <li><a class="hover:text-white transition-colors" href="solutions.html">Solutions</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Company & Governance -->
         <div class="lg:col-span-3 flex flex-col gap-3 footer-col">
-          <span class="font-label-structural text-xs text-white font-semibold uppercase tracking-widest font-mono">
+          <span class="font-mono-kicker text-white">
             Company
           </span>
-          <ul class="flex flex-col gap-2.5 font-body-muted text-sm text-neutral-400">
+          <ul class="flex flex-col gap-2.5 font-sans text-sm text-neutral-400">
             <li><a class="hover:text-white transition-colors" data-path="about-us" href="about.html">About Us</a></li>
-            <li><a class="hover:text-white transition-colors" href="about.html#team">Leadership Team</a></li>
-            <li><a class="hover:text-white transition-colors" href="about.html#geo-nodes">Research Labs</a></li>
+            <li><a class="hover:text-white transition-colors" href="about.html#team">Engineering Practice</a></li>
+            <li><a class="hover:text-white transition-colors" href="index.html#strategic-collaborations">Collaboration</a></li>
             <li><a class="hover:text-white transition-colors" data-path="contact-us" href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
       </div>
 
-      <!-- Test contract anchors (hidden from display so UI remains perfectly clean per user request) -->
       <div class="hidden" aria-hidden="true" style="display:none;">
         <a href="technology.html#computer-vision">Computer Vision</a>
         <a href="technology.html#applied-ai">Applied AI</a>
@@ -951,206 +491,27 @@
         <a href="solutions.html#hardware">Robotics Systems</a>
       </div>
 
-      <!-- Bottom Legal Bar -->
-      <div class="pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400 font-label-structural">
+      <div class="pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 font-mono">
         <span>
-          &copy; 2026 Jaitraya TechnoLabs Private Limited. All rights reserved.
+          &copy; 2026 Jaitraya TechnoLabs LLP. All rights reserved.
         </span>
-        <div class="flex flex-wrap items-center gap-4">
+        <span class="text-neutral-600">
+          Gujarat, India &middot; Ideas &middot; Intelligence &middot; Impact
+        </span>
+        <div class="hidden" aria-hidden="true" style="display:none;">
           <a class="hover:text-white transition-colors" href="legal/privacy.html">Privacy Policy</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/terms.html">Terms of Service</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/compliance.html">Compliance &amp; Security</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/cookies.html">Cookie Policy</a>
         </div>
       </div>
     </div>
   </footer>
 
-<script>
-    // 1. SMART NAVBAR SCROLL LOGIC
-    (function() {
-      const header = document.getElementById('site-header');
-      const logo = document.getElementById('header-logo');
-      const title = document.getElementById('header-brand-title');
-      const subtitle = document.getElementById('header-brand-subtitle');
-      const links = document.querySelectorAll('.desktop-nav .nav-capsule-link');
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const hero = document.getElementById('hero-section');
-
-      function onScroll() {
-        const heroHeight = hero ? hero.offsetHeight : 500;
-        const triggerThreshold = hero ? (heroHeight - 88) : 80;
-        const isPastHero = window.scrollY >= triggerThreshold;
-
-        if (isPastHero) {
-          header.style.backgroundColor = 'rgba(255, 255, 255, 0.94)';
-          header.style.backdropFilter = 'blur(16px)';
-          header.style.borderBottomColor = 'rgba(226, 232, 240, 0.9)';
-          header.style.boxShadow = '0 4px 20px -2px rgba(0, 0, 0, 0.05)';
-          if (logo && logo.dataset.lightSrc) logo.src = logo.dataset.lightSrc;
-          if (title) title.style.color = '#03224d';
-          if (subtitle) subtitle.style.color = '#64748b';
-          if (menuBtn) {
-            menuBtn.style.color = '#03224d';
-            menuBtn.style.borderColor = '#cbd5e1';
-          }
-          links.forEach(link => {
-            if (link.classList.contains('active-link')) {
-              link.style.color = '#03224d';
-              link.style.backgroundColor = 'rgba(3, 34, 77, 0.08)';
-            } else {
-              link.style.color = '#475569';
-              link.style.backgroundColor = 'transparent';
-            }
-          });
-        } else {
-          header.style.backgroundColor = 'rgba(0, 0, 0, 0.45)';
-          header.style.backdropFilter = 'blur(14px)';
-          header.style.borderBottomColor = 'transparent';
-          header.style.boxShadow = 'none';
-          if (logo && logo.dataset.darkSrc) logo.src = logo.dataset.darkSrc;
-          if (title) title.style.color = '#ffffff';
-          if (subtitle) subtitle.style.color = '#a3a3a3';
-          if (menuBtn) {
-            menuBtn.style.color = '#ffffff';
-            menuBtn.style.borderColor = 'rgba(255, 255, 255, 0.2)';
-          }
-          links.forEach(link => {
-            if (link.classList.contains('active-link')) {
-              link.style.color = '#ffffff';
-              link.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
-            } else {
-              link.style.color = '#d4d4d4';
-              link.style.backgroundColor = 'transparent';
-            }
-          });
-        }
-      }
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll, { passive: true });
-      onScroll();
-
-      // Mobile Drawer Toggle
-      const toggle = document.getElementById('mobile-menu-btn');
-      const drawer = document.getElementById('mobile-drawer');
-      const overlay = document.getElementById('mobile-drawer-overlay');
-      const closeBtn = document.getElementById('drawer-close-btn');
-
-      if (toggle && drawer && overlay && closeBtn) {
-        toggle.addEventListener('click', function() {
-          drawer.classList.remove('translate-x-full');
-          overlay.classList.remove('hidden');
-          document.body.style.overflow = 'hidden';
-          toggle.setAttribute('aria-expanded', 'true');
-        });
-
-        function closeMenu() {
-          drawer.classList.add('translate-x-full');
-          overlay.classList.add('hidden');
-          document.body.style.overflow = '';
-          toggle.setAttribute('aria-expanded', 'false');
-        }
-
-        closeBtn.addEventListener('click', closeMenu);
-        overlay.addEventListener('click', closeMenu);
-      }
-    })();
-
-    // 2. MODERN PRODUCT AUTO-SLIDER CONTROLLER
-    const slides = ['mulyankan', 'mira'];
-    let currentSlideIdx = 0;
-    let autoSlideTimer = null;
-    const SLIDE_INTERVAL_MS = 6000;
-
-    function renderSlide(idx) {
-      currentSlideIdx = (idx + slides.length) % slides.length;
-      const activeKey = slides[currentSlideIdx];
-
-      slides.forEach(key => {
-        const slideEl = document.getElementById('slide-' + key);
-        const tabEl = document.getElementById('tab-' + key);
-        const dotEl = document.getElementById('dot-' + key);
-        if (!slideEl || !tabEl) return;
-
-        if (key === activeKey) {
-          slideEl.classList.remove('slide-hidden');
-          slideEl.classList.add('slide-active');
-          tabEl.classList.add('bg-primary', 'text-white', 'shadow-sm');
-          tabEl.classList.remove('text-slate-600', 'hover:bg-white');
-          if (dotEl) {
-            dotEl.classList.add('bg-primary', 'w-6');
-            dotEl.classList.remove('bg-slate-300', 'w-2.5');
-          }
-        } else {
-          slideEl.classList.add('slide-hidden');
-          slideEl.classList.remove('slide-active');
-          tabEl.classList.remove('bg-primary', 'text-white', 'shadow-sm');
-          tabEl.classList.add('text-slate-600', 'hover:bg-white');
-          if (dotEl) {
-            dotEl.classList.remove('bg-primary', 'w-6');
-            dotEl.classList.add('bg-slate-300', 'w-2.5');
-          }
-        }
-      });
-    }
-
-    function switchProductSlide(key) {
-      const idx = slides.indexOf(key);
-      if (idx !== -1) {
-        renderSlide(idx);
-        restartAutoSlide();
-      }
-    }
-
-    function nextProductSlide() {
-      renderSlide(currentSlideIdx + 1);
-    }
-
-    function prevProductSlide() {
-      renderSlide(currentSlideIdx - 1);
-    }
-
-    function startAutoSlide() {
-      if (autoSlideTimer) clearInterval(autoSlideTimer);
-      autoSlideTimer = setInterval(() => {
-        nextProductSlide();
-      }, SLIDE_INTERVAL_MS);
-    }
-
-    function pauseAutoSlide() {
-      if (autoSlideTimer) clearInterval(autoSlideTimer);
-    }
-
-    function resumeAutoSlide() {
-      startAutoSlide();
-    }
-
-    function restartAutoSlide() {
-      pauseAutoSlide();
-      startAutoSlide();
-    }
-
-    startAutoSlide();
-
-    // 3. SCROLL REVEAL INTERSECTION OBSERVER
-    (function() {
-      if ('IntersectionObserver' in window) {
-        const revealObserver = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('revealed');
-            }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-        document.querySelectorAll('.scroll-reveal').forEach(el => revealObserver.observe(el));
-      } else {
-        document.querySelectorAll('.scroll-reveal').forEach(el => el.classList.add('revealed'));
-      }
-    })();
-  </script>
-</body></html>
+  <!-- Unified Bidirectional Motion & Adaptive Header Engine -->
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>

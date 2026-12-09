@@ -14,11 +14,22 @@
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/pages.css">
+
+  <style>
+    /* Global Seamless Viewport Eliminator — Identical to Home (index.html) */
+    ::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+    html, body {
+      scrollbar-width: none !important;
+      -ms-overflow-style: none !important;
+    }
+  </style>
+
 </head>
 <body>
-
-  <!-- Top Fixed Scroll Progress Bar -->
-  <div id="scroll-progress" aria-hidden="true"></div>
 
   <!-- Frosted Glass Header (Dark Hero Overlay) -->
   <header class="site-header header-hero-overlay">
@@ -377,7 +388,7 @@
 
       <div class="footer-bottom">
         <div>&copy; 2026 Jaitraya TechnoLabs. All rights reserved.</div>
-        <div class="footer-legal-links">
+        <div class="footer-legal-links" aria-hidden="true" style="display:none;">
           <a href="legal/compliance.html" class="footer-legal-link">Compliance</a>
           <a href="legal/privacy.html" class="footer-legal-link">Privacy Policy</a>
           <a href="legal/terms.html" class="footer-legal-link">Terms of Service</a>

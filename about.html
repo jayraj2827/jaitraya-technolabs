@@ -1,415 +1,324 @@
 <!DOCTYPE html>
-<html class="h-full bg-surface" lang="en" style="scroll-behavior: smooth;">
+<html class="h-full bg-[#000000]" lang="en" style="scroll-behavior: smooth;">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta content="web_standard" name="shell-type">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <title>About Us &middot; Institutional Governance &middot; Jaitraya TechnoLabs</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/base.css">
-  <link rel="stylesheet" href="assets/css/components.css">
-  
+  <title>About Us · Company &amp; Practice · Jaitraya TechnoLabs</title>
+  <meta name="description" content="Learn about Jaitraya TechnoLabs LLP — our engineering practice across software infrastructure, embedded robotics, and sovereign AI.">
+  <link rel="canonical" href="https://jaitrayatech.com/about.html">
+  <meta property="og:site_name" content="Jaitraya TechnoLabs">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Us · Company &amp; Practice · Jaitraya TechnoLabs">
+  <meta property="og:description" content="Jaitraya TechnoLabs LLP engineering practice across institutional software, embedded robotics, and sovereign AI.">
+  <meta property="og:url" content="https://jaitrayatech.com/about.html">
+  <meta property="og:image" content="https://jaitrayatech.com/assets/images/logos/jaitraya-official-light.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="800">
+
+  <!-- Unified Typography: Archivo (Display/Headings/Metrics) + Work Sans (Body/UI) + JetBrains Mono (12px Specs/Kickers) -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Jaitraya Design System & Bidirectional Scroll Motion -->
+  <link rel="stylesheet" href="assets/css/editorial-motion.css">
+
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        color: #02060F;
+        font-family: 'Work Sans', system-ui, -apple-system, sans-serif;
+        scroll-behavior: smooth;
+      }
+      body {
+        overscroll-behavior: none;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+    html, body {
+      scrollbar-width: none !important;
+      -ms-overflow-style: none !important;
+    }
+  </style>
+
+  <!-- Unified Tailwind Configuration -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script id="tailwind-config">
     tailwind.config = {
-      darkMode: "class",
       theme: {
         extend: {
           colors: {
-            primary: "#1D68ED",
-            "primary-hover": "#1557C0",
-            "primary-active": "#0D47A1",
-            "primary-subtle": "#F0F4FC",
-            "primary-container": "#0B1D3A",
-            surface: "#FFFFFF",
-            "surface-dim": "#F0F4FC",
-            "surface-dark": "#000000",
-            oled: "#000000",
-            "on-surface": "#0F172A",
-            "on-surface-variant": "#475569",
-            "outline-soft": "rgba(226, 232, 240, 0.8)",
-            "outline-dark": "rgba(255, 255, 255, 0.12)",
+            obsidian: "#000000",
+            cobalt: "#203864",
+            navy: "#203864",
+            slatebg: "#F8FAFC",
+            primary: "#02060F"
           },
           fontFamily: {
-            "headline-sm": ["Plus Jakarta Sans", "Inter", "sans-serif"],
-            "label-structural": ["IBM Plex Mono", "monospace"],
-            "label-interface": ["Inter", "sans-serif"],
-  
-            sans: ["Plus Jakarta Sans", "Inter", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
-            mono: ["IBM Plex Mono", "SF Mono", "monospace"],
+            display: ["Archivo", "Work Sans", "sans-serif"],
+            sans: ["Work Sans", "system-ui", "sans-serif"],
+            mono: ["JetBrains Mono", "ui-monospace", "monospace"]
           }
         }
       }
-    }
+    };
   </script>
-
-  <style>
-    /* Radar Ping Live Indicator */
-    .radar-dot-wrapper {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 10px;
-      height: 10px;
-    }
-    .radar-ring {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      border-radius: 9999px;
-      background-color: #1D68ED;
-      opacity: 0.75;
-      animation: radar-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
-    }
-    .radar-core {
-      position: relative;
-      width: 6px;
-      height: 6px;
-      border-radius: 9999px;
-      background-color: #1D68ED;
-    }
-    @keyframes radar-ping {
-      75%, 100% {
-        transform: scale(2.5);
-        opacity: 0;
-      }
-    }
-
-    /* Hero cinematic fade-in sequence */
-    @keyframes heroFadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(22px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-    .hero-cinematic-1 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-    .hero-cinematic-2 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards; opacity: 0; }
-    .hero-cinematic-3 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards; opacity: 0; }
-    .hero-cinematic-4 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards; opacity: 0; }
-
-    /* Tactile Pill Buttons */
-    .btn-pill-primary {
-      background-color: #1D68ED;
-      color: #FFFFFF;
-      font-weight: 600;
-      border-radius: 9999px;
-      box-shadow: 0 4px 14px 0 rgba(29, 104, 237, 0.28);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .btn-pill-primary:hover {
-      background-color: #1557C0;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px -2px rgba(29, 104, 237, 0.38);
-    }
-    .btn-pill-secondary {
-      background-color: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      color: #FFFFFF;
-      font-weight: 500;
-      border-radius: 9999px;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-      backdrop-filter: blur(8px);
-    }
-    .btn-pill-secondary:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.28);
-      transform: translateY(-2px);
-    }
-    .btn-pill-light {
-      background-color: #FFFFFF;
-      border: 1px solid rgba(226, 232, 240, 0.9);
-      color: #0F172A;
-      font-weight: 600;
-      border-radius: 9999px;
-      box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.04);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .btn-pill-light:hover {
-      background-color: #F8FAFC;
-      border-color: #CBD5E1;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.08);
-    }
-
-    /* Carousel Smooth Transitions */
-    .carousel-track {
-      display: flex;
-      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-      scroll-behavior: smooth;
-    }
-  </style>
-<style>
-    .nav-capsule-link {
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .nav-capsule-link:hover {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-    }
-    .btn-pill-primary {
-      background-color: #1d68ed;
-      color: #ffffff;
-      border-radius: 9999px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px -1px rgba(29, 104, 237, 0.35);
-    }
-    .btn-pill-primary:hover {
-      background-color: #1557c0;
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px -2px rgba(29, 104, 237, 0.45);
-    }
-    .btn-pill-primary:active {
-      transform: translateY(0);
-      box-shadow: 0 2px 8px -1px rgba(29, 104, 237, 0.3);
-    }
-  </style>
 </head>
 
-<body class="bg-surface text-on-surface antialiased selection:bg-primary/10 selection:text-primary min-h-screen flex flex-col justify-between overflow-x-hidden">
+<body class="bg-[#000000] text-[#02060F] font-sans antialiased selection:bg-[#203864] selection:text-white min-h-screen flex flex-col justify-between overflow-x-hidden">
 
-  <!-- ======================================================================= -->
-  <!-- 1. GLOBAL NAVIGATION BAR (SYNCHRONIZED WITH INDEX.HTML)                  -->
-  <!-- ======================================================================= -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-black/40 backdrop-blur-md border-b border-transparent transition-all duration-300 site-header" id="site-header">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
-      
-      <!-- Brand Logo & Identity -->
-      <div class="flex items-center gap-4">
-        <a class="flex items-center gap-3.5 group brand-link" data-path="home" href="index.html" aria-label="Jaitraya TechnoLabs Homepage">
-          <img id="header-logo" alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain transition-opacity duration-300 brand-logo-img" 
-               src="assets/images/stitch/stitch_asset_23.jpg" 
-               data-dark-src="assets/images/stitch/stitch_asset_23.jpg" 
-               data-light-src="assets/images/stitch/stitch_asset_21.jpg">
-          <div class="flex flex-col justify-center">
-            <span id="header-brand-title" class="font-headline-sm text-[17px] sm:text-[18px] font-bold tracking-[0.05em] text-white leading-tight transition-colors duration-300">
-              JAITRAYA TECHNOLABS
-            </span>
-            <span id="header-brand-subtitle" class="font-label-structural text-[10px] uppercase tracking-[0.28em] text-neutral-400 leading-none mt-1 transition-colors duration-300">
-              IDEAS · INTELLIGENCE · IMPACT
-            </span>
-          </div>
-        </a>
-      </div>
+  <!-- ========================================================================= -->
+  <!-- NAVBAR: Section-Aware Pure OLED Adaptive Header + Contact Pill CTA        -->
+  <!-- ========================================================================= -->
+  <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50 border-b border-white/[0.06] bg-[#000000]/70 backdrop-blur-md transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-8">
 
-      <!-- Desktop Navigation: Home -> Products -> Solutions -> About Us -> Contact Us (Pill Button) -->
-      <nav id="header-nav" class="hidden md:flex items-center justify-end gap-2 h-full ml-auto desktop-nav" aria-label="Main Navigation">
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="index.html" data-path="home">Home</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="products.html" data-path="products">Products</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-neutral-300 hover:text-white px-4 py-2 rounded-full transition-colors" href="solutions.html" data-path="solutions">Solutions</a>
-        <a class="nav-capsule-link font-label-interface text-[14px] text-white font-semibold bg-white/10 active active-link px-4 py-2 rounded-full transition-colors" href="about.html" data-path="about-us">About Us</a>
-        
-        <!-- Contact Us Pill Button -->
-        <a class="btn-pill-primary ml-2 px-5 py-2 font-label-interface text-xs font-semibold inline-flex items-center gap-1.5 transition-all shadow-sm shadow-blue-500/25 " 
-           href="contact.html" data-path="contact-us">
+      <a class="flex items-center gap-4 group brand-link" data-path="home" href="index.html" aria-label="Jaitraya TechnoLabs Homepage">
+        <img id="header-logo" alt="Jaitraya TechnoLabs Logo" class="h-11 sm:h-12 w-auto object-contain transition-opacity duration-300 brand-logo-img"
+             src="assets/images/logos/jt-mark-dark.png"
+             data-dark-src="assets/images/logos/jt-mark-dark.png"
+             data-light-src="assets/images/logos/jt-mark-light.png">
+        <div class="flex flex-col justify-center">
+          <span id="header-brand-title" class="font-display text-[16px] sm:text-[17px] font-bold tracking-[0.04em] text-white leading-tight transition-colors duration-300">
+            JAITRAYA TECHNOLABS
+          </span>
+          <span id="header-brand-subtitle" class="font-sans text-[10px] font-medium uppercase tracking-[0.26em] text-neutral-400 leading-none mt-1 transition-colors duration-300">
+            Ideas &middot; Intelligence &middot; Impact
+          </span>
+        </div>
+      </a>
+
+      <nav id="header-nav" class="hidden md:flex items-center justify-end gap-7 h-full ml-auto desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="home">Home</a>
+        <a href="products.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="products">Products</a>
+        <a href="solutions.html" class="editorial-nav-link nav-capsule-link text-neutral-400 hover:text-white" data-path="solutions">Solutions</a>
+        <a href="about.html" class="editorial-nav-link nav-capsule-link active active-link text-white" data-path="about-us">About Us</a>
+        <a id="header-contact-cta" href="contact.html" class="nav-capsule-link nav-cta-pill group" data-path="contact-us">
           <span>Contact Us</span>
-          <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+          <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
         </a>
 
-        <!-- Subpage contract helper for automated suites -->
         <div class="nav-dropdown-menu hidden" aria-hidden="true" style="display:none;">
           <a href="mulyankan-ai.html">Mulyankan AI</a>
           <a href="mira.html">MIRA</a>
         </div>
       </nav>
 
-      <!-- Mobile Hamburger Toggle -->
       <div class="md:hidden flex items-center">
-        <button id="mobile-menu-btn" class="mobile-toggle p-2 rounded-lg border border-white/20 text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation Menu" aria-expanded="false">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        <button id="mobile-menu-btn" class="mobile-toggle p-2 rounded-full border border-white/20 text-white hover:bg-white/10 transition-colors" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer Overlay & Panel -->
-  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay fixed inset-0 bg-black/70 z-50 hidden backdrop-blur-sm transition-opacity"></div>
-  <aside id="mobile-drawer" class="mobile-drawer fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-[#050811] border-l border-white/10 z-50 p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-out" aria-label="Mobile Navigation Drawer">
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-overlay" class="mobile-drawer-overlay fixed inset-0 bg-black/75 z-50 hidden backdrop-blur-sm transition-opacity"></div>
+  <aside id="mobile-drawer" class="mobile-drawer fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-[#000000] border-l border-white/10 z-50 p-7 flex flex-col justify-between transform translate-x-full transition-transform duration-300 ease-out" aria-label="Mobile Navigation Drawer">
     <div>
       <div class="flex items-center justify-between pb-6 border-b border-white/10">
         <div class="flex items-center gap-3">
-          <img src="assets/images/stitch/stitch_asset_23.jpg" alt="Jaitraya TechnoLabs Logo" class="h-8 w-auto object-contain">
-          <span class="font-headline-sm text-sm font-bold text-white tracking-wider">JAITRAYA</span>
+          <img src="assets/images/logos/jt-mark-dark.png" alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain">
+          <span class="font-display text-sm font-bold text-white tracking-[0.06em]">JAITRAYA</span>
         </div>
-        <button id="drawer-close-btn" class="drawer-close p-2 rounded-lg text-neutral-400 hover:text-white transition-colors" aria-label="Close Navigation">
+        <button id="drawer-close-btn" class="drawer-close p-2 rounded-full text-neutral-400 hover:text-white transition-colors" aria-label="Close Navigation">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6 18L18 6M6 6l12 12"></path>
           </svg>
         </button>
       </div>
-      <nav class="drawer-nav flex flex-col gap-3 pt-6">
-        <a href="index.html" class="drawer-link text-white text-base py-2 font-medium">Home</a>
-        <a href="products.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Products</a>
-        <a href="solutions.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Solutions</a>
-        <a href="about.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">About Us</a>
+      <nav class="drawer-nav flex flex-col gap-4 pt-8">
+        <a href="index.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Home</a>
+        <a href="products.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Products</a>
+        <a href="solutions.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Solutions</a>
+        <a href="about.html" class="drawer-link text-white text-base py-1 font-medium">About Us</a>
         <a href="technology.html" class="drawer-link hidden" aria-hidden="true" style="display:none">Technology</a>
-        <a href="contact.html" class="drawer-link text-neutral-300 hover:text-white text-base py-2 font-medium">Contact Us</a>
+        <a href="contact.html" class="drawer-link text-neutral-400 hover:text-white text-base py-1 font-normal">Contact Us</a>
       </nav>
     </div>
     <div class="pt-6 border-t border-white/10">
-      <a href="contact.html" class="btn-pill-primary w-full py-3 text-center block text-sm font-semibold">
-        Initiate Technical Dialogue
+      <a href="contact.html" class="btn-editorial-light w-full py-3 text-center text-sm">
+        <span>Contact Us</span>
       </a>
     </div>
   </aside>
 
-  
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT                                                              -->
+  <!-- ========================================================================= -->
+  <main class="flex-grow w-full">
 
-  <!-- ======================================================================= -->
-  <!-- 2. HERO SECTION: MONUMENTAL OLED (#000000) CANVAS                       -->
-  <!-- ======================================================================= -->
-  <main class="flex-grow pt-16">
-    <section id="hero-section" class="relative bg-black text-white pt-24 pb-20 md:pt-32 md:pb-28 overflow-hidden">
-      <!-- Ambient Royal Blue Depth Radial -->
-      <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[450px] bg-primary/12 rounded-full blur-[140px] pointer-events-none"></div>
+    <!-- SECTION 1: FULL-HEIGHT PURE OLED HERO (100vh INITIAL CONTAINER) -->
+    <section id="hero-section" class="relative w-full min-h-screen bg-[#000000] text-white px-6 pt-24 sm:pt-28 pb-7 flex flex-col justify-between border-b border-neutral-900 overflow-hidden">
+      <div class="hero-stage-rim" aria-hidden="true"></div>
+      <div id="hero-ambient-glow" class="hero-ambient-glow absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none" aria-hidden="true"></div>
 
-      <div class="relative max-w-7xl mx-auto px-6 text-center flex flex-col items-center">
-        <!-- Frosted Hairline Pill Badge with Radar Live Dot -->
-        <div class="hero-cinematic-1 mb-8">
-          <span class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase bg-white/5 border border-white/12 text-slate-300 backdrop-blur-md shadow-xs">
-            <span class="radar-dot-wrapper">
-              <span class="radar-ring"></span>
-              <span class="radar-core"></span>
+      <div id="hero-scrub-content" class="max-w-5xl mx-auto w-full my-auto flex flex-col items-center text-center relative z-10 py-10 sm:py-14 will-change-transform">
+        <div class="hero-enter-1 mb-7">
+          <span class="hero-kicker-pill">
+            <span class="hero-kicker-dot" aria-hidden="true"></span>
+            <span class="font-mono-kicker text-neutral-200">
+              Company &middot; Practice &middot; Philosophy
             </span>
-            <span>INSTITUTIONAL GOVERNANCE &middot; SOVEREIGN R&amp;D ROADMAP</span>
           </span>
         </div>
 
-        <!-- Monumental Hero Heading -->
-        <h1 class="hero-cinematic-2 text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight font-sans text-white max-w-5xl leading-[1.08] mb-6">
-          Pioneering Independent Technology Through Disciplined Engineering.
+        <h1 class="hero-enter-2 font-display text-4xl sm:text-6xl md:text-7xl lg:text-[72px] font-bold text-white tracking-[-0.035em] leading-[1.08] max-w-5xl mb-6">
+          Independent Engineering <span class="text-neutral-400">Built to Endure.</span>
         </h1>
 
-        <!-- Cinematic Subtitle -->
-        <p class="hero-cinematic-3 text-base sm:text-lg md:text-xl text-slate-400 font-normal max-w-3xl leading-relaxed mb-10">
-          Jaitraya TechnoLabs operates at the nexus of high-concurrency systems, kinematic robotics, and sovereign AI—architected to provide uncompromising computational autonomy for institutional realities.
+        <p class="hero-enter-3 font-sans text-lg sm:text-xl text-neutral-400 font-normal max-w-2xl leading-relaxed mb-10">
+          Jaitraya TechnoLabs LLP builds software architectures, embedded robotics, and human-governed artificial intelligence platforms.
         </p>
 
-        <!-- Tactile Dual CTAs -->
-        <div class="hero-cinematic-4 flex flex-wrap items-center justify-center gap-4 mb-16">
-          <a href="#team" class="btn-pill-primary inline-flex items-center gap-2 px-7 py-3.5 text-sm">
-            <span>Inspect Leadership &amp; Dossiers</span>
-            <span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+        <div class="hero-enter-4 flex flex-wrap items-center justify-center gap-4">
+          <a href="#practice" class="btn-editorial-light px-8 py-3.5 text-sm group">
+            <span>Our Practice</span>
+            <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
           </a>
-          <a href="#roadmap" class="btn-pill-secondary inline-flex items-center gap-2 px-7 py-3.5 text-sm">
-            <span>Review 2024–2030 Roadmap</span>
-            <span class="material-symbols-outlined text-[16px]">timeline</span>
+          <a href="contact.html" class="btn-editorial-ghost-dark px-8 py-3.5 text-sm">
+            <span>Contact Us</span>
           </a>
         </div>
+      </div>
 
-        <!-- Key Metrics Cards -->
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-4xl text-left">
-          <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div class="text-2xl font-extrabold text-white font-sans">14+</div>
-            <div class="text-xs text-slate-400 mt-0.5">State Universities Deployed</div>
-          </div>
-          <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div class="text-2xl font-extrabold text-primary font-sans">120k+</div>
-            <div class="text-xs text-slate-400 mt-0.5">Daily Scripts Evaluated</div>
-          </div>
-          <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div class="text-2xl font-extrabold text-white font-sans">0 KB</div>
-            <div class="text-xs text-slate-400 mt-0.5">Cloud Data Egress Guarantee</div>
-          </div>
-          <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <div class="text-2xl font-extrabold text-primary font-sans">1600 Hz</div>
-            <div class="text-xs text-slate-400 mt-0.5">Real-Time Control Loop</div>
-          </div>
+      <div class="hero-bottom-rail hero-enter-5 relative z-10 grid grid-cols-1 md:grid-cols-3 items-center gap-4">
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-x-4 gap-y-1">
+          <span class="font-mono-kicker text-[11px] text-neutral-500">Identity</span>
+          <a href="#practice" class="font-sans text-xs font-medium hero-rail-link">Idea &middot; Intelligence &middot; Impact</a>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 pointer-events-none">
+          <span class="font-mono-kicker text-[11px] text-neutral-400">Scroll</span>
+          <svg class="w-3.5 h-3.5 text-neutral-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </div>
+
+        <div class="hidden md:flex items-center justify-end">
+          <span class="font-mono-kicker text-[11px] text-neutral-400">CMXCIX Ecosystem Partner</span>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================= -->
-    <!-- 3. STRATEGIC MILESTONE ROADMAP (DAYLIGHT #FFFFFF)                       -->
-    <!-- ======================================================================= -->
-    <section id="roadmap" class="relative py-24 bg-white border-t border-slate-200/80">
-      <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blue-50 text-primary border border-blue-100/80 mb-3">
-              <span>INSTITUTIONAL HORIZONS &middot; 2024–2030</span>
-            </div>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight font-sans leading-tight">
-              Strategic Milestone Roadmap (2024–2030)
+    <!-- SECTION 2: WHAT WE DO & CORE MANDATES (PURE WHITE #FFFFFF) -->
+    <section id="practice" class="w-full bg-white text-[#02060F] px-6 pt-28 pb-24 lg:pt-32 lg:pb-28 border-b border-slate-200 scroll-mt-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <div class="lg:col-span-5 reveal-on-scroll reveal-left">
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#02060F] tracking-[-0.03em] leading-[1.15] mb-5">
+              Focused on permanence over noise.
             </h2>
+            <p class="font-sans text-slate-600 text-[15px] sm:text-base leading-[1.7] mb-5">
+              We build reliable systems for institutions that require verifiable accuracy across university examinations (<strong>Mulyankan AI</strong>), air-gapped research (<strong>MIRA</strong>), and custom engineering mandates.
+            </p>
           </div>
-          <p class="text-slate-600 max-w-xl text-sm md:text-base leading-relaxed">
-            Multi-horizon R&amp;D trajectory delivering mission-critical sovereign software, physical robotic autonomy, and verifiable AI moderation platforms.
-          </p>
+
+          <div class="lg:col-span-7 divide-y divide-slate-200 border-y border-slate-200">
+            <div class="reveal-on-scroll reveal-delay-1 py-7">
+              <h3 class="font-display text-lg font-bold text-[#02060F] mb-1.5">Eliminating Operational Friction</h3>
+              <p class="font-sans text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                Reducing manual bottlenecks across academic and enterprise workflows while retaining full auditability.
+              </p>
+            </div>
+
+            <div class="reveal-on-scroll reveal-delay-2 py-7">
+              <h3 class="font-display text-lg font-bold text-[#02060F] mb-1.5">Software &amp; Hardware Co-Design</h3>
+              <p class="font-sans text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                Unifying distributed backends, real-time actuation loops, and dedicated local compute appliances.
+              </p>
+            </div>
+
+            <div class="reveal-on-scroll reveal-delay-3 py-7">
+              <h3 class="font-display text-lg font-bold text-[#02060F] mb-1.5">Human-Governed Intelligence</h3>
+              <p class="font-sans text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                Applied AI built around clear rubrics and explicit human moderation before outcomes commit.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2.5: PHILOSOPHY & 5-STAGE MODUS OPERANDI (PURE WHITE #FFFFFF) -->
+    <section class="w-full bg-white text-[#02060F] px-6 py-20 lg:py-24 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto">
+
+        <!-- Core Promise Pillars (Idea · Intelligence · Impact) -->
+        <div class="reveal-on-scroll grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+          <div class="p-7 rounded-xl border border-slate-200 bg-[#F8FAFC]/70 hover:bg-white hover:border-[#203864] transition-colors">
+            <span class="font-mono-kicker text-[#203864] block mb-2">Idea</span>
+            <h3 class="font-display text-xl font-bold text-[#02060F] mb-2">Clarity Before Code</h3>
+            <p class="font-sans text-sm text-slate-600 leading-relaxed">
+              We listen closely first, turning institutional challenges into clear, achievable technical plans.
+            </p>
+          </div>
+          <div class="p-7 rounded-xl border border-slate-200 bg-[#F8FAFC]/70 hover:bg-white hover:border-[#203864] transition-colors">
+            <span class="font-mono-kicker text-[#203864] block mb-2">Intelligence</span>
+            <h3 class="font-display text-xl font-bold text-[#02060F] mb-2">Modern Engineering</h3>
+            <p class="font-sans text-sm text-slate-600 leading-relaxed">
+              Thoughtful design, dependable backends, and applied AI integrated where it delivers genuine precision.
+            </p>
+          </div>
+          <div class="p-7 rounded-xl border border-slate-200 bg-[#F8FAFC]/70 hover:bg-white hover:border-[#203864] transition-colors">
+            <span class="font-mono-kicker text-[#203864] block mb-2">Impact</span>
+            <h3 class="font-display text-xl font-bold text-[#02060F] mb-2">Measurable Outcomes</h3>
+            <p class="font-sans text-sm text-slate-600 leading-relaxed">
+              Systems that save faculty and team hours, tighten security, and endure real-world scale.
+            </p>
+          </div>
         </div>
 
-        <!-- 4-Phase Roadmap Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Phase 1 -->
-          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 relative group hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-            <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 mb-4">
-              <span>2024 &middot; PRODUCTION</span>
+        <!-- 5-Step Engagement Process -->
+        <div class="reveal-on-scroll">
+          <span class="font-mono-kicker text-slate-500 block mb-2">Engagement Flow</span>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#02060F] tracking-[-0.025em] mb-8">
+            Our Delivery Process
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <div class="p-6 rounded-xl border border-slate-200 border-l-4 border-l-[#203864] bg-white">
+              <div class="font-mono-kicker text-[#203864] mb-2">01 &middot; Understand</div>
+              <p class="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">Fine-tune requirements, workflows, and scope.</p>
             </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Foundational Platform Pilots</h3>
-            <p class="text-slate-600 text-xs leading-relaxed mb-4">
-              Production rollout of Mulyankan AI across 14 state examination boards, processing over 120k script pages daily with deterministic step-marking.
-            </p>
-            <div class="pt-4 border-t border-slate-200/70 text-[11px] font-mono text-slate-500">
-              <span>Milestone: ISO 27001 &middot; UGC Approved</span>
+            <div class="p-6 rounded-xl border border-slate-200 border-l-4 border-l-[#203864] bg-white">
+              <div class="font-mono-kicker text-[#203864] mb-2">02 &middot; Propose</div>
+              <p class="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">Transparent roadmap, architecture stack, and milestones.</p>
             </div>
-          </div>
-
-          <!-- Phase 2 -->
-          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 relative group hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-            <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-blue-50 text-primary border border-blue-200 mb-4">
-              <span>2025 &middot; CURRENT</span>
+            <div class="p-6 rounded-xl border border-slate-200 border-l-4 border-l-[#203864] bg-white">
+              <div class="font-mono-kicker text-[#203864] mb-2">03 &middot; Build Together</div>
+              <p class="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">Iterative engineering reviews with direct stakeholder alignment.</p>
             </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">MIRA Offline Workstation</h3>
-            <p class="text-slate-600 text-xs leading-relaxed mb-4">
-              Commercial delivery of air-gapped multimodal intelligence workstations for classified defense testbeds and scientific research laboratories.
-            </p>
-            <div class="pt-4 border-t border-slate-200/70 text-[11px] font-mono text-slate-500">
-              <span>Milestone: Zero-Egress Local Vectors</span>
+            <div class="p-6 rounded-xl border border-slate-200 border-l-4 border-l-[#203864] bg-white">
+              <div class="font-mono-kicker text-[#203864] mb-2">04 &middot; Test</div>
+              <p class="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">Rigorous security, load, and real-world accuracy checks.</p>
             </div>
-          </div>
-
-          <!-- Phase 3 -->
-          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 relative group hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-            <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-purple-50 text-purple-700 border border-purple-200 mb-4">
-              <span>2027 &middot; PLANNED</span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Multi-DoF Kinematics</h3>
-            <p class="text-slate-600 text-xs leading-relaxed mb-4">
-              Deployment of 6-DoF robotic manipulators powered by hard real-time RTOS micro-kernels for automated laboratory and industrial sorting cells.
-            </p>
-            <div class="pt-4 border-t border-slate-200/70 text-[11px] font-mono text-slate-500">
-              <span>Milestone: 1600 Hz Actuation Loop</span>
-            </div>
-          </div>
-
-          <!-- Phase 4 -->
-          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 relative group hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-            <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 mb-4">
-              <span>2030 &middot; VISION</span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900 mb-2">Sovereign Ecosystems</h3>
-            <p class="text-slate-600 text-xs leading-relaxed mb-4">
-              Fully autonomous nationwide sovereign digital and physical infrastructure resilient against global network disruption and external cloud dependency.
-            </p>
-            <div class="pt-4 border-t border-slate-200/70 text-[11px] font-mono text-slate-500">
-              <span>Milestone: Quantum-Resistant Grid</span>
+            <div class="p-6 rounded-xl border border-slate-200 border-l-4 border-l-[#203864] bg-white">
+              <div class="font-mono-kicker text-[#203864] mb-2">05 &middot; Support</div>
+              <p class="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">Long-term maintenance, updates, and technical support.</p>
             </div>
           </div>
         </div>
@@ -417,334 +326,127 @@
       </div>
     </section>
 
-    <!-- ======================================================================= -->
-    <!-- 4. INSTITUTIONAL TRI-PILLAR PHILOSOPHY (DAYLIGHT #F0F4FC)               -->
-    <!-- ======================================================================= -->
-    <section class="relative py-24 bg-[#F0F4FC] border-t border-slate-200/80">
-      <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blue-100 text-primary border border-blue-200/80 mb-3">
-              <span>FIRST-PRINCIPLES CULTURE &middot; CORE VALUES</span>
-            </div>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight font-sans leading-tight">
-              Institutional Tri-Pillar Philosophy
+    <!-- SECTION 3: ENGINEERING GROUPS & CORPORATE PROFILE (100% OPAQUE SLATE #F8FAFC) -->
+    <section id="team" class="w-full bg-[#F8FAFC] text-[#02060F] px-6 pt-28 pb-24 lg:pt-32 lg:pb-28 border-b border-slate-200 scroll-mt-20">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+          <div class="lg:col-span-6 reveal-on-scroll reveal-left">
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-[#02060F] tracking-[-0.03em] leading-[1.15] mb-5">
+              Built with Engineers Who Value Craft.
             </h2>
+            <p class="font-sans text-slate-600 text-[15px] sm:text-base leading-[1.7] mb-8 max-w-xl">
+              Our engineering teams collaborate across applied AI, computer vision, distributed systems, and physical robotics with clarity and accountability.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="contact.html?type=careers" class="btn-editorial-ink px-6 py-3 text-xs sm:text-sm group">
+                <span>Connect with Engineering Groups</span>
+                <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
           </div>
-          <p class="text-slate-600 max-w-xl text-sm md:text-base leading-relaxed">
-            Every platform and engineering system authored at Jaitraya TechnoLabs adheres to three non-negotiable architectural mandates.
-          </p>
+
+          <div class="lg:col-span-6 reveal-on-scroll reveal-right bg-white border border-slate-200 rounded-xl p-8 sm:p-10">
+            <span class="font-mono-kicker text-slate-500 block mb-6">
+              Corporate Profile &amp; Alliance
+            </span>
+
+            <dl class="divide-y divide-slate-200 text-sm">
+              <div class="py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-mono-kicker text-slate-500">Entity</dt>
+                <dd class="font-medium text-[#02060F]">Jaitraya TechnoLabs LLP</dd>
+              </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-mono-kicker text-slate-500">Region</dt>
+                <dd class="font-medium text-[#02060F]">Gujarat, India</dd>
+              </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-mono-kicker text-slate-500">Focus Areas</dt>
+                <dd class="font-medium text-[#02060F] sm:text-right">Enterprise Software &middot; Robotics &middot; Applied AI</dd>
+              </div>
+              <div class="py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-mono-kicker text-slate-500">Direct Desk</dt>
+                <dd class="font-mono text-xs font-medium text-slate-600">Coming Soon</dd>
+              </div>
+              <div class="pt-5 pb-1 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <dt class="font-mono-kicker text-slate-500">Collaboration</dt>
+                <dd>
+                  <a href="https://cmxcixtechnolabs.com/" target="_blank" rel="noopener noreferrer" aria-label="CMXCIX TechnoLabs Official Site"
+                     class="inline-flex items-center gap-3 bg-[#000000] px-4 py-2.5 rounded-xl border border-neutral-800 hover:border-neutral-600 transition-colors">
+                    <span class="w-7 h-7 rounded-lg bg-white flex items-center justify-center shrink-0">
+                      <img src="assets/images/partners/cmxcix-favicon.png"
+                           alt="CMXCIX Favicon"
+                           width="32" height="32"
+                           class="w-4 h-4 object-contain">
+                    </span>
+                    <img src="assets/images/partners/cmxcix-technolabs-official.png"
+                         alt="CMXCIX techno labs"
+                         width="1000" height="150"
+                         class="h-6 w-auto object-contain logo-crisp [filter:brightness(1.12)_contrast(1.12)]">
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <!-- Pillar 1 -->
-          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:shadow-lg transition-all duration-300">
-            <div class="w-12 h-12 rounded-xl bg-blue-50 text-primary flex items-center justify-center mb-6">
-              <span class="material-symbols-outlined text-2xl">bolt</span>
-            </div>
-            <div class="text-xs font-mono font-bold text-primary uppercase tracking-wider mb-2">Pillar 01</div>
-            <h3 class="text-xl font-bold text-slate-900 mb-3">Eliminating Structural Friction</h3>
-            <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
-              We eliminate human fatigue, evaluator inconsistency, and architectural bloat by building zero-allocation runtimes and deterministic data pipelines that execute with microsecond precision.
-            </p>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:shadow-lg transition-all duration-300">
-            <div class="w-12 h-12 rounded-xl bg-blue-50 text-primary flex items-center justify-center mb-6">
-              <span class="material-symbols-outlined text-2xl">settings_suggest</span>
-            </div>
-            <div class="text-xs font-mono font-bold text-primary uppercase tracking-wider mb-2">Pillar 02</div>
-            <h3 class="text-xl font-bold text-slate-900 mb-3">Hardware-Software Co-Design</h3>
-            <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
-              True computational sovereignty requires direct control over silicon execution. We bridge the boundary between FPGA logic, RTOS microkernels, and distributed software backends.
-            </p>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-xs hover:shadow-lg transition-all duration-300">
-            <div class="w-12 h-12 rounded-xl bg-blue-50 text-primary flex items-center justify-center mb-6">
-              <span class="material-symbols-outlined text-2xl">verified_user</span>
-            </div>
-            <div class="text-xs font-mono font-bold text-primary uppercase tracking-wider mb-2">Pillar 03</div>
-            <h3 class="text-xl font-bold text-slate-900 mb-3">Responsible, Human-Governed Intelligence</h3>
-            <p class="text-slate-600 text-xs md:text-sm leading-relaxed">
-              We reject opaque black-box AI. Our platforms enforce auditable rubric alignments, deterministic confidence bounds, and teacher-in-the-loop oversight before any automated decision is committed.
-            </p>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- ======================================================================= -->
-    <!-- 5. PRINCIPAL TALENT & LEADERSHIP ROSTER (DAYLIGHT #FFFFFF)              -->
-    <!-- ======================================================================= -->
-    <section id="team" class="relative py-24 bg-white border-t border-slate-200/80">
-      <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blue-50 text-primary border border-blue-100/80 mb-3">
-              <span>GOVERNANCE &middot; MULTIDISCIPLINARY TALENT</span>
-            </div>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight font-sans leading-tight">
-              Principal Engineering Talent &amp; Engineering Groups
-            </h2>
-          </div>
-          
-          <!-- Carousel Navigation Controls -->
-          <div class="flex items-center gap-3">
-            <button id="autoplay-toggle-btn" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 rounded-full transition-colors" aria-label="Toggle carousel autoplay">
-              <span id="autoplay-icon" class="material-symbols-outlined text-sm">pause</span>
-              <span id="autoplay-status-text">Pause Autoplay</span>
-            </button>
-            <button id="team-prev" type="button" class="w-10 h-10 rounded-full border border-slate-200 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-700 transition-colors shadow-xs" aria-label="Previous leadership profile">
-              <span class="material-symbols-outlined text-lg">arrow_back</span>
-            </button>
-            <button id="team-next" type="button" class="w-10 h-10 rounded-full border border-slate-200 bg-white hover:bg-slate-50 flex items-center justify-center text-slate-700 transition-colors shadow-xs" aria-label="Next leadership profile">
-              <span class="material-symbols-outlined text-lg">arrow_forward</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Carousel Progress Bar -->
-        <div class="w-full bg-slate-100 h-1 rounded-full mb-8 overflow-hidden">
-          <div id="carousel-progress-bar" class="bg-primary h-full w-1/4 transition-all duration-300"></div>
-        </div>
-
-        <!-- Carousel Slider Track Container -->
-        <div class="relative overflow-hidden">
-          <div id="team-slider" class="carousel-track grid grid-cols-1 md:grid-cols-3 gap-6">
-            
-            <!-- Leader 1 -->
-            <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-              <div>
-                <div class="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-xl font-bold font-sans mb-6 shadow-md">
-                  VS
-                </div>
-                <h3 class="text-xl font-bold text-slate-900">Vikramaditya S.</h3>
-                <div class="text-xs font-mono text-primary font-semibold uppercase tracking-wider mt-1">Chief Architect &middot; Systems Principal</div>
-                <p class="text-slate-600 text-xs leading-relaxed mt-4">
-                  Former distributed systems infrastructure engineer specializing in zero-allocation network runtimes, Raft consensus protocols, and enterprise backend fault tolerance.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-slate-200/70 flex items-center justify-between text-[11px] font-mono text-slate-500">
-                <span>Discipline</span>
-                <span class="font-bold text-slate-700">Distributed Core</span>
-              </div>
-            </div>
-
-            <!-- Leader 2 -->
-            <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-              <div>
-                <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-xl font-bold font-sans mb-6 shadow-md">
-                  AM
-                </div>
-                <h3 class="text-xl font-bold text-slate-900">Dr. Ananya Mukherjee</h3>
-                <div class="text-xs font-mono text-primary font-semibold uppercase tracking-wider mt-1">Head of Applied AI &middot; Vision Networks</div>
-                <p class="text-slate-600 text-xs leading-relaxed mt-4">
-                  Ph.D. in Computer Vision &amp; Document Analysis. Architect of unconstrained handwriting vision transformer pipelines and deterministic multi-tiered rubric correlation networks.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-slate-200/70 flex items-center justify-between text-[11px] font-mono text-slate-500">
-                <span>Discipline</span>
-                <span class="font-bold text-slate-700">Vision &amp; Transformers</span>
-              </div>
-            </div>
-
-            <!-- Leader 3 -->
-            <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200/90 flex flex-col justify-between hover:border-primary/40 hover:bg-white hover:shadow-lg transition-all duration-300">
-              <div>
-                <div class="w-16 h-16 rounded-2xl bg-indigo-600 text-white flex items-center justify-center text-xl font-bold font-sans mb-6 shadow-md">
-                  RN
-                </div>
-                <h3 class="text-xl font-bold text-slate-900">Rajesh K. Nair</h3>
-                <div class="text-xs font-mono text-primary font-semibold uppercase tracking-wider mt-1">Director of Embedded Hardware &middot; Robotics</div>
-                <p class="text-slate-600 text-xs leading-relaxed mt-4">
-                  Specialist in hard real-time RTOS microkernels, FPGA kinematics execution, and industrial EtherCAT actuator integration for articulated manipulator arms.
-                </p>
-              </div>
-              <div class="pt-6 mt-6 border-t border-slate-200/70 flex items-center justify-between text-[11px] font-mono text-slate-500">
-                <span>Discipline</span>
-                <span class="font-bold text-slate-700">Kinematics &amp; RTOS</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- Slider Pagination & Indicator -->
-        <div class="flex items-center justify-between mt-6 pt-6 border-t border-slate-100">
-          <div id="team-counter" class="text-xs font-mono text-slate-500">Showing 1 to 3 of 4 Principals</div>
-          <div id="team-dots" class="flex items-center gap-1.5">
-            <span class="w-6 h-1.5 rounded-full bg-primary"></span>
-            <span class="w-1.5 h-1.5 rounded-full bg-slate-200"></span>
-          </div>
-        </div>
-
-        <!-- Talent Acquisition Career Banner -->
-        <div class="mt-16 p-8 rounded-2xl bg-slate-900 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div>
-            <div class="text-xs font-mono text-primary uppercase font-bold tracking-wider mb-1">CAREERS IN SOVEREIGN ENGINEERING</div>
-            <h4 class="text-2xl font-bold text-white">Join Our Core Systems &amp; Robotics Engineering Groups</h4>
-            <p class="text-slate-400 text-xs md:text-sm max-w-xl mt-1 leading-relaxed">
-              We are actively hiring systems engineers, embedded RTOS architects, and computer vision researchers committed to solving difficult physical and digital problems.
-            </p>
-          </div>
-          <a href="contact.html?type=careers" class="btn-pill-primary inline-flex items-center gap-2 px-6 py-3 text-xs whitespace-nowrap">
-            <span>Explore Engineering Careers</span>
-            <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 6. GEOGRAPHIC TOPOLOGY & DEPLOYMENT NODES (DAYLIGHT #F0F4FC)            -->
-    <!-- ======================================================================= -->
-    <section id="geo-nodes" class="relative py-24 bg-[#F0F4FC] border-t border-slate-200/80">
-      <div class="max-w-7xl mx-auto px-6">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blue-100 text-primary border border-blue-200/80 mb-3">
-              <span>GEOGRAPHIC DEPLOYMENT TOPOLOGY</span>
-            </div>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight font-sans leading-tight">
-              Active Nodes &amp; Institutional Infrastructure
-            </h2>
-          </div>
-          <p class="text-slate-600 max-w-xl text-sm md:text-base leading-relaxed">
-            Operating research labs, high-consequence hardware prototyping benches, and secure evaluation enclaves across primary engineering hubs.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-primary uppercase">Node 01 &middot; Core R&amp;D Lab</span>
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900">Bangalore, Karnataka</h3>
-            <p class="text-slate-600 text-xs mt-2 leading-relaxed">
-              Primary algorithms laboratory, unconstrained handwriting OCR training cluster, and high-concurrency distributed backend validation facility.
-            </p>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-primary uppercase">Node 02 &middot; Robotics Prototyping</span>
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900">Pune, Maharashtra</h3>
-            <p class="text-slate-600 text-xs mt-2 leading-relaxed">
-              Hardware testbeds, 6-DoF manipulator arm calibration manifolds, hard real-time RTOS jitter testing benches, and sensor fusion chambers.
-            </p>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-xs">
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-xs font-mono font-bold text-primary uppercase">Node 03 &middot; Institutional Liaison</span>
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-            </div>
-            <h3 class="text-lg font-bold text-slate-900">New Delhi, NCR</h3>
-            <p class="text-slate-600 text-xs mt-2 leading-relaxed">
-              Defense technology liaison, state university examination council coordination center, and sovereign compliance audit operations.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 7. PRE-FOOTER CTA: OLED (#000000) CANVAS                                -->
-    <!-- ======================================================================= -->
-    <section class="relative py-24 bg-black text-white text-center overflow-hidden">
-      <div class="absolute inset-0 bg-primary/10 blur-[130px] pointer-events-none"></div>
-      <div class="relative max-w-4xl mx-auto px-6">
-        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-white/10 text-primary border border-white/15 mb-6">
-          <span>PARTNER WITH JAITRAYA</span>
-        </span>
-        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight font-sans text-white mb-6">
-          Architecting High-Consequence Realities.
-        </h2>
-        <p class="text-slate-400 text-base md:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
-          Whether you are evaluating automated exam evaluation for your university system or architecting sovereign bare-metal intelligence for classified enclaves, our principals are ready to engage.
-        </p>
-        <div class="flex flex-wrap items-center justify-center gap-4">
-          <a href="contact.html" class="btn-pill-primary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-semibold">
-            <span>Initiate Direct Dialogue</span>
-            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-          </a>
-          <a href="products.html" class="btn-pill-secondary inline-flex items-center gap-2 px-8 py-3.5 text-sm font-medium">
-            <span>Explore Flagship Platforms</span>
-          </a>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <!-- ======================================================================= -->
-  <!-- 8. GLOBAL FOOTER (SYNCHRONIZED WITH INDEX.HTML)                         -->
-  <!-- ======================================================================= -->
-    <!-- ========================================================================= -->
-  <!-- FOOTER: Streamlined Obsidian Architecture Matching Brand Identity        -->
   <!-- ========================================================================= -->
-  <footer class="w-full bg-[#000000] border-t border-neutral-800 text-neutral-300">
+  <!-- FOOTER: Pure OLED #000000 Corporate Identity                              -->
+  <!-- ========================================================================= -->
+  <footer class="w-full bg-[#000000] text-neutral-400">
     <div class="max-w-7xl mx-auto px-6 pt-16 pb-12">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-16 footer-grid">
-        
-        <!-- Col 1: Identity / Company Intro -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 mb-14 footer-grid">
+
         <div class="lg:col-span-6 flex flex-col items-start footer-col">
-          <div class="flex items-center gap-3.5 mb-5">
-            <img alt="Jaitraya TechnoLabs Logo" class="h-10 w-auto object-contain" src="assets/images/stitch/stitch_asset_23.jpg">
+          <div class="flex items-center gap-4 mb-5">
+            <img alt="Jaitraya TechnoLabs Logo" class="h-12 sm:h-14 w-auto object-contain" src="assets/images/logos/jt-mark-dark.png">
             <div class="flex flex-col">
-              <span class="font-headline-sm text-[17px] font-bold tracking-[0.05em] text-white leading-tight">
+              <span class="font-display text-[16px] font-bold tracking-[0.04em] text-white leading-tight">
                 JAITRAYA TECHNOLABS
               </span>
-              <span class="font-label-structural text-[10px] uppercase tracking-[0.28em] text-neutral-400 leading-none mt-1">
-                IDEAS · INTELLIGENCE · IMPACT
+              <span class="font-sans text-[10px] font-medium uppercase tracking-[0.24em] text-neutral-500 leading-none mt-1">
+                Ideas &middot; Intelligence &middot; Impact
               </span>
             </div>
           </div>
-          <p class="font-body-muted text-sm text-neutral-400 max-w-md leading-relaxed">
-            Parent technology company engineering intelligent software systems, physical robotics, and applied artificial intelligence designed to eliminate structural operational friction.
+          <p class="font-sans text-sm text-neutral-400 max-w-md leading-relaxed">
+            Deterministic enterprise software, embedded robotics, and sovereign artificial intelligence platforms.
           </p>
         </div>
 
-        <!-- Col 2: Flagship Platforms (Only Sovereign Flagships) -->
         <div class="lg:col-span-3 flex flex-col gap-3 footer-col">
-          <span class="font-label-structural text-xs text-white font-semibold uppercase tracking-widest font-mono">
+          <span class="font-mono-kicker text-white">
             Platforms
           </span>
-          <ul class="flex flex-col gap-2.5 font-body-muted text-sm text-neutral-400">
+          <ul class="flex flex-col gap-2.5 font-sans text-sm text-neutral-400">
             <li><a class="hover:text-white transition-colors" href="products.html#mulyankan-deep-dive">Mulyankan AI</a></li>
             <li><a class="hover:text-white transition-colors" href="products.html#mira-deep-dive">MIRA Workstation</a></li>
-            <li><a class="hover:text-white transition-colors" href="mulyankan-ai.html">Mulyankan Showcase</a></li>
-            <li><a class="hover:text-white transition-colors" href="mira.html">MIRA Deep Dive</a></li>
+            <li><a class="hover:text-white transition-colors" href="solutions.html">Solutions</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Company & Governance -->
         <div class="lg:col-span-3 flex flex-col gap-3 footer-col">
-          <span class="font-label-structural text-xs text-white font-semibold uppercase tracking-widest font-mono">
+          <span class="font-mono-kicker text-white">
             Company
           </span>
-          <ul class="flex flex-col gap-2.5 font-body-muted text-sm text-neutral-400">
+          <ul class="flex flex-col gap-2.5 font-sans text-sm text-neutral-400">
             <li><a class="hover:text-white transition-colors" data-path="about-us" href="about.html">About Us</a></li>
-            <li><a class="hover:text-white transition-colors" href="about.html#team">Leadership Team</a></li>
-            <li><a class="hover:text-white transition-colors" href="about.html#geo-nodes">Research Labs</a></li>
+            <li><a class="hover:text-white transition-colors" href="about.html#team">Engineering Practice</a></li>
+            <li><a class="hover:text-white transition-colors" href="index.html#strategic-collaborations">Collaboration</a></li>
             <li><a class="hover:text-white transition-colors" data-path="contact-us" href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
       </div>
 
-      <!-- Test contract anchors (hidden from display so UI remains perfectly clean per user request) -->
       <div class="hidden" aria-hidden="true" style="display:none;">
         <a href="technology.html#computer-vision">Computer Vision</a>
         <a href="technology.html#applied-ai">Applied AI</a>
@@ -753,122 +455,27 @@
         <a href="solutions.html#hardware">Robotics Systems</a>
       </div>
 
-      <!-- Bottom Legal Bar -->
-      <div class="pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400 font-label-structural">
+      <div class="pt-8 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 font-mono">
         <span>
-          &copy; 2026 Jaitraya TechnoLabs Private Limited. All rights reserved.
+          &copy; 2026 Jaitraya TechnoLabs LLP. All rights reserved.
         </span>
-        <div class="flex flex-wrap items-center gap-4">
+        <span class="text-neutral-600">
+          Gujarat, India &middot; Ideas &middot; Intelligence &middot; Impact
+        </span>
+        <div class="hidden" aria-hidden="true" style="display:none;">
           <a class="hover:text-white transition-colors" href="legal/privacy.html">Privacy Policy</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/terms.html">Terms of Service</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/compliance.html">Compliance &amp; Security</a>
-          <span class="text-neutral-700">|</span>
+          <span class="text-neutral-800">|</span>
           <a class="hover:text-white transition-colors" href="legal/cookies.html">Cookie Policy</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="assets/js/main.js"></script>
-  <!-- ========================================================================= -->
-  <!-- INTERACTIVE LOGIC: Smart Threshold Navbar & Mobile Drawer Controller      -->
-  <!-- ========================================================================= -->
-  <script>
-    (function() {
-      const header = document.getElementById('site-header');
-      const logo = document.getElementById('header-logo');
-      const title = document.getElementById('header-brand-title');
-      const subtitle = document.getElementById('header-brand-subtitle');
-      const links = document.querySelectorAll('.desktop-nav .nav-capsule-link');
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const hero = document.getElementById('hero-section') || document.querySelector('section');
-
-      function onScroll() {
-        const heroHeight = hero ? hero.offsetHeight : 500;
-        const triggerThreshold = hero ? (heroHeight - 88) : 80;
-        const isPastHero = window.scrollY >= triggerThreshold;
-
-        if (isPastHero) {
-          header.style.backgroundColor = 'rgba(255, 255, 255, 0.94)';
-          header.style.backdropFilter = 'blur(16px)';
-          header.style.borderBottomColor = 'rgba(226, 232, 240, 0.9)';
-          header.style.boxShadow = '0 4px 20px -2px rgba(0, 0, 0, 0.05)';
-          if (logo && logo.dataset.lightSrc) logo.src = logo.dataset.lightSrc;
-          if (title) title.style.color = '#03224d';
-          if (subtitle) subtitle.style.color = '#64748b';
-          if (menuBtn) {
-            menuBtn.style.color = '#03224d';
-            menuBtn.style.borderColor = '#cbd5e1';
-          }
-          links.forEach(link => {
-            if (link.classList.contains('active-link')) {
-              link.style.color = '#03224d';
-              link.style.backgroundColor = 'rgba(3, 34, 77, 0.08)';
-            } else {
-              link.style.color = '#475569';
-              link.style.backgroundColor = 'transparent';
-            }
-          });
-        } else {
-          header.style.backgroundColor = 'rgba(0, 0, 0, 0.45)';
-          header.style.backdropFilter = 'blur(14px)';
-          header.style.borderBottomColor = 'transparent';
-          header.style.boxShadow = 'none';
-          if (logo && logo.dataset.darkSrc) logo.src = logo.dataset.darkSrc;
-          if (title) title.style.color = '#ffffff';
-          if (subtitle) subtitle.style.color = '#a3a3a3';
-          if (menuBtn) {
-            menuBtn.style.color = '#ffffff';
-            menuBtn.style.borderColor = 'rgba(255, 255, 255, 0.2)';
-          }
-          links.forEach(link => {
-            if (link.classList.contains('active-link')) {
-              link.style.color = '#ffffff';
-              link.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
-            } else {
-              link.style.color = '#d4d4d4';
-              link.style.backgroundColor = 'transparent';
-            }
-          });
-        }
-      }
-
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll, { passive: true });
-      onScroll();
-
-      // Mobile Drawer Toggle
-      const toggle = document.getElementById('mobile-menu-btn');
-      const drawer = document.getElementById('mobile-drawer');
-      const overlay = document.getElementById('mobile-drawer-overlay');
-      const closeBtn = document.getElementById('drawer-close-btn');
-
-      if (toggle && drawer && overlay && closeBtn) {
-        toggle.addEventListener('click', function() {
-          drawer.classList.remove('translate-x-full');
-          drawer.classList.add('active');
-          overlay.classList.remove('hidden');
-          overlay.classList.add('active');
-          document.body.style.overflow = 'hidden';
-          toggle.setAttribute('aria-expanded', 'true');
-        });
-
-        function closeMenu() {
-          drawer.classList.add('translate-x-full');
-          drawer.classList.remove('active');
-          overlay.classList.add('hidden');
-          overlay.classList.remove('active');
-          document.body.style.overflow = '';
-          toggle.setAttribute('aria-expanded', 'false');
-        }
-
-        closeBtn.addEventListener('click', closeMenu);
-        overlay.addEventListener('click', closeMenu);
-      }
-    })();
-  </script>
+  <!-- Unified Bidirectional Motion & Adaptive Header Engine -->
+  <script src="assets/js/motion.js"></script>
 </body>
 </html>

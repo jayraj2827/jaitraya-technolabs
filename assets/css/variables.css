@@ -4,13 +4,13 @@
  * Benchmarks: GradeLab, GoGrade, Teknolab, Stripe, Apple
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Playfair+Display:ital,wght@0,600;1,600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 :root {
   /* ==========================================================================
      Official Logo-Derived Brand Tokens
      ========================================================================== */
-  --color-jt-navy: #002869;            /* 'J' Monogram */
+  --color-jt-navy: #203864;            /* 'J' Monogram */
   --color-jt-navy-deep: #001C47;       /* Deep Navy Hover / Dark Mode */
   --color-jt-navy-subtle: #F0F4F8;     /* Soft Navy Tint */
   --color-jt-charcoal: #02060F;        /* 'T' Monogram & "JAITRAYA" */
@@ -47,12 +47,12 @@
      Brand & Product Accent Tokens
      ========================================================================== */
   /* Brand Primary: Official High-Contrast Navy Blue */
-  --color-brand: #002869;
+  --color-brand: #203864;
   --color-brand-hover: #001C47;
   --color-brand-subtle: #F0F4F8;
   --color-brand-light: #F0F4F8;
   --color-brand-deep: #001538;
-  --color-accent: #002869;
+  --color-accent: #203864;
   --color-accent-hover: #001C47;
   --color-accent-subtle: #F0F4F8;
 
@@ -151,12 +151,12 @@
   --slider-pos: 50%;
 
   /* ==========================================================================
-     Typography Standards (Plus Jakarta Sans / Inter / Playfair System)
+     Typography Standards (Archivo / Work Sans / JetBrains Mono)
      ========================================================================== */
-  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
-  --font-editorial: 'Playfair Display', Georgia, "Times New Roman", serif;
-  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --font-heading: 'Archivo', 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: 'Archivo', 'Work Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
   /* ==========================================================================
      Spacing & Layout Standards

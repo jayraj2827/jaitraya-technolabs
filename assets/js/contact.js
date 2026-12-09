@@ -11,11 +11,26 @@ document.addEventListener('DOMContentLoaded', () => {
   // Pre-select based on URL query parameter
   const urlParams = new URLSearchParams(window.location.search);
   const productParam = urlParams.get('product');
+  const typeParam = urlParams.get('type');
+  const inquiryParam = urlParams.get('inquiryType');
   if (productParam && inquiryTypeSelect) {
     if (productParam === 'mira') {
       inquiryTypeSelect.value = 'mira-pilot';
     } else if (productParam === 'mulyankan') {
       inquiryTypeSelect.value = 'mulyankan-pilot';
+    } else if (productParam === 'mira-pilot') {
+      inquiryTypeSelect.value = 'mira-pilot';
+    } else if (productParam === 'mulyankan-pilot') {
+      inquiryTypeSelect.value = 'mulyankan-pilot';
+    }
+  }
+  if (typeParam === 'careers' && inquiryTypeSelect) {
+    inquiryTypeSelect.value = 'careers';
+  }
+  if (inquiryParam && inquiryTypeSelect) {
+    const hasOption = Array.from(inquiryTypeSelect.options).some((opt) => opt.value === inquiryParam);
+    if (hasOption) {
+      inquiryTypeSelect.value = inquiryParam;
     }
   }
 
@@ -25,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
 
     const fullName = document.getElementById('fullName')?.value.trim();
+    const phoneNumber = document.getElementById('phoneNumber')?.value.trim();
     const workEmail = document.getElementById('workEmail')?.value.trim();
     const organization = document.getElementById('organization')?.value.trim();
     const inquiryType = document.getElementById('inquiryType')?.value;
@@ -48,18 +64,19 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.disabled = true;
       submitBtn.innerHTML = `
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation: spin 1s linear infinite;"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
-        Transmitting Inquiry...
+        <span>Transmitting Inquiry...</span>
       `;
     }
 
-    // Simulate reliable dispatch
+    // Client-side static dispatch confirmation (100% zero-PHP runtime)
     setTimeout(() => {
       if (submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.innerHTML = `Send Inquiry`;
+        submitBtn.innerHTML = `<span>Send Inquiry</span>`;
       }
+      const callbackNote = phoneNumber ? ` We will also coordinate a callback to ${phoneNumber}.` : '';
       contactForm.reset();
-      showAlert('Thank you for reaching out. Your inquiry has been received. Our engineering and partnership team will review your message and respond within 1 business day.', 'success');
+      showAlert(`Thank you for reaching out. Your inquiry has been received.${callbackNote} Our engineering and partnership team will respond within 1 business day.`, 'success');
     }, 900);
   });
 

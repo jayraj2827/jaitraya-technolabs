@@ -600,9 +600,10 @@ runner.test('T1.8.1', 'Flagship showcase cards for both Mulyankan AI and MIRA pr
   t.assertMatches(html, /MIRA/i, 'MIRA showcase card present');
 });
 
-runner.test('T1.8.2', 'Comparative technical specification matrix present in products.html', (t) => {
+runner.test('T1.8.2', 'Dedicated platform sections for Mulyankan AI and MIRA present in products.html', (t) => {
   const html = getFileContent('products.html');
-  t.assertMatches(html, /<table[\s\S]*?<\/table>/, 'Technical specification table present in products.html');
+  t.assertMatches(html, /id=["']mulyankan-deep-dive["']/, 'Mulyankan AI platform section present');
+  t.assertMatches(html, /id=["']mira-deep-dive["']/, 'MIRA Workstation platform section present');
 });
 
 runner.test('T1.8.3', 'Pilot and deployment CTAs configured in products.html', (t) => {
@@ -616,10 +617,10 @@ runner.test('T1.8.4', 'External live portal reference https://mulyankanai.in/ pr
   t.assertMatches(html, /href=["']https:\/\/mulyankanai\.in\/?["']/, 'Live portal link present in products.html');
 });
 
-runner.test('T1.8.5', 'Architectural comparison dimensions evaluated in spec matrix', (t) => {
+runner.test('T1.8.5', 'Core deployment and modality specifications documented for both platforms', (t) => {
   const html = getFileContent('products.html');
-  t.assertMatches(html, /Execution\s+Model|Hosting|Sovereignty/i, 'Execution/sovereignty comparison row present');
-  t.assertMatches(html, /Supported\s+Modalities|Input\s+Modalities/i, 'Modalities comparison row present');
+  t.assertMatches(html, /Hosting|Enclave|Offline/i, 'Hosting and sovereignty specifications present');
+  t.assertMatches(html, /Supported\s+Input|Modalities|Tri-Modal/i, 'Input modality specifications present');
 });
 
 // Feature 9: Internal Navigation Link Graph
@@ -1068,15 +1069,15 @@ runner.test('T2.7.5', 'Phase visualizer tabs panel mutex (removes active from si
 // Feature 8 Boundaries
 runner.setFeature('BOUND-08', 'Products Directory Boundary Cases');
 
-runner.test('T2.8.1', 'Technical specification table has balanced columns across thead and tbody', (t) => {
+runner.test('T2.8.1', 'Both flagship platforms include balanced metric and hosting summaries in products.html', (t) => {
   const html = getFileContent('products.html');
-  const thCount = (html.match(/<th\b/gi) || []).length;
-  t.assert(thCount >= 3, 'Table must have at least 3 column headers (Metric, Mulyankan, MIRA)');
+  const dlCount = (html.match(/<dl\b/gi) || []).length;
+  t.assert(dlCount >= 2, 'Each platform showcase provides a structured specification summary list');
 });
 
-runner.test('T2.8.2', 'Technical specification table enclosed in overflow wrapper for small screens', (t) => {
+runner.test('T2.8.2', 'Products directory prevents horizontal page overflow on mobile', (t) => {
   const html = getFileContent('products.html');
-  t.assertMatches(html, /class=["'][^"']*(table-responsive|overflow-x)[^"']*["']|<div[^>]*style=["'][^"']*overflow-x\s*:\s*auto/, 'Table wrapped in responsive container');
+  t.assertMatches(html, /class=["'][^"']*overflow-x-hidden[^"']*["']/, 'Products body enforces horizontal overflow containment');
 });
 
 runner.test('T2.8.3', 'Product CTA links have non-empty href destinations', (t) => {

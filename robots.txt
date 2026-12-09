@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jaitraya.com/sitemap.xml
+Sitemap: https://jaitrayatech.com/sitemap.xml

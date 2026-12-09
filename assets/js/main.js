@@ -24,25 +24,24 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Sticky Header Elevation on Scroll (Full-Bleed Hero Aware)
   // ==========================================================================
   const header = document.querySelector('.site-header');
-  const heroSection = document.querySelector('.hero-fullbleed-section') || document.querySelector('.hero-inner-dark');
+  const heroSection = document.querySelector('#hero-section') || document.querySelector('.hero-fullbleed-section') || document.querySelector('.hero-inner-dark') || document.querySelector('section');
   const handleHeaderScroll = () => {
     if (!header) return;
     const isHeroOverlay = header.classList.contains('header-hero-overlay') && heroSection;
     const threshold = isHeroOverlay ? (heroSection.offsetHeight - 72) : 20;
-
     const brandLogo = header.querySelector('.brand-logo-img');
 
-    if (window.scrollY > threshold && window.scrollY > 20) {
+    if (window.scrollY > 20 && window.scrollY > threshold) {
       header.classList.add('scrolled');
       document.documentElement.classList.add('scrolled-page');
-      if (brandLogo && isHeroOverlay && brandLogo.getAttribute('src') !== 'assets/images/logos/jaitraya-logo-light.png') {
-        brandLogo.src = 'assets/images/logos/jaitraya-logo-light.png';
+      if (brandLogo && brandLogo.dataset.lightSrc && brandLogo.getAttribute('src') !== brandLogo.dataset.lightSrc) {
+        brandLogo.src = brandLogo.dataset.lightSrc;
       }
     } else {
       header.classList.remove('scrolled');
       document.documentElement.classList.remove('scrolled-page');
-      if (brandLogo && isHeroOverlay && brandLogo.getAttribute('src') !== 'assets/images/logos/jaitraya-logo-darkmode-horizontal.png') {
-        brandLogo.src = 'assets/images/logos/jaitraya-logo-darkmode-horizontal.png';
+      if (brandLogo && brandLogo.dataset.darkSrc && brandLogo.getAttribute('src') !== brandLogo.dataset.darkSrc) {
+        brandLogo.src = brandLogo.dataset.darkSrc;
       }
     }
   };
@@ -96,28 +95,46 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ==========================================================================
-  // 3. Cascading Scroll-Reveal System
+  // 3. Cascading Bidirectional Scroll-Reveal System
   // ==========================================================================
   const revealElements = document.querySelectorAll('[data-reveal]');
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  if (!prefersReducedMotion && 'IntersectionObserver' in window && revealElements.length > 0) {
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-revealed');
-          observer.unobserve(entry.target);
+  if (revealElements.length > 0) {
+    let revealPending = false;
+    const syncReveal = () => {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      revealElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        const active = el.classList.contains('is-revealed');
+        if (!active) {
+          if (rect.top <= vh * 0.88 && rect.bottom >= vh * 0.14) {
+            el.classList.add('is-revealed');
+            el.removeAttribute('data-scroll-pos');
+          } else {
+            el.setAttribute('data-scroll-pos', rect.bottom < vh * 0.14 ? 'above' : 'below');
+          }
+        } else {
+          if (rect.top > vh * 0.94) {
+            el.setAttribute('data-scroll-pos', 'below');
+            el.classList.remove('is-revealed');
+          } else if (rect.bottom < vh * 0.08) {
+            el.setAttribute('data-scroll-pos', 'above');
+            el.classList.remove('is-revealed');
+          }
         }
       });
-    }, {
-      root: null,
-      threshold: 0.08,
-      rootMargin: '0px 0px -20px 0px'
-    });
-
-    revealElements.forEach(el => revealObserver.observe(el));
-  } else {
-    revealElements.forEach(el => el.classList.add('is-revealed'));
+    };
+    const scheduleReveal = () => {
+      if (!revealPending) {
+        revealPending = true;
+        requestAnimationFrame(() => {
+          revealPending = false;
+          syncReveal();
+        });
+      }
+    };
+    window.addEventListener('scroll', scheduleReveal, { passive: true });
+    window.addEventListener('resize', scheduleReveal, { passive: true });
+    syncReveal();
   }
 
   // ==========================================================================

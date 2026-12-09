@@ -72,7 +72,7 @@ files.forEach(f => {
     let foundBrandLogo = false;
     for (const imgMatch of imgMatches) {
       const attrs = parseTagAttributes(imgMatch[1]);
-      if (attrs.src && (attrs.src.includes('jaitraya-logo') || attrs.src.includes('stitch_asset_23'))) {
+      if (attrs.src && (attrs.src.includes('jaitraya-logo') || attrs.src.includes('jt-mark-'))) {
         foundBrandLogo = true;
         // Verify file exists
         const resolvedLogo = path.resolve(fileDir, attrs.src.split('?')[0]);
