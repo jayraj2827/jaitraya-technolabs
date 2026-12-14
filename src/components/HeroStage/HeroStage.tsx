@@ -35,8 +35,8 @@ export function HeroStage({
   railCenterLabel = 'Scroll',
   railRightText
 }: HeroStageProps) {
-  const { pathname } = useLocation();
-  const heroKey = `${pathname}:${routeKey}`;
+  const { pathname, hash, key: navKey } = useLocation();
+  const heroKey = hash ? `${pathname}:${routeKey}` : `${pathname}:${routeKey}:${navKey}`;
   useHeroScrub(heroKey);
 
   return (

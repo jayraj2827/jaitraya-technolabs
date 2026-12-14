@@ -418,15 +418,15 @@
   }
 }
 
-.hero-enter-1 { animation: heroTextRise 0.88s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both; }
+.hero-enter-1 { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.06s both; }
 .hero-enter-title-1,
-.hero-enter-2 { animation: heroTextRise 0.92s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both; }
-.hero-enter-title-2 { animation: heroTextRise 0.92s cubic-bezier(0.22, 1, 0.36, 1) 0.42s both; }
-.hero-enter-3 { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.60s both; }
-.hero-enter-4 > *:nth-child(1) { animation: heroTextRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.78s both; }
-.hero-enter-4 > *:nth-child(2) { animation: heroTextRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.92s both; }
-.hero-enter-4 > *:nth-child(3) { animation: heroTextRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 1.06s both; }
-.hero-enter-5 { animation: heroTextRise 0.90s cubic-bezier(0.22, 1, 0.36, 1) 1.04s both; }
+.hero-enter-2 { animation: heroTextRise 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both; }
+.hero-enter-title-2 { animation: heroTextRise 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.40s both; }
+.hero-enter-3 { animation: heroTextRise 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.58s both; }
+.hero-enter-4 > *:nth-child(1) { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.76s both; }
+.hero-enter-4 > *:nth-child(2) { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.90s both; }
+.hero-enter-4 > *:nth-child(3) { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 1.04s both; }
+.hero-enter-5 { animation: heroTextRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.98s both; }
 
 /* Row-by-Row Sequential Scroll Cascade */
 .reveal-rows > * {
@@ -550,55 +550,4 @@
   background-color: var(--jt-cobalt-hover);
   transform: translate3d(0, -4px, 0);
   box-shadow: 0 20px 40px -14px rgba(32, 56, 100, 0.36);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .btn-editorial-light,
-  .btn-editorial-monochrome,
-  .btn-editorial-ink,
-  .btn-editorial-ghost-dark,
-  .btn-editorial-ghost-light,
-  .nav-cta-pill {
-    background-image: none !important;
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
-    transform: none !important;
-  }
-
-  .btn-editorial-light:hover { background-color: #2C4A82; }
-  .btn-editorial-monochrome:hover { background-color: #E2E8F0; }
-  .btn-editorial-ink:hover { background-color: #2C4A82; }
-  .btn-editorial-ghost-dark:hover { background-color: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.7); }
-  .btn-editorial-ghost-light:hover { background-color: #EAF0F8; color: #203864; border-color: #203864; }
-  .nav-cta-pill:hover { background-color: var(--nav-cta-hover-bg, #203864); }
-
-  .btn-editorial-light > *,
-  .btn-editorial-monochrome > *,
-  .btn-editorial-ink > *,
-  .btn-editorial-ghost-dark > *,
-  .btn-editorial-ghost-light > *,
-  .nav-cta-pill > *,
-  .service-card-clean:hover,
-  .service-card-cta:hover,
-  .service-card-clean:hover .service-icon-box {
-    transform: none !important;
-  }
-
-  .hero-enter-1,
-  .hero-enter-title-1,
-  .hero-enter-title-2,
-  .hero-enter-2,
-  .hero-enter-3,
-  .hero-enter-4 > *,
-  .hero-enter-5,
-  .hero-kicker-dot,
-  .hero-stage-rim,
-  .hero-ambient-glow,
-  .hero-ambient-glow::after,
-  .reveal-rows > * {
-    animation: none !important;
-    transition: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-    filter: none !important;
-  }
 }

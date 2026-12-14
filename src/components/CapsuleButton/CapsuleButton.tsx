@@ -66,14 +66,10 @@ export function CapsuleButton({
     el.style.setProperty('--btn-mx', `${relX.toFixed(1)}px`);
     el.style.setProperty('--btn-my', `${relY.toFixed(1)}px`);
 
-    const reduced =
-      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduced) {
-      const magX = (relX / rect.width - 0.5) * 5;
-      const magY = (relY / rect.height - 0.5) * 3.5;
-      el.style.setProperty('--mag-x', `${magX.toFixed(2)}px`);
-      el.style.setProperty('--mag-y', `${magY.toFixed(2)}px`);
-    }
+    const magX = (relX / rect.width - 0.5) * 5;
+    const magY = (relY / rect.height - 0.5) * 3.5;
+    el.style.setProperty('--mag-x', `${magX.toFixed(2)}px`);
+    el.style.setProperty('--mag-y', `${magY.toFixed(2)}px`);
   }
 
   function handleMouseLeave(e: MouseEvent<HTMLElement>) {

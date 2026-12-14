@@ -243,13 +243,6 @@
   50% { transform: translateY(4px); opacity: 1; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-ambient-glow::after,
-  .hero-rail-center svg {
-    animation: none !important;
-  }
-}
-
 .hero-rail-right {
   display: none;
 }

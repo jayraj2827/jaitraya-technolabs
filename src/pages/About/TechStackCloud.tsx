@@ -14,7 +14,7 @@ const TECH_LOGOS: TechLogoItem[] = [
   { id: 'nodejs', name: 'Node.js', offsetClass: 'stack-node-down' },
   { id: 'mongodb', name: 'MongoDB', offsetClass: 'stack-node-mid' },
   { id: 'postgresql', name: 'PostgreSQL', offsetClass: 'stack-node-down' },
-  { id: 'mysql', name: 'MySQL', offsetClass: 'stack-node-up' },
+  { id: 'llm', name: 'LLMs & AI', offsetClass: 'stack-node-up' },
   { id: 'docker', name: 'Docker', offsetClass: 'stack-node-mid' },
   { id: 'aws', name: 'AWS', offsetClass: 'stack-node-down' }
 ];
@@ -135,14 +135,15 @@ function TechBrandMark({ id }: { id: string }) {
           <path d="M12 27.5C12 30.3 17.4 32.5 24 32.5C30.6 32.5 36 30.3 36 27.5" stroke="#2563EB" strokeWidth="1.9" />
         </svg>
       );
-    case 'mysql':
+    case 'llm':
       return (
         <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="16" fill="#203864" fillOpacity="0.1" stroke="#203864" strokeWidth="2" />
           <path
-            d="M11 33C11.5 24.5 17.2 15.2 26.5 13.5C31.2 12.6 35.8 14.7 37.5 17.6C33.8 16.9 31.1 17.9 29.8 19.6C31.9 22 32.2 26.3 29.4 29.5C31.4 30.5 34.4 30.4 36.8 29C35.2 33 30.6 34.5 26.2 32.6C24.2 29.8 24.4 25.8 25.5 22.8C20.2 24.1 16.1 28.4 14.5 33.4L11 33Z"
-            fill="#00758F"
+            d="M24 12.5C24.8 18.6 29.4 23.2 35.5 24C29.4 24.8 24.8 29.4 24 35.5C23.2 29.4 18.6 24.8 12.5 24C18.6 23.2 23.2 18.6 24 12.5Z"
+            fill="#203864"
           />
-          <circle cx="29.8" cy="17.1" r="1.1" fill="#F29111" />
+          <circle cx="33.5" cy="14.5" r="2" fill="#3B82F6" />
         </svg>
       );
     case 'docker':

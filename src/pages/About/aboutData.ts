@@ -14,7 +14,7 @@ export const ABOUT_DATA = {
       'We build custom software, mobile and web apps, embedded robotics, and applied AI tools that help teams work smarter.',
     railLabel: 'Identity',
     railLinks: [{ label: 'Idea · Intelligence · Impact', href: '#practice' }],
-    railRightText: 'CMXCIX Partner'
+    railRightText: ''
   },
 
   story: {

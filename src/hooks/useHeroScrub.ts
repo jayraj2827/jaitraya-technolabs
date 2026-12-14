@@ -11,10 +11,6 @@ export function useHeroScrub(routeKey: string) {
     const elHero = hero;
     const elContent = heroContent;
 
-    const prefersReducedMotion =
-      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReducedMotion) return;
-
     let scrubPending = false;
 
     function updateHeroScrub() {

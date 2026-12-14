@@ -307,11 +307,12 @@
   transform: scale(1.2);
 }
 
-/* Section 3: What We Do (Sticky Right Summary + 6 Architectural Cards Left) */
+/* Section 3: What We Do (Sticky Vertically Centered Right Summary + 6 Architectural Cards Left) */
 @media (min-width: 1024px) {
   .services-sticky {
     position: sticky;
-    top: 8rem;
+    top: clamp(8.5rem, calc(50vh - 7.5rem), 17rem);
+    align-self: start;
   }
 }
 

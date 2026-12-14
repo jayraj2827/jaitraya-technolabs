@@ -24,7 +24,7 @@ export const SOLUTIONS_DATA = {
   meta: {
     title: 'Solutions — Jaitraya TechnoLabs | Software, Hardware & Applied AI',
     description:
-      'Custom software, mobile and web apps, UI/UX design, robotics hardware, and EdTech & AI platforms tailored cleanly around how your team actually works.',
+      'Custom software, mobile and web apps, UI/UX design, robotics hardware, and LLM & Applied AI platforms tailored cleanly around how your team actually works.',
     canonicalPath: '/solutions'
   },
 
@@ -33,7 +33,7 @@ export const SOLUTIONS_DATA = {
     titleLead: 'From the first idea to software built',
     titleMuted: 'around how you work.',
     subtitle:
-      'We build mobile apps, web platforms, intuitive UI/UX design, custom business software, robotics, and EdTech tools—crafted around your team and built to scale cleanly.',
+      'We build mobile apps, web platforms, intuitive UI/UX design, custom business software, robotics, and practical LLM & AI tools—crafted around your team and built to scale cleanly.',
     railLabel: 'Verticals',
     railLinks: [
       { label: 'Software', href: '#software' },
@@ -111,9 +111,9 @@ export const SOLUTIONS_DATA = {
       id: 'applied-ai',
       surface: 'paper',
       kicker: 'EdTech & Applied AI',
-      title: 'Applied AI & EdTech Systems',
+      title: 'Applied AI, LLMs & EdTech Systems',
       description:
-        'Platforms that make teaching, learning, and knowledge retrieval work better—simple for teachers, engaging for learners, and running securely under your control.',
+        'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own hardware.',
       secondaryLinks: [
         { label: 'Mulyankan AI', to: '/mulyankan-ai' },
         { label: 'MIRA Workstation', to: '/mira' },
@@ -126,9 +126,9 @@ export const SOLUTIONS_DATA = {
             'Handwritten answer-sheet reading, rubric alignment, interactive classrooms, and academic tools designed around real educators.'
         },
         {
-          title: 'Zero-Cloud Local Inference',
+          title: 'Custom & Private LLM Systems',
           description:
-            'Open-weight models and local vector search operating completely on-premise with zero external data sharing.'
+            'Domain-tuned LLM assistants, document Q&A (RAG), and local open-weight model inference operating privately under your team’s control.'
         },
         {
           title: 'Human-in-the-Loop Moderation',

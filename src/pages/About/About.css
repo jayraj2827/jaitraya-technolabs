@@ -150,12 +150,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .stack-node-icon svg {
-    animation: none;
-  }
-}
-
 .stack-node-name {
   font-family: var(--jt-font-sans);
   font-size: 0.75rem;

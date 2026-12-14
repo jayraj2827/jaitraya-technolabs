@@ -14,15 +14,19 @@ export interface LayoutProps {
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 export function Layout({ children }: LayoutProps) {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key: navKey } = useLocation();
   const routeKey = `${pathname}${hash}`;
   const { isDarkBand, isScrolled } = useAdaptiveHeader(routeKey);
 
   useIsomorphicLayoutEffect(() => {
     if (!hash) {
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      const root = document.documentElement;
+      const prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      window.scrollTo(0, 0);
+      root.style.scrollBehavior = prev;
     }
-  }, [pathname, hash]);
+  }, [pathname, hash, navKey]);
 
   useEffect(() => {
     if (hash) {

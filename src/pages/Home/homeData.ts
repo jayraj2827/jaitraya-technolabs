@@ -65,7 +65,7 @@ export const HOME_DATA = {
       { label: 'MIRA Workstation', to: '/products#mira-deep-dive' },
       { label: 'Services', href: '#core-disciplines' }
     ],
-    railRightText: 'Gujarat, India · Est. LLP'
+    railRightText: 'Gujarat, India · LLP'
   },
 
   sectors: [
@@ -144,7 +144,7 @@ export const HOME_DATA = {
     kicker: 'What We Do',
     title: 'Our Services & Core Practice',
     description:
-      'We build custom software, mobile and web applications, thoughtful UI/UX systems, hardware robotics, and EdTech & AI platforms tailored cleanly around how your team actually works.',
+      'We build custom software, mobile and web applications, thoughtful UI/UX systems, hardware robotics, and practical LLM & AI platforms tailored cleanly around how your team actually works.',
     ctaLabel: 'Explore All Solutions',
     ctaTo: '/solutions'
   },
@@ -184,11 +184,11 @@ export const HOME_DATA = {
     },
     {
       id: 'robotics-ai',
-      title: 'Robotics & EdTech AI',
+      title: 'AI, LLMs & Robotics',
       description:
-        'Embedded hardware actuation, computer vision OCR, and digital learning tools simple for teachers and administrators to run.',
-      ctaLabel: 'Explore Hardware & AI',
-      to: '/solutions#hardware'
+        'Custom LLM assistants, computer vision OCR, embedded robotics, and digital learning tools simple for teams and educators to run.',
+      ctaLabel: 'Explore AI & Hardware',
+      to: '/solutions#applied-ai'
     }
   ] satisfies HomeServiceItem[],
 

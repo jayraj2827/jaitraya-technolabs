@@ -181,9 +181,3 @@
 .footer-legal-row a:hover::after {
   transform: scaleX(1);
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .footer-nav-link:hover {
-    transform: none;
-  }
-}
