@@ -1,0 +1,25 @@
+.solutions-sticky-col {
+  /* Inherits clean 12-col structure from base.css */
+}
+
+@media (min-width: 1024px) {
+  .solutions-sticky-col {
+    position: sticky;
+    top: 8rem;
+  }
+}
+
+.solutions-secondary-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.solutions-cta-sub {
+  margin: -0.35rem auto 0;
+  max-width: 34rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--jt-neutral-400);
+}

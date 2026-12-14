@@ -1,0 +1,8 @@
+/**
+ * Jaitraya TechnoLabs — Global Styles Entry
+ * Imported once in src/main.jsx to style every route uniformly with pure Vanilla CSS.
+ */
+
+@import './tokens.css';
+@import './base.css';
+@import './motion.css';

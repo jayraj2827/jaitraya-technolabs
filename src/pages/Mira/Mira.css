@@ -1,0 +1,240 @@
+.mira-console-window {
+  border-radius: 1rem;
+  border: 1px solid var(--jt-border);
+  background-color: var(--jt-paper);
+  overflow: hidden;
+  box-shadow: var(--jt-shadow-md);
+}
+
+.mira-console-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  background-color: var(--jt-slate);
+  border-bottom: 1px solid var(--jt-border);
+}
+
+.mira-telemetry-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--jt-obsidian);
+  color: var(--jt-neutral-300);
+  font-family: var(--jt-font-mono);
+  font-size: 0.72rem;
+}
+
+.mira-sim-body {
+  padding: 1.5rem;
+}
+
+.mira-query-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--jt-border-strong);
+  background-color: var(--jt-slate);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--jt-ink);
+  margin-bottom: 1rem;
+}
+
+.mira-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.mira-chip {
+  padding: 0.42rem 0.9rem;
+  border-radius: 9999px;
+  border: 1px solid var(--jt-border-strong);
+  background-color: var(--jt-paper);
+  color: var(--jt-ink-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.mira-chip.active,
+.mira-chip:hover {
+  background-color: var(--jt-cobalt);
+  border-color: var(--jt-cobalt);
+  color: var(--jt-white);
+}
+
+.mira-results-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .mira-results-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.mira-result-card {
+  border: 1px solid var(--jt-border);
+  border-radius: 0.75rem;
+  padding: 1.15rem;
+  background-color: var(--jt-slate);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.mira-citation-tag {
+  font-family: var(--jt-font-mono);
+  font-size: 0.68rem;
+  color: var(--jt-ink-subtle);
+  word-break: break-word;
+}
+
+.mira-snippet {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--jt-ink-secondary);
+}
+
+.mira-score-line {
+  font-family: var(--jt-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--jt-cobalt);
+}
+
+.mira-audio-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-top: 0.35rem;
+}
+
+.audio-play-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--jt-cobalt);
+  color: var(--jt-white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.audio-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 20px;
+}
+
+.wave-bar {
+  width: 3px;
+  border-radius: 2px;
+  background-color: var(--jt-cobalt);
+  transition: height 0.14s ease;
+}
+
+.phase-tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.phase-tab-btn {
+  padding: 0.65rem 1.25rem;
+  border-radius: 9999px;
+  border: 1px solid var(--jt-border-strong);
+  background-color: var(--jt-paper);
+  color: var(--jt-ink-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.phase-tab-btn.active {
+  background-color: var(--jt-cobalt);
+  border-color: var(--jt-cobalt);
+  color: var(--jt-white);
+}
+
+.mira-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .mira-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.mira-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .mira-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .mira-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.mira-card {
+  background-color: var(--jt-paper);
+  border: 1px solid var(--jt-border);
+  border-radius: 0.75rem;
+  padding: 1.65rem;
+}
+
+.mira-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--jt-paper);
+  border: 1px solid var(--jt-border);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.mira-spec-table th,
+.mira-spec-table td {
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--jt-border);
+  font-size: 0.9rem;
+}
+
+.mira-spec-table th {
+  background-color: var(--jt-slate);
+  font-family: var(--jt-font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--jt-ink-subtle);
+}
+
+.mira-spec-table tr:last-child td {
+  border-bottom: none;
+}

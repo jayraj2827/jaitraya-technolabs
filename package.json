@@ -1,0 +1,29 @@
+{
+  "name": "jaitraya-technolabs-web",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jaitraya TechnoLabs official website — TypeScript React (.tsx), Vite, pure Vanilla CSS, and clean extensionless routes.",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview --port 4173",
+    "verify": "node scripts/verify-site.mjs",
+    "audit:nav": "node scripts/audit-nav.mjs",
+    "test:e2e": "node scripts/test-e2e.mjs",
+    "check": "npm run build && npm run verify && npm run audit:nav && npm run test:e2e"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.5.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.2.6"
+  }
+}

@@ -1,0 +1,696 @@
+/* ==========================================================================
+   Home Page Styles (Colocated Pure Vanilla CSS)
+   ========================================================================== */
+
+/* Subtle 6-Sector Hairline Strip below Hero (Extracted from jaitraya-website/) */
+.sector-strip-band {
+  width: 100%;
+  background-color: var(--jt-obsidian);
+  border-bottom: 1px solid var(--jt-neutral-900);
+  padding-block: 1.15rem;
+}
+
+.sector-strip-inner {
+  max-width: var(--jt-container-max);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.sector-strip-label {
+  color: var(--jt-neutral-500);
+}
+
+.sector-strip-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sector-strip-item {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--jt-neutral-300);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sector-strip-item::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--jt-cobalt-hover);
+}
+
+/* Section 2: Flagship Carousel */
+.showcase-header {
+  max-width: 42rem;
+  margin-bottom: 2.5rem;
+}
+
+.slider-shell {
+  width: 100%;
+  position: relative;
+  border-radius: 1rem;
+  background-color: var(--jt-paper);
+  border: 1px solid var(--jt-border);
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.slider-shell:hover {
+  border-color: var(--jt-border-strong);
+}
+
+.slideshow-track {
+  display: flex;
+  width: 200%;
+  transition: transform 0.72s var(--jt-ease-out-expo);
+  will-change: transform;
+}
+
+.slide-panel {
+  width: 50%;
+  flex-shrink: 0;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--jt-paper);
+}
+
+@media (min-width: 640px) {
+  .slide-panel {
+    padding: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .slide-panel {
+    padding: 3.5rem;
+  }
+}
+
+.slide-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.slide-topbar-kicker {
+  color: var(--jt-ink-subtle);
+}
+
+.slide-ext-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--jt-cobalt);
+  transition: color 0.2s ease;
+}
+
+.slide-ext-link:hover {
+  color: #000000;
+}
+
+.slide-ext-icon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.slide-pill-badge {
+  color: var(--jt-cobalt);
+  border: 1px solid rgba(32, 56, 100, 0.2);
+  background-color: rgba(220, 228, 243, 0.6);
+  padding: 0.25rem 0.85rem;
+  border-radius: 9999px;
+}
+
+.slide-identity {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.slide-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  object-fit: contain;
+  border: 1px solid var(--jt-border);
+  background-color: var(--jt-paper);
+  padding: 0.35rem;
+  transition: border-color 0.28s var(--jt-ease-out-expo), opacity 0.28s var(--jt-ease-out-expo);
+}
+
+@media (min-width: 640px) {
+  .slide-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+}
+
+.slide-icon.is-dark-bg {
+  background-color: #000000;
+}
+
+.product-logo-hover:hover {
+  border-color: #94A3B8;
+}
+
+.slide-title {
+  margin: 0;
+  font-family: var(--jt-font-display);
+  font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--jt-ink);
+}
+
+.slide-subtitle {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--jt-ink-subtle);
+  margin-top: 0.2rem;
+}
+
+.slide-description {
+  margin: 0 0 2rem;
+  max-width: 42rem;
+  font-size: 0.975rem;
+  line-height: 1.7;
+  color: var(--jt-ink-muted);
+}
+
+.slide-metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid rgba(226, 232, 240, 0.85);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+  margin-bottom: 2rem;
+  max-width: 42rem;
+}
+
+@media (min-width: 640px) {
+  .slide-metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .slide-metric-cell.has-divider {
+    border-left: 1px solid rgba(226, 232, 240, 0.85);
+    padding-left: 1.5rem;
+  }
+}
+
+.slide-metric-value {
+  font-family: var(--jt-font-display);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--jt-ink);
+}
+
+.slide-metric-value.is-cobalt {
+  color: var(--jt-ink);
+}
+
+.slide-metric-label {
+  color: var(--jt-ink-subtle);
+  margin-top: 0.35rem;
+}
+
+.slide-footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.5rem;
+}
+
+.slide-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.slide-dots-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.slide-domain-tag,
+.slide-domain-sep {
+  display: none;
+  color: var(--jt-ink-subtle);
+}
+
+.slide-domain-sep {
+  color: var(--jt-border-strong);
+}
+
+@media (min-width: 640px) {
+  .slide-domain-tag,
+  .slide-domain-sep {
+    display: inline;
+  }
+}
+
+.slide-dots-group {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.slide-dot {
+  width: 0.625rem;
+  height: 0.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background-color: #CBD5E1;
+  cursor: pointer;
+  transition: width 0.35s var(--jt-ease-out-expo),
+              background-color 0.35s var(--jt-ease-out-expo),
+              transform 0.25s var(--jt-ease-out-expo);
+}
+
+.slide-dot.active {
+  width: 1.75rem;
+  background-color: var(--jt-cobalt);
+}
+
+.slide-dot:hover:not(.active) {
+  background-color: var(--jt-ink-subtle);
+  transform: scale(1.2);
+}
+
+/* Section 3: What We Do (Sticky Right Summary + 6 Architectural Cards Left) */
+@media (min-width: 1024px) {
+  .services-sticky {
+    position: sticky;
+    top: 8rem;
+  }
+}
+
+.services-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .services-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.service-card-title {
+  margin: 0 0 0.65rem;
+  font-family: var(--jt-font-display);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--jt-ink);
+  transition: color 0.25s ease;
+}
+
+.service-card-clean:hover .service-card-title {
+  color: var(--jt-cobalt);
+}
+
+.service-card-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.service-badge-new {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  background-color: var(--jt-cobalt);
+  color: var(--jt-white);
+  font-family: var(--jt-font-mono);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.service-card-desc {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--jt-ink-muted);
+}
+
+.service-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--jt-ink);
+  transition: color 0.25s ease;
+}
+
+.service-card-clean:hover .service-card-link {
+  color: var(--jt-cobalt);
+}
+
+.service-card-cta-kicker {
+  color: #DCE4F3;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.service-card-cta-title {
+  margin: 0 0 0.65rem;
+  font-family: var(--jt-font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--jt-white);
+}
+
+.service-card-cta-desc {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: rgba(241, 245, 249, 0.92);
+}
+
+.service-card-cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--jt-white);
+}
+
+/* Section 4: How We Work (Centered Minimal Carousel Matching Secondary Design) */
+.work-center-header {
+  text-align: center;
+  max-width: 38rem;
+  margin: 0 auto 2.5rem;
+}
+
+.work-summary {
+  margin: 0.75rem auto 0;
+  max-width: 34rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--jt-ink-muted);
+}
+
+.work-carousel-shell {
+  position: relative;
+  max-width: 56rem;
+  margin-inline: auto;
+  padding: 2rem 3.5rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+@media (max-width: 639px) {
+  .work-carousel-shell {
+    padding: 1.25rem 0.5rem 0;
+  }
+}
+
+.work-slide-stage {
+  max-width: 36rem;
+  min-height: 12.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: workSlideFade 0.45s var(--jt-ease-out-expo) both;
+}
+
+@keyframes workSlideFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.work-stage-num {
+  font-family: var(--jt-font-display);
+  font-size: clamp(2.5rem, 4.5vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--jt-cobalt);
+  line-height: 1;
+  margin-bottom: 0.9rem;
+}
+
+.work-stage-kicker {
+  display: block;
+  color: var(--jt-ink-subtle);
+  margin-bottom: 0.6rem;
+}
+
+.work-stage-title {
+  margin: 0 0 0.85rem;
+  font-family: var(--jt-font-display);
+  font-size: clamp(1.375rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--jt-ink);
+}
+
+.work-stage-desc {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--jt-ink-muted);
+}
+
+.work-arrow-btn {
+  position: absolute;
+  top: 44%;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--jt-border);
+  background-color: var(--jt-paper);
+  color: var(--jt-ink-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.work-arrow-btn:hover {
+  border-color: var(--jt-cobalt);
+  color: var(--jt-cobalt);
+  background-color: var(--jt-slate);
+}
+
+.work-arrow-btn svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.work-arrow-btn.is-prev {
+  left: 0;
+}
+
+.work-arrow-btn.is-next {
+  right: 0;
+}
+
+@media (max-width: 639px) {
+  .work-arrow-btn {
+    display: none;
+  }
+}
+
+.work-dots-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 2rem;
+}
+
+.work-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background-color: #CBD5E1;
+  cursor: pointer;
+  transition: width 0.3s var(--jt-ease-out-expo), background-color 0.3s ease;
+}
+
+.work-dot.active {
+  width: 1.5rem;
+  background-color: var(--jt-cobalt);
+}
+
+/* Section 5: Strategic Collaboration (CMXCIX OLED) */
+.collab-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.collab-meta {
+  color: var(--jt-neutral-500);
+}
+
+.collab-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .collab-layout {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 4rem;
+  }
+
+  .collab-brand-col {
+    grid-column: span 5 / span 5;
+    padding-right: 2.5rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .collab-copy-col {
+    grid-column: span 7 / span 7;
+  }
+}
+
+.collab-brand-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.collab-logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.collab-favicon-box {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+  background-color: var(--jt-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.collab-favicon-box img {
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+}
+
+.collab-wordmark-img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(1.12) contrast(1.12);
+  transition: opacity 0.25s ease;
+}
+
+.collab-logo-link:hover .collab-wordmark-img {
+  opacity: 0.85;
+}
+
+.collab-pillars {
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.collab-pillar.has-divider {
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  padding-left: 1rem;
+}
+
+.collab-pillar-title {
+  font-family: var(--jt-font-display);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--jt-white);
+}
+
+.collab-pillar-sub {
+  font-size: 0.75rem;
+  color: var(--jt-neutral-500);
+  margin-top: 0.15rem;
+}
+
+.collab-desc {
+  margin: 0 0 2rem;
+  max-width: 36rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--jt-neutral-400);
+}
+
+.collab-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.collab-host {
+  font-size: 0.75rem;
+  color: var(--jt-neutral-400);
+}
