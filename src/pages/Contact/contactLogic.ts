@@ -5,7 +5,6 @@ export interface ContactFormValues {
   workEmail: string;
   organization: string;
   message: string;
-  ndaConsent: boolean;
   captchaAnswer: string;
   companyWebsite: string;
 }

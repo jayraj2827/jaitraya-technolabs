@@ -143,8 +143,7 @@ try {
         phoneNumber: '+91 97734 54479',
         workEmail: 'client@university.edu',
         organization: 'Test University',
-        message: 'Looking for an institutional portal pilot with NDA review.',
-        ndaConsent: true,
+        message: 'Looking for an institutional portal pilot.',
         captchaToken: ch.token,
         captchaAnswer: ch._code
       })

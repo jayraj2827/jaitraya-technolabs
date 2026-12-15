@@ -443,8 +443,6 @@ export function createContactServer(overrides = {}) {
         return;
       }
 
-      const ndaConsent = body.ndaConsent === true;
-
       // Duplicate payload guard (10 min cooldown)
       const dedupHash = crypto
         .createHash('sha256')
@@ -489,7 +487,6 @@ export function createContactServer(overrides = {}) {
         `Email: ${workEmail}`,
         `Phone: ${phoneNumber || 'Not provided'}`,
         `Organization: ${organization}`,
-        `NDA Requested: ${ndaConsent ? 'Yes' : 'No'}`,
         '',
         'Message:',
         message
@@ -497,14 +494,13 @@ export function createContactServer(overrides = {}) {
 
       const htmlBody = [
         `<div style="font-family:Segoe UI,Arial,sans-serif;max-width:640px;color:#0F172A;line-height:1.6;">`,
-        `<h2 style="margin:0 0 12px;color:#203864;">New Inquiry — Jaitraya TechnoLabs</h2>`,
+        `<h2 style="margin:0 0 12px;color:#203864;">New Inquiry — Jaitraya TechnoLabs LLP</h2>`,
         `<table style="border-collapse:collapse;width:100%;margin-bottom:16px;font-size:14px;">`,
         `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;width:150px;">Subject</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${escapeHtml(inquiryLabel)}</td></tr>`,
         `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;">Name</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${escapeHtml(fullName)}</td></tr>`,
         `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;">Email</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${escapeHtml(workEmail)}</td></tr>`,
         `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;">Phone</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${escapeHtml(phoneNumber || 'Not provided')}</td></tr>`,
         `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;">Organization</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${escapeHtml(organization)}</td></tr>`,
-        `<tr><td style="padding:6px 10px;border:1px solid #E2E8F0;font-weight:600;">NDA Requested</td><td style="padding:6px 10px;border:1px solid #E2E8F0;">${ndaConsent ? 'Yes' : 'No'}</td></tr>`,
         `</table>`,
         `<div style="padding:12px 14px;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;white-space:pre-wrap;font-size:14px;">${escapeHtml(message)}</div>`,
         `</div>`

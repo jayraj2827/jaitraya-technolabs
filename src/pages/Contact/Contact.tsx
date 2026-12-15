@@ -20,7 +20,6 @@ const EMPTY_FORM: ContactFormValues = {
   workEmail: '',
   organization: '',
   message: '',
-  ndaConsent: false,
   captchaAnswer: '',
   companyWebsite: ''
 };
@@ -113,7 +112,6 @@ export function Contact() {
           workEmail: formState.workEmail,
           organization: formState.organization,
           message: formState.message,
-          ndaConsent: formState.ndaConsent,
           captchaToken,
           captchaAnswer: formState.captchaAnswer,
           companyWebsite: formState.companyWebsite
@@ -401,19 +399,6 @@ export function Contact() {
                         </div>
                       </div>
 
-                      <div className="contact-nda-row">
-                        <input
-                          id="ndaConsent"
-                          name="ndaConsent"
-                          type="checkbox"
-                          checked={formState.ndaConsent}
-                          onChange={(e) => setFormState({ ...formState, ndaConsent: e.target.checked })}
-                        />
-                        <label htmlFor="ndaConsent">
-                          Request a bilateral Non-Disclosure Agreement (NDA) prior to technical exchange.
-                        </label>
-                      </div>
-
                       <div className="contact-submit-row">
                         <CapsuleButton id="submit-btn" variant="ink" size="sm" type="submit" disabled={submitting}>
                           <span>{submitting ? 'Sending...' : 'Send Inquiry'}</span>
@@ -518,13 +503,6 @@ export function Contact() {
                         </div>
                       </div>
                     </div>
-                  </div>
-
-                  <div className="desk-assurance">
-                    <div className="font-mono-kicker desk-assurance-title">Confidentiality Assurance</div>
-                    <p className="desk-assurance-copy">
-                      All project briefs stay confidential, reviewed directly by our engineering team, and never shared externally.
-                    </p>
                   </div>
                 </div>
               </div>
