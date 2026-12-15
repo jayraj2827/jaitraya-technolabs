@@ -124,7 +124,7 @@ export const SOLUTIONS_DATA = {
         {
           title: 'EdTech & Assessment Vision OCR',
           description:
-            'Handwritten answer-sheet reading, rubric alignment, interactive classrooms, and academic tools designed around real educators.'
+            'Handwritten answer-sheet reading, rubric alignment, and actionable student & faculty insights designed around real educators.'
         },
         {
           title: 'Custom & Private LLM Systems',

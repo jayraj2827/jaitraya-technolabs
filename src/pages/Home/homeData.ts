@@ -88,20 +88,20 @@ export const HOME_DATA = {
   slides: [
     {
       id: 'mulyankan',
-      kicker: 'Descriptive Assessment',
+      kicker: 'Student & Faculty Insights',
       badgeType: 'link',
       badgeLabel: SITE.mulyankanDisplayHost,
       badgeHref: SITE.mulyankanUrl,
       icon: SITE.logos.mulyankanIcon,
       iconBg: 'white',
       title: 'Mulyankan AI',
-      subtitle: 'Institutional Descriptive Examination Platform',
+      subtitle: 'Descriptive Assessment & Academic Insights Platform',
       description:
-        'AI-assisted evaluation platform built for universities and examination boards. Reads handwritten answer sheets, aligns grading with your marking scheme, and leaves final moderation firmly in faculty hands.',
+        'Turns descriptive answer sheets into clear, actionable insights for students and faculty. Reveals question-level concept gaps, rubric parity, and cohort trends while leaving final academic moderation firmly with educators.',
       metrics: [
-        { target: 94.8, decimals: 1, suffix: '%', label: 'Rubric Parity', accent: 'ink' },
-        { target: 4.2, decimals: 1, suffix: '×', label: 'Turnaround Speed', accent: 'cobalt' },
-        { target: 100, decimals: 0, suffix: '%', label: 'Campus-Controlled Data', accent: 'ink' }
+        { staticText: '1 Lakh+', label: 'Pages Evaluated', accent: 'ink' },
+        { target: 80, decimals: 0, suffix: '+', label: 'Subjects Evaluated', accent: 'cobalt' },
+        { target: 100, decimals: 0, suffix: '%', label: 'Student Insights', accent: 'ink' }
       ],
       primaryCta: {
         label: `Launch Portal (${SITE.mulyankanDisplayHost})`,

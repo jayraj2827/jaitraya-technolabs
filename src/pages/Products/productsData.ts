@@ -37,33 +37,34 @@ export const PRODUCTS_DATA = {
 
   mulyankan: {
     id: 'mulyankan',
-    badge: 'Academic Assessment',
+    badge: 'Student & Faculty Insights',
     icon: SITE.logos.mulyankanIcon,
     name: 'Mulyankan',
     nameAccent: 'AI',
-    tagline: 'Descriptive Examination Evaluation Platform',
+    tagline: 'Descriptive Assessment & Academic Insights Platform',
     description:
-      'Built for universities, colleges, and examination boards. Mulyankan AI reads handwritten scripts, maps student answers to your marking rubric, and lets professors review and finalize scores in one place.',
+      'Built for universities, colleges, and examination boards. Mulyankan AI turns handwritten descriptive answer scripts into personalized feedback for students and cohort-level academic insights for faculty—backed by 1 Lakh+ evaluated pages across 80+ subjects.',
     highlights: [
       {
-        title: 'Handwriting & Diagram OCR',
-        desc: 'Reads cursive answer scripts, equations, and drawn diagrams clearly'
+        title: 'Student Learning Insights',
+        desc: 'Delivers clear question-level feedback so every student sees conceptual gaps and how to improve'
       },
       {
-        title: 'Rubric Step-Scoring',
-        desc: 'Matches answers fairly against your institutional marking scheme'
+        title: 'Faculty & Cohort Analytics',
+        desc: 'Surfaces topic mastery across classes with 95.6% grading consistency and full moderation control'
       },
       {
-        title: 'Faculty Moderation',
-        desc: 'Professors stay in full control with easy review and override logs'
+        title: 'Multilingual Script & Diagram OCR',
+        desc: '95.0% OCR accuracy across handwritten cursive, equations, diagrams, and 10+ languages'
       }
     ],
     metrics: [
-      { value: '94.8%', label: 'Rubric Parity with Faculty', cobalt: false },
-      { value: '4.2×', label: 'Grading Turnaround Speed', cobalt: true },
-      { value: '100%', label: 'Campus Data Isolation', cobalt: false }
+      { value: '1 Lakh+', label: 'Pages Evaluated · 80+ Subjects', cobalt: false },
+      { value: '100%', label: 'Student Insights Delivered', cobalt: true },
+      { value: '95.6%', label: 'Consistency · 95.0% OCR Accuracy', cobalt: false }
     ],
     specs: [
+      { key: 'Languages', val: '10+ Languages (93.3% Accuracy)' },
       { key: 'Hosting', val: 'Private Institutional Environment' },
       { key: 'Supported Input', val: 'Scripts, Equations, Diagrams' }
     ]
