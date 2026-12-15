@@ -404,9 +404,7 @@ export function Contact() {
                           <span>{submitting ? 'Sending...' : 'Send Inquiry'}</span>
                           <ArrowRightIcon />
                         </CapsuleButton>
-                        <span className="contact-sla-note">
-                          Direct engineering review &middot; Response within 1 business day.
-                        </span>
+                        <span className="contact-sla-note">Direct engineering review</span>
                       </div>
                     </form>
                   </div>

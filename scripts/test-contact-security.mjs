@@ -149,10 +149,17 @@ try {
       })
     });
     assert.equal(res.status, 200);
-    assert.equal(sentEmails.length, 1);
+    assert.equal(sentEmails.length, 2);
+    assert.equal(sentEmails[0].to, 'contact@jaitrayatech.com');
     assert.equal(sentEmails[0].replyTo, 'client@university.edu');
     assert.ok(sentEmails[0].html.includes('&lt;script&gt;alert(1)&lt;/script&gt;'));
     assert.ok(!sentEmails[0].html.includes('<script>'));
+    assert.equal(sentEmails[1].to, 'client@university.edu');
+    assert.equal(sentEmails[1].replyTo, 'contact@jaitrayatech.com');
+    assert.equal(sentEmails[1].headers['Auto-Submitted'], 'auto-replied');
+    assert.ok(sentEmails[1].html.includes('&lt;script&gt;alert(1)&lt;/script&gt;'));
+    assert.ok(!sentEmails[1].html.includes('<script>'));
+    assert.ok(!sentEmails[1].text.includes('Looking for an institutional portal pilot.'));
   });
 
   console.log(`--- SECURITY SUITE: ${passed} checks passed, 0 failed ---`);

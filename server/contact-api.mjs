@@ -518,9 +518,59 @@ export function createContactServer(overrides = {}) {
         console.log('[contact-api] Mail sent:', info?.messageId || 'ok', 'accepted:', info?.accepted || []);
         hourlySentTimestamps.push(now);
         recentHashes.set(dedupHash, now);
+
+        const formattedFrom = config.fromEmail.includes('<')
+          ? config.fromEmail
+          : `Jaitraya TechnoLabs LLP <${config.fromEmail}>`;
+        const replyPlainText = [
+          `Hello ${fullName},`,
+          '',
+          `Thank you for contacting Jaitraya TechnoLabs LLP.`,
+          `We have received your inquiry regarding "${inquiryLabel}"${organization ? ` for ${organization}` : ''}. Our team is reviewing your request and will reach out to you shortly.`,
+          '',
+          `If you have any additional details to share, simply reply to this email or write to ${config.toEmail}.`,
+          '',
+          'Regards,',
+          'Jaitraya TechnoLabs LLP',
+          'Gujarat, India · https://jaitrayatech.com'
+        ].join('\n');
+        const replyHtmlBody = [
+          `<div style="font-family:Segoe UI,Arial,sans-serif;max-width:600px;color:#0F172A;line-height:1.65;">`,
+          `<h2 style="margin:0 0 12px;color:#203864;">We received your inquiry</h2>`,
+          `<p style="margin:0 0 12px;">Hello ${escapeHtml(fullName)},</p>`,
+          `<p style="margin:0 0 12px;">Thank you for contacting <strong>Jaitraya TechnoLabs LLP</strong>. We have received your inquiry regarding <strong>${escapeHtml(inquiryLabel)}</strong>${organization ? ` for <strong>${escapeHtml(organization)}</strong>` : ''}.</p>`,
+          `<p style="margin:0 0 16px;">Our team is reviewing your message and will reach out to you shortly.</p>`,
+          `<p style="margin:0 0 18px;font-size:13px;color:#475569;">If you need to add more details, feel free to reply to this email or write directly to <a href="mailto:${escapeHtml(config.toEmail)}" style="color:#203864;">${escapeHtml(config.toEmail)}</a>.</p>`,
+          `<div style="padding-top:12px;border-top:1px solid #E2E8F0;font-size:12px;color:#64748B;">Jaitraya TechnoLabs LLP &middot; Gujarat, India &middot; <a href="https://jaitrayatech.com" style="color:#203864;text-decoration:none;">jaitrayatech.com</a></div>`,
+          `</div>`
+        ].join('');
+
+        try {
+          const ackInfo = await transporter.sendMail({
+            from: formattedFrom,
+            to: workEmail,
+            replyTo: config.toEmail,
+            subject: 'We received your inquiry — Jaitraya TechnoLabs LLP',
+            text: replyPlainText,
+            html: replyHtmlBody,
+            headers: {
+              'Auto-Submitted': 'auto-replied',
+              'X-Auto-Response-Suppress': 'All'
+            }
+          });
+          console.log('[contact-api] Confirmation mail sent:', ackInfo?.messageId || 'ok');
+        } catch (ackErr) {
+          console.warn(
+            '[contact-api] Confirmation auto-reply failed:',
+            ackErr?.code || '',
+            ackErr?.responseCode || '',
+            ackErr?.message || 'unknown_error'
+          );
+        }
+
         sendJson(res, 200, {
           ok: true,
-          message: 'Thank you. Your inquiry has been sent directly to our team.'
+          message: 'Thank you. Your inquiry has been received and we will reach out to you shortly.'
         });
       } catch (err) {
         console.error('[contact-api] SMTP send failed:', err?.code || '', err?.responseCode || '', err?.message || 'unknown_error');
