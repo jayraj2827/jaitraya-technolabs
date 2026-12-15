@@ -23,6 +23,8 @@ export interface SiteConfig {
   region: string;
   domain: string;
   email: string;
+  phoneDisplay: string;
+  phoneHref: string;
   mulyankanUrl: string;
   mulyankanDisplayHost: string;
   cmxcixUrl: string;
@@ -56,7 +58,9 @@ export const SITE: SiteConfig = {
   tagline: 'Idea · Intelligence · Impact',
   region: 'Gujarat, India',
   domain: 'https://jaitrayatech.com',
-  email: 'contact@jaitraya.com',
+  email: 'contact@jaitrayatech.com',
+  phoneDisplay: '+91 97734 54479',
+  phoneHref: 'tel:+919773454479',
   mulyankanUrl: 'https://mulyankanai.in/',
   mulyankanDisplayHost: 'mulyankanai.in',
   cmxcixUrl: 'https://cmxcixtechnolabs.com/',
@@ -66,8 +70,8 @@ export const SITE: SiteConfig = {
   copyright: 'Copyright © 2026 Jaitraya TechnoLabs LLP. All rights reserved.',
 
   features: {
-    /** Set to false once jaitrayatech.com domain email routing is complete */
-    contactComingSoon: true,
+    /** Set to true only to temporarily show Coming Soon instead of live inquiry desk */
+    contactComingSoon: false,
     /** Set to true to surface Compliance / Privacy / Terms / Cookies links in footer */
     showLegalLinks: false
   },

@@ -19,6 +19,7 @@ export interface CapsuleButtonProps {
   href?: string;
   external?: boolean;
   type?: ButtonHTMLAttributes<HTMLButtonElement>['type'];
+  disabled?: boolean;
   className?: string;
   onClick?: () => void;
   children: ReactNode;
@@ -42,6 +43,7 @@ export function CapsuleButton({
   href,
   external = false,
   type = 'button',
+  disabled = false,
   className = '',
   onClick,
   children
@@ -114,6 +116,7 @@ export function CapsuleButton({
     <button
       id={id}
       type={type}
+      disabled={disabled}
       className={classes}
       onClick={onClick}
       onMouseMove={handleMouseMove}

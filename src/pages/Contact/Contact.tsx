@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { SITE } from '../../data/site';
 import { usePageMeta } from '../../hooks/usePageMeta';
@@ -12,6 +12,18 @@ import {
   type ContactFormValues
 } from './contactLogic';
 import './Contact.css';
+
+const EMPTY_FORM: ContactFormValues = {
+  inquiryType: '',
+  fullName: '',
+  phoneNumber: '',
+  workEmail: '',
+  organization: '',
+  message: '',
+  ndaConsent: false,
+  captchaAnswer: '',
+  companyWebsite: ''
+};
 
 export function Contact() {
   const { search } = useLocation();
@@ -28,16 +40,35 @@ export function Contact() {
   });
 
   const [formState, setFormState] = useState<ContactFormValues>(() => ({
-    inquiryType: resolveInitialSubject(search),
-    fullName: '',
-    phoneNumber: '',
-    workEmail: '',
-    organization: '',
-    message: '',
-    ndaConsent: false
+    ...EMPTY_FORM,
+    inquiryType: resolveInitialSubject(search)
   }));
   const [alert, setAlert] = useState<{ type: 'error' | 'success'; text: string } | null>(null);
   const [submitting, setSubmitting] = useState(false);
+
+  const [captchaToken, setCaptchaToken] = useState('');
+  const [captchaImage, setCaptchaImage] = useState('');
+  const [captchaLoading, setCaptchaLoading] = useState(false);
+  const [captchaError, setCaptchaError] = useState('');
+
+  const loadCaptcha = useCallback(async () => {
+    setCaptchaLoading(true);
+    setCaptchaError('');
+    try {
+      const res = await fetch('/api/captcha', { method: 'GET', cache: 'no-store' });
+      const data = await res.json();
+      if (!res.ok || !data?.ok || !data?.token || !data?.imageDataUri) {
+        throw new Error(data?.error || 'Could not load security code.');
+      }
+      setCaptchaToken(data.token);
+      setCaptchaImage(data.imageDataUri);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Verification service unavailable.';
+      setCaptchaError(message);
+    } finally {
+      setCaptchaLoading(false);
+    }
+  }, []);
 
   useEffect(() => {
     const resolved = resolveInitialSubject(search);
@@ -46,33 +77,75 @@ export function Contact() {
     }
   }, [search]);
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  useEffect(() => {
+    if (!isComingSoon) {
+      void loadCaptcha();
+    }
+  }, [isComingSoon, loadCaptcha]);
+
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const error = validateInquiryForm(formState);
-    if (error) {
-      setAlert({ type: 'error', text: error });
+    if (submitting) return;
+
+    const validationError = validateInquiryForm(formState);
+    if (validationError) {
+      setAlert({ type: 'error', text: validationError });
+      return;
+    }
+
+    if (!captchaToken) {
+      setAlert({ type: 'error', text: 'Security code is still loading. Please refresh the code.' });
+      void loadCaptcha();
       return;
     }
 
     setSubmitting(true);
     setAlert(null);
 
-    window.setTimeout(() => {
-      setSubmitting(false);
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          inquiryType: formState.inquiryType,
+          fullName: formState.fullName,
+          phoneNumber: formState.phoneNumber,
+          workEmail: formState.workEmail,
+          organization: formState.organization,
+          message: formState.message,
+          ndaConsent: formState.ndaConsent,
+          captchaToken,
+          captchaAnswer: formState.captchaAnswer,
+          companyWebsite: formState.companyWebsite
+        })
+      });
+
+      const data = await res.json().catch(() => ({ ok: false, error: 'Unexpected server response.' }));
+
+      if (!res.ok || !data.ok) {
+        setAlert({
+          type: 'error',
+          text: data.error || 'Unable to send inquiry right now. Please try again.'
+        });
+        setFormState((prev) => ({ ...prev, captchaAnswer: '' }));
+        void loadCaptcha();
+        return;
+      }
+
       setAlert({
         type: 'success',
-        text: 'Thank you. Your inquiry has been logged for direct review by our engineering team.'
+        text: data.message || 'Thank you. Your inquiry has been sent directly to our team.'
       });
-      setFormState({
-        inquiryType: '',
-        fullName: '',
-        phoneNumber: '',
-        workEmail: '',
-        organization: '',
-        message: '',
-        ndaConsent: false
+      setFormState({ ...EMPTY_FORM });
+      void loadCaptcha();
+    } catch {
+      setAlert({
+        type: 'error',
+        text: `Unable to reach the inquiry server. Please email us directly at ${SITE.email}.`
       });
-    }, 550);
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -120,7 +193,7 @@ export function Contact() {
       {!isComingSoon ? (
         <section id="inquiry-form" className="jt-section surface-slate" data-header-theme="light">
           <div className="jt-container">
-            <div className="reveal-on-scroll contact-header">
+            <div className="reveal-rows contact-header">
               <span className="font-mono-kicker jt-kicker">Let&rsquo;s Talk</span>
               <h2 className="jt-heading-xl">Institutional &amp; Project Inquiries</h2>
               <p className="jt-lead">
@@ -150,6 +223,20 @@ export function Contact() {
                     ) : null}
 
                     <form id="contact-form" className="contact-form" onSubmit={handleSubmit} noValidate>
+                      {/* Silent honeypot trap for automated bots */}
+                      <div className="contact-hp-field" aria-hidden="true">
+                        <label htmlFor="companyWebsite">Leave this field empty</label>
+                        <input
+                          id="companyWebsite"
+                          name="companyWebsite"
+                          type="text"
+                          tabIndex={-1}
+                          autoComplete="new-password"
+                          value={formState.companyWebsite}
+                          onChange={(e) => setFormState({ ...formState, companyWebsite: e.target.value })}
+                        />
+                      </div>
+
                       <div>
                         <label htmlFor="inquiryType" className="contact-label">
                           Subject of Inquiry <span className="contact-required">*</span>
@@ -258,6 +345,62 @@ export function Contact() {
                         />
                       </div>
 
+                      {/* Custom Self-Hosted Vector CAPTCHA */}
+                      <div className="contact-captcha-box">
+                        <div className="contact-captcha-head">
+                          <label htmlFor="captchaAnswer" className="contact-label" style={{ marginBottom: 0 }}>
+                            Security Verification <span className="contact-required">*</span>
+                          </label>
+                          <button
+                            type="button"
+                            className="contact-captcha-refresh"
+                            onClick={() => void loadCaptcha()}
+                            disabled={captchaLoading}
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                              <polyline points="23 4 23 10 17 10" />
+                              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                            </svg>
+                            <span>{captchaLoading ? 'Refreshing...' : 'New Code'}</span>
+                          </button>
+                        </div>
+
+                        <div className="contact-captcha-row">
+                          <div className="contact-captcha-stage">
+                            {captchaImage ? (
+                              <img
+                                src={captchaImage}
+                                alt="Security verification code"
+                                className="contact-captcha-img"
+                              />
+                            ) : (
+                              <span className="contact-captcha-placeholder">
+                                {captchaError || (captchaLoading ? 'Loading code...' : 'Click New Code')}
+                              </span>
+                            )}
+                          </div>
+
+                          <input
+                            id="captchaAnswer"
+                            name="captchaAnswer"
+                            type="text"
+                            maxLength={6}
+                            autoComplete="off"
+                            spellCheck={false}
+                            className="contact-input contact-captcha-input"
+                            placeholder="Enter 6-char code"
+                            value={formState.captchaAnswer}
+                            onChange={(e) =>
+                              setFormState({
+                                ...formState,
+                                captchaAnswer: e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '')
+                              })
+                            }
+                            required
+                          />
+                        </div>
+                      </div>
+
                       <div className="contact-nda-row">
                         <input
                           id="ndaConsent"
@@ -272,7 +415,7 @@ export function Contact() {
                       </div>
 
                       <div className="contact-submit-row">
-                        <CapsuleButton id="submit-btn" variant="ink" size="sm" type="submit">
+                        <CapsuleButton id="submit-btn" variant="ink" size="sm" type="submit" disabled={submitting}>
                           <span>{submitting ? 'Sending...' : 'Send Inquiry'}</span>
                           <ArrowRightIcon />
                         </CapsuleButton>
@@ -296,7 +439,7 @@ export function Contact() {
                       </p>
                     </div>
 
-                    <div className="desk-list">
+                    <div className="desk-list reveal-rows">
                       <div className="desk-item">
                         <div className="desk-icon">
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
@@ -308,6 +451,20 @@ export function Contact() {
                           <div className="desk-label">Electronic Mail</div>
                           <a href={`mailto:${SITE.email}`} className="desk-link">
                             {SITE.email}
+                          </a>
+                        </div>
+                      </div>
+
+                      <div className="desk-item">
+                        <div className="desk-icon">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <div className="desk-label">Phone / Direct Line</div>
+                          <a href={SITE.phoneHref} className="desk-link">
+                            {SITE.phoneDisplay}
                           </a>
                         </div>
                       </div>

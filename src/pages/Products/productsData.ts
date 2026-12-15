@@ -126,7 +126,7 @@ export const PRODUCTS_DATA = {
       image: '/assets/images/products/ecommerce-platform.png',
       imageAlt: 'E-commerce Solution',
       imagePosition: 'right',
-      inquiryType: 'custom_software'
+      inquiryType: 'ecommerce'
     },
     {
       id: 'lms-solution',
@@ -143,7 +143,7 @@ export const PRODUCTS_DATA = {
       image: '/assets/images/products/lms-platform.png',
       imageAlt: 'Learning Management System',
       imagePosition: 'left',
-      inquiryType: 'edtech'
+      inquiryType: 'lms'
     },
     {
       id: 'pos-solution',
@@ -160,7 +160,7 @@ export const PRODUCTS_DATA = {
       image: '/assets/images/products/pos-platform.png',
       imageAlt: 'Point of Sale',
       imagePosition: 'right',
-      inquiryType: 'custom_software'
+      inquiryType: 'pos'
     }
   ] as ConfigurableProduct[],
 

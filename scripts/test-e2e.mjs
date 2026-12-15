@@ -161,12 +161,14 @@ test('Tier 3', 'Sitemap & robots use clean extensionless URLs on jaitrayatech.co
   assert.ok(!sitemap.includes('.html'));
 });
 
-test('Tier 3', 'Contact stays in Coming Soon mode with noindex until email sync completes', () => {
+test('Tier 3', 'Contact page renders live inquiry form, CAPTCHA challenge & direct contact info', () => {
   const contact = readDist('contact.html');
-  assert.ok(contact.includes('noindex, follow'));
-  assert.ok(contact.includes('Direct Inquiry Desk'));
-  assert.ok(contact.includes('Coming Soon.'));
-  assert.ok(!contact.includes('id="contact-form"'));
+  assert.ok(contact.includes('index, follow'));
+  assert.ok(contact.includes('id="contact-form"'));
+  assert.ok(contact.includes('contact@jaitrayatech.com'));
+  assert.ok(contact.includes('+91 97734 54479'));
+  assert.ok(contact.includes('Security Verification'));
+  assert.ok(!contact.includes('Direct Inquiry Desk'));
 });
 
 test('Tier 3', 'Footer keeps legal links hidden behind showLegalLinks flag', () => {

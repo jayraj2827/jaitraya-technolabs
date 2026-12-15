@@ -106,7 +106,7 @@ export const ABOUT_DATA = {
       { key: 'Company', val: 'Jaitraya TechnoLabs LLP' },
       { key: 'Location', val: 'Gujarat, India' },
       { key: 'Focus', val: 'Software · EdTech · Applied AI' },
-      { key: 'Inquiries', val: 'Coming Soon' }
+      { key: 'Inquiries', val: 'contact@jaitrayatech.com' }
     ]
   }
 };

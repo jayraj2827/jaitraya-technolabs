@@ -149,6 +149,108 @@
   min-height: 7rem;
 }
 
+.contact-hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.contact-captcha-box {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  background-color: var(--jt-slate);
+  border: 1px solid rgba(203, 213, 225, 0.85);
+}
+
+.contact-captcha-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-captcha-refresh {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  border: 1px solid var(--jt-border);
+  background-color: var(--jt-paper);
+  color: var(--jt-cobalt);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-captcha-refresh:hover:not(:disabled) {
+  border-color: var(--jt-cobalt);
+  background-color: #EEF3FA;
+}
+
+.contact-captcha-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.contact-captcha-refresh svg {
+  width: 0.82rem;
+  height: 0.82rem;
+}
+
+.contact-captcha-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .contact-captcha-row {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+}
+
+.contact-captcha-stage {
+  height: 64px;
+  border-radius: 0.65rem;
+  border: 1px solid var(--jt-border);
+  background-color: #F8FAFC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  user-select: none;
+}
+
+.contact-captcha-img {
+  width: 220px;
+  height: 64px;
+  display: block;
+  object-fit: contain;
+}
+
+.contact-captcha-placeholder {
+  font-size: 0.75rem;
+  color: var(--jt-ink-subtle);
+  padding-inline: 0.75rem;
+  text-align: center;
+}
+
+.contact-captcha-input {
+  background-color: var(--jt-paper);
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+}
+
 .contact-nda-row {
   display: flex;
   align-items: flex-start;

@@ -6,15 +6,18 @@
   "description": "Jaitraya TechnoLabs official website — TypeScript React (.tsx), Vite, pure Vanilla CSS, and clean extensionless routes.",
   "scripts": {
     "dev": "vite",
+    "api": "node server/contact-api.mjs",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build && node scripts/prerender.mjs",
     "preview": "vite preview --port 4173",
     "verify": "node scripts/verify-site.mjs",
     "audit:nav": "node scripts/audit-nav.mjs",
     "test:e2e": "node scripts/test-e2e.mjs",
-    "check": "npm run build && npm run verify && npm run audit:nav && npm run test:e2e"
+    "test:security": "node scripts/test-contact-security.mjs",
+    "check": "npm run build && npm run verify && npm run audit:nav && npm run test:e2e && npm run test:security"
   },
   "dependencies": {
+    "nodemailer": "^10.6.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-router-dom": "^7.5.0"
