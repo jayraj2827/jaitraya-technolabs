@@ -31,10 +31,10 @@ export function Contact() {
 
   usePageMeta({
     title: isComingSoon
-      ? 'Contact Us — Coming Soon | Jaitraya TechnoLabs'
-      : 'Contact Us — Jaitraya TechnoLabs',
+      ? 'Contact Us — Coming Soon | Jaitraya TechnoLabs LLP'
+      : 'Contact Us — Jaitraya TechnoLabs LLP',
     description:
-      'Connect with Jaitraya TechnoLabs for custom software, Mulyankan AI pilots, MIRA Workstation deployments, or engineering collaboration.',
+      'Connect with Jaitraya TechnoLabs LLP for custom software, Mulyankan AI pilots, MIRA Workstation deployments, or engineering collaboration.',
     canonicalPath: '/contact',
     noindex: isComingSoon
   });

@@ -14,7 +14,7 @@ export interface ConfigurableProduct {
 
 export const PRODUCTS_DATA = {
   meta: {
-    title: 'Products — Jaitraya TechnoLabs | Mulyankan AI, MIRA & Business Platforms',
+    title: 'Products — Jaitraya TechnoLabs LLP | Mulyankan AI, MIRA & Business Platforms',
     description:
       'Flagship AI platforms (Mulyankan AI & MIRA Workstation) alongside configurable enterprise solutions including E-commerce, Learning Management System (LMS), and Point of Sale (POS).',
     canonicalPath: '/products'

@@ -71,7 +71,7 @@ export const MIRA_SAMPLES: Record<MiraSampleKey, MiraQuerySample> = {
 
 export const MIRA_DATA = {
   meta: {
-    title: 'MIRA Workstation — Offline Research Intelligence | Jaitraya TechnoLabs',
+    title: 'MIRA Workstation — Offline Research Intelligence | Jaitraya TechnoLabs LLP',
     description:
       'MIRA (Multimodal Intelligent Retrieval & Autonomous Assistant) lets research laboratories search papers, schematics, and symposium audio completely offline.',
     canonicalPath: '/mira'

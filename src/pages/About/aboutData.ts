@@ -1,6 +1,6 @@
 export const ABOUT_DATA = {
   meta: {
-    title: 'About Us — Jaitraya TechnoLabs | People, Vision & Values',
+    title: 'About Us — Jaitraya TechnoLabs LLP | People, Vision & Values',
     description:
       'Jaitraya TechnoLabs LLP builds custom software, robotics, EdTech, and AI products from Idea through Intelligence to Impact.',
     canonicalPath: '/about'

@@ -131,7 +131,7 @@ export function Navbar({ isDarkBand = true, isScrolled = false }: NavbarProps) {
           <div className="drawer-header">
             <div className="drawer-brand">
               <img src={SITE.logos.headerDark} alt={`${SITE.shortName} Logo`} />
-              <span className="drawer-brand-text">JAITRAYA</span>
+              <span className="drawer-brand-text">{SITE.brandName}</span>
             </div>
             <button
               id="drawer-close-btn"

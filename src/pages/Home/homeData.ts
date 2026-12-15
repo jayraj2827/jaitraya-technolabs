@@ -45,9 +45,9 @@ export interface HomeServiceItem {
 
 export const HOME_DATA = {
   meta: {
-    title: 'Jaitraya TechnoLabs — Technology That Turns Ideas Into Real Impact',
+    title: 'Jaitraya TechnoLabs LLP — Technology That Turns Ideas Into Real Impact',
     description:
-      'Jaitraya TechnoLabs builds custom software, mobile and web applications, embedded robotics, and AI & EdTech platforms including Mulyankan AI and MIRA Workstation.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, embedded robotics, and AI & EdTech platforms including Mulyankan AI and MIRA Workstation.',
     canonicalPath: '/'
   },
 
@@ -56,7 +56,7 @@ export const HOME_DATA = {
     titleLead: 'Technology that turns ideas into',
     titleMuted: 'real impact.',
     subtitle:
-      'Jaitraya TechnoLabs builds custom software, mobile and web applications, embedded robotics, and AI & EdTech solutions for institutions and growing organizations. We work alongside you to shape, build, and refine systems that move your work forward.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, embedded robotics, and AI & EdTech solutions for institutions and growing organizations. We work alongside you to shape, build, and refine systems that move your work forward.',
     primaryCta: { label: 'Explore Platforms', href: '#products-showcase' },
     secondaryCta: { label: 'About Us', to: '/about' },
     railLabel: 'Platforms',
@@ -236,7 +236,7 @@ export const HOME_DATA = {
     meta: 'Gujarat, India · Institutional Alliance',
     title: 'Collaborating with CMXCIX TechnoLabs LLP',
     description:
-      'Jaitraya TechnoLabs partners with CMXCIX TechnoLabs LLP across responsible artificial intelligence strategy, applied system engineering, and institutional advisory.',
+      'Jaitraya TechnoLabs LLP partners with CMXCIX TechnoLabs LLP across responsible artificial intelligence strategy, applied system engineering, and institutional advisory.',
     ctaLabel: 'Visit CMXCIX TechnoLabs',
     pillars: [
       { title: 'Venture House', subtitle: 'Ecosystem' },

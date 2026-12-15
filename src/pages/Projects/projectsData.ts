@@ -1,6 +1,6 @@
 export const PROJECTS_DATA = {
   meta: {
-    title: 'R&D Projects — Robotics & Multi-Agent Labs | Jaitraya TechnoLabs',
+    title: 'R&D Projects — Robotics & Multi-Agent Labs | Jaitraya TechnoLabs LLP',
     description:
       'Internal engineering research across multi-agent assistants (FRIDAY), bipedal humanoid prototyping (MK1), and Raspberry Pi robotic manipulators (Veronica).',
     canonicalPath: '/projects'

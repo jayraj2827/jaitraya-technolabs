@@ -93,7 +93,7 @@ export function evaluatePlaygroundState(
 
 export const MULYANKAN_DATA = {
   meta: {
-    title: 'Mulyankan AI — Intelligent Descriptive Assessment | Jaitraya TechnoLabs',
+    title: 'Mulyankan AI — Intelligent Descriptive Assessment | Jaitraya TechnoLabs LLP',
     description:
       'Mulyankan AI reads handwritten exam booklets, maps answers to your institutional rubric, and puts final grading control in faculty hands.',
     canonicalPath: '/mulyankan-ai'

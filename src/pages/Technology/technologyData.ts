@@ -1,6 +1,6 @@
 export const TECHNOLOGY_DATA = {
   meta: {
-    title: 'Technology & Engineering Capabilities | Jaitraya TechnoLabs',
+    title: 'Technology & Engineering Capabilities | Jaitraya TechnoLabs LLP',
     description:
       'Core technical capabilities across computer vision OCR, rubric alignment, offline vector search, air-gapped systems, embedded robotics, and multi-agent architectures.',
     canonicalPath: '/technology'

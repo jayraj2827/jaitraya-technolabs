@@ -22,7 +22,7 @@ export interface SolutionTrack {
 
 export const SOLUTIONS_DATA = {
   meta: {
-    title: 'Solutions — Jaitraya TechnoLabs | Software, Hardware & Applied AI',
+    title: 'Solutions — Jaitraya TechnoLabs LLP | Software, Hardware & Applied AI',
     description:
       'Custom software, mobile and web apps, UI/UX design, robotics hardware, and LLM & Applied AI platforms tailored cleanly around how your team actually works.',
     canonicalPath: '/solutions'
@@ -115,8 +115,8 @@ export const SOLUTIONS_DATA = {
       description:
         'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own hardware.',
       secondaryLinks: [
-        { label: 'Mulyankan AI', to: '/mulyankan-ai' },
-        { label: 'MIRA Workstation', to: '/mira' },
+        { label: 'Mulyankan AI', to: '/products#mulyankan-deep-dive' },
+        { label: 'MIRA Workstation', to: '/products#mira-deep-dive' },
         { label: 'Engineering Stack', to: '/technology' }
       ],
       items: [
@@ -141,7 +141,7 @@ export const SOLUTIONS_DATA = {
 
   ctaBand: {
     kicker: 'Work With Us',
-    title: 'Accelerate your work with Jaitraya TechnoLabs.',
+    title: 'Accelerate your work with Jaitraya TechnoLabs LLP.',
     subtitle: 'From the first idea to a system that makes a lasting impact, we build it with you.',
     buttonLabel: 'Start a Conversation',
     buttonTo: '/contact'

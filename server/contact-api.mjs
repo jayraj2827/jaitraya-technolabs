@@ -67,10 +67,21 @@ export function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
+function isTrustedProxyAddress(addr) {
+  const ip = String(addr || '').replace(/^::ffff:/i, '');
+  if (ip === '127.0.0.1' || ip === '::1') return true;
+  if (/^10\./.test(ip) || /^192\.168\./.test(ip)) return true;
+  const match172 = /^172\.(\d+)\./.exec(ip);
+  if (match172) {
+    const secondOctet = Number(match172[1]);
+    return secondOctet >= 16 && secondOctet <= 31;
+  }
+  return false;
+}
+
 function getClientIp(req) {
   const remote = req.socket?.remoteAddress || '';
-  const isLocalProxy = remote === '127.0.0.1' || remote === '::1' || remote === '::ffff:127.0.0.1';
-  if (isLocalProxy) {
+  if (isTrustedProxyAddress(remote)) {
     const realIp = req.headers['x-real-ip'];
     if (typeof realIp === 'string' && realIp.trim()) {
       return realIp.trim().slice(0, 64);

@@ -53,7 +53,7 @@ export interface SiteConfig {
 
 export const SITE: SiteConfig = {
   brandName: 'JAITRAYA TECHNOLABS LLP',
-  shortName: 'Jaitraya TechnoLabs',
+  shortName: 'Jaitraya TechnoLabs LLP',
   legalName: 'Jaitraya TechnoLabs LLP',
   tagline: 'Idea · Intelligence · Impact',
   region: 'Gujarat, India',
@@ -99,8 +99,8 @@ export const SITE: SiteConfig = {
   },
 
   footerPlatforms: [
-    { label: 'Mulyankan AI', to: '/mulyankan-ai' },
-    { label: 'MIRA Workstation', to: '/mira' }
+    { label: 'Mulyankan AI', to: '/products#mulyankan-deep-dive' },
+    { label: 'MIRA Workstation', to: '/products#mira-deep-dive' }
   ],
 
   footerCompany: [

@@ -92,7 +92,7 @@ export function Solutions() {
         <div className="jt-container-narrow jt-cta-band reveal-rows">
           <span className="font-mono-kicker jt-kicker">{SOLUTIONS_DATA.ctaBand.kicker}</span>
           <h2 className="jt-heading-xl">
-            Accelerate your work with <span className="heading-accent">Jaitraya TechnoLabs.</span>
+            Accelerate your work with <span className="heading-accent">Jaitraya TechnoLabs LLP.</span>
           </h2>
           <p className="solutions-cta-sub">{SOLUTIONS_DATA.ctaBand.subtitle}</p>
           <div className="jt-cta-actions">

@@ -22,7 +22,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     kicker: 'Data Governance',
     title: 'Privacy Policy',
     effectiveLabel: 'Effective Date: November 2026',
-    metaTitle: 'Privacy Policy — Jaitraya TechnoLabs',
+    metaTitle: 'Privacy Policy — Jaitraya TechnoLabs LLP',
     metaDescription:
       'Institutional commitment to privacy, student exam protection on Mulyankan AI, and zero unauthorized data sharing.',
     sections: [
@@ -51,16 +51,16 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     kicker: 'Service Terms',
     title: 'Terms of Service',
     effectiveLabel: 'Effective Date: November 2026',
-    metaTitle: 'Terms of Service — Jaitraya TechnoLabs',
-    metaDescription: 'Terms of service, intellectual property, and governing law for Jaitraya TechnoLabs.',
+    metaTitle: 'Terms of Service — Jaitraya TechnoLabs LLP',
+    metaDescription: 'Terms of service, intellectual property, and governing law for Jaitraya TechnoLabs LLP.',
     sections: [
       {
         heading: '1. Acceptance of Terms',
-        body: 'By accessing the Jaitraya TechnoLabs website, you agree to these terms. Institutions deploying Mulyankan AI or MIRA Workstation are governed by their signed Master Services Agreements (MSAs).'
+        body: 'By accessing the Jaitraya TechnoLabs LLP website, you agree to these terms. Institutions deploying Mulyankan AI or MIRA Workstation are governed by their signed Master Services Agreements (MSAs).'
       },
       {
         heading: '2. Intellectual Property Rights',
-        body: 'All custom software architectures, brand marks (including the JT monogram, Jaitraya TechnoLabs, Mulyankan AI, and MIRA Workstation), designs, and materials remain the intellectual property of Jaitraya TechnoLabs LLP.'
+        body: 'All custom software architectures, brand marks (including the JT monogram, Jaitraya TechnoLabs LLP, Mulyankan AI, and MIRA Workstation), designs, and materials remain the intellectual property of Jaitraya TechnoLabs LLP.'
       },
       {
         heading: '3. Governing Law',
@@ -74,12 +74,12 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     kicker: 'Tracking Disclosure',
     title: 'Cookie Policy',
     effectiveLabel: 'Transparent Privacy · November 2026',
-    metaTitle: 'Cookie Policy — Jaitraya TechnoLabs',
-    metaDescription: 'Jaitraya TechnoLabs uses zero third-party advertising pixels or cross-site tracking cookies.',
+    metaTitle: 'Cookie Policy — Jaitraya TechnoLabs LLP',
+    metaDescription: 'Jaitraya TechnoLabs LLP uses zero third-party advertising pixels or cross-site tracking cookies.',
     sections: [
       {
         heading: '1. Zero Third-Party Behavioral Tracking',
-        body: 'Jaitraya TechnoLabs does not deploy third-party advertising pixels, cross-site behavioral trackers, or marketing cookies on this website.'
+        body: 'Jaitraya TechnoLabs LLP does not deploy third-party advertising pixels, cross-site behavioral trackers, or marketing cookies on this website.'
       },
       {
         heading: '2. Strictly Necessary Technical Storage',
@@ -93,7 +93,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     kicker: 'Corporate Notice',
     title: 'Corporate Information & Governance',
     effectiveLabel: 'Operational Profile · Jurisdiction: India / Global',
-    metaTitle: 'Regulatory & Corporate Info — Jaitraya TechnoLabs',
+    metaTitle: 'Regulatory & Corporate Info — Jaitraya TechnoLabs LLP',
     metaDescription: 'Corporate identity and operational scope of Jaitraya TechnoLabs LLP.',
     sections: [
       {

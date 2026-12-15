@@ -72,10 +72,6 @@ export function Products() {
                   <span>Launch Portal ({SITE.mulyankanDisplayHost})</span>
                   <ArrowUpRightIcon />
                 </CapsuleButton>
-                <CapsuleButton variant="ghost-light" size="sm" to="/mulyankan-ai">
-                  <span>Full Overview</span>
-                  <ArrowRightIcon />
-                </CapsuleButton>
               </div>
             </div>
 
@@ -165,10 +161,6 @@ export function Products() {
               <div className="product-actions reveal-rows">
                 <CapsuleButton variant="ink" size="sm" to="/contact?product=mira">
                   <span>Request Workstation Pilot</span>
-                  <ArrowRightIcon />
-                </CapsuleButton>
-                <CapsuleButton variant="ghost-light" size="sm" to="/mira">
-                  <span>Full Overview</span>
                   <ArrowRightIcon />
                 </CapsuleButton>
               </div>
