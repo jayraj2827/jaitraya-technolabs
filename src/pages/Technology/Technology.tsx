@@ -21,7 +21,7 @@ export function Technology() {
         railRightText={TECHNOLOGY_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href="#disciplines">
+            <CapsuleButton variant="light" scrollTo="disciplines">
               <span>Explore Stack</span>
               <ArrowDownIcon />
             </CapsuleButton>

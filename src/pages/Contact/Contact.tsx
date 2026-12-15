@@ -182,7 +182,7 @@ export function Contact() {
               </CapsuleButton>
             </>
           ) : (
-            <CapsuleButton variant="light" href="#inquiry-form">
+            <CapsuleButton variant="light" scrollTo="inquiry-form">
               <span>Send Us a Message</span>
               <ArrowRightIcon />
             </CapsuleButton>
@@ -479,11 +479,11 @@ export function Contact() {
                         <div>
                           <div className="desk-label">Flagship Platforms</div>
                           <div className="desk-value">
-                            <Link to="/products#mulyankan-deep-dive" className="desk-link">
+                            <Link to="/products" state={{ scrollTo: 'mulyankan' }} className="desk-link">
                               Mulyankan AI
                             </Link>
                             <span style={{ marginInline: '0.4rem', color: 'var(--jt-border-strong)' }}>&middot;</span>
-                            <Link to="/products#mira-deep-dive" className="desk-link">
+                            <Link to="/products" state={{ scrollTo: 'mira' }} className="desk-link">
                               MIRA Workstation
                             </Link>
                           </div>

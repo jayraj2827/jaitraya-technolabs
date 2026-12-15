@@ -5,6 +5,7 @@ import { Footer } from '../Footer/Footer';
 import { useAdaptiveHeader } from '../../hooks/useAdaptiveHeader';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { useStatCounters } from '../../hooks/useStatCounters';
+import { scrollToSection } from '../../utils/scroll';
 import './Layout.css';
 
 export interface LayoutProps {
@@ -14,32 +15,34 @@ export interface LayoutProps {
 const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 export function Layout({ children }: LayoutProps) {
-  const { pathname, hash, key: navKey } = useLocation();
+  const { pathname, hash, key: navKey, state } = useLocation();
+  const scrollTarget = (state as { scrollTo?: string } | null)?.scrollTo || '';
   const routeKey = `${pathname}${hash}`;
   const { isDarkBand, isScrolled } = useAdaptiveHeader(routeKey);
 
   useIsomorphicLayoutEffect(() => {
-    if (!hash) {
+    const root = document.documentElement;
+    const prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, 0);
+    root.style.scrollBehavior = prev;
+  }, [pathname]);
+
+  useEffect(() => {
+    const id = scrollTarget || (hash ? hash.replace('#', '') : '');
+    if (!id) {
       const root = document.documentElement;
       const prev = root.style.scrollBehavior;
       root.style.scrollBehavior = 'auto';
       window.scrollTo(0, 0);
       root.style.scrollBehavior = prev;
+      return;
     }
-  }, [pathname, hash, navKey]);
-
-  useEffect(() => {
-    if (hash) {
-      const id = hash.replace('#', '');
-      const timer = window.setTimeout(() => {
-        const target = document.getElementById(id);
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
-      }, 60);
-      return () => window.clearTimeout(timer);
-    }
-  }, [pathname, hash]);
+    const timer = window.setTimeout(() => {
+      scrollToSection(id);
+    }, 60);
+    return () => window.clearTimeout(timer);
+  }, [pathname, hash, navKey, scrollTarget]);
 
   useScrollReveal(routeKey);
   useStatCounters(routeKey);

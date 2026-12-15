@@ -9,9 +9,10 @@
 }
 
 html {
-  height: 100%;
+  min-height: 100%;
   background-color: var(--jt-obsidian);
   scroll-behavior: smooth;
+  overscroll-behavior-y: none;
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
@@ -32,7 +33,7 @@ body {
   font-family: var(--jt-font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overscroll-behavior: none;
+  overscroll-behavior-y: none;
 }
 
 a {

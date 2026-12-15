@@ -31,6 +31,7 @@ export interface ProductSlideItem {
   secondaryCta: {
     label: string;
     to: string;
+    scrollTo?: string;
   };
   domainTag: string;
 }
@@ -41,6 +42,7 @@ export interface HomeServiceItem {
   description: string;
   ctaLabel: string;
   to: string;
+  scrollTo?: string;
 }
 
 export const HOME_DATA = {
@@ -57,13 +59,13 @@ export const HOME_DATA = {
     titleMuted: 'real impact.',
     subtitle:
       'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, embedded robotics, and AI & EdTech solutions for institutions and growing organizations. We work alongside you to shape, build, and refine systems that move your work forward.',
-    primaryCta: { label: 'Explore Platforms', href: '#products-showcase' },
+    primaryCta: { label: 'Explore Platforms', scrollTo: 'products-showcase' },
     secondaryCta: { label: 'About Us', to: '/about' },
     railLabel: 'Platforms',
     railLinks: [
-      { label: 'Mulyankan AI', href: '#products-showcase' },
-      { label: 'MIRA Workstation', to: '/products#mira-deep-dive' },
-      { label: 'Services', href: '#core-disciplines' }
+      { label: 'Mulyankan AI', scrollTo: 'products-showcase' },
+      { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' },
+      { label: 'Services', scrollTo: 'core-disciplines' }
     ],
     railRightText: 'Gujarat, India · LLP'
   },
@@ -108,7 +110,8 @@ export const HOME_DATA = {
       },
       secondaryCta: {
         label: 'Specifications',
-        to: '/products#mulyankan-deep-dive'
+        to: '/products',
+        scrollTo: 'mulyankan'
       },
       domainTag: 'Higher Education'
     },
@@ -134,7 +137,8 @@ export const HOME_DATA = {
       },
       secondaryCta: {
         label: 'Specifications',
-        to: '/products#mira-deep-dive'
+        to: '/products',
+        scrollTo: 'mira'
       },
       domainTag: 'Private Research Enclave'
     }
@@ -156,7 +160,8 @@ export const HOME_DATA = {
       description:
         'User-centric Android, iOS, and Flutter applications built for smooth performance, field reliability, and high user engagement.',
       ctaLabel: 'View Details',
-      to: '/solutions#software'
+      to: '/solutions',
+      scrollTo: 'software'
     },
     {
       id: 'web',
@@ -164,7 +169,8 @@ export const HOME_DATA = {
       description:
         'Fast, secure, and responsive websites and web applications—from product portals to scalable enterprise backends.',
       ctaLabel: 'View Details',
-      to: '/solutions#software'
+      to: '/solutions',
+      scrollTo: 'software'
     },
     {
       id: 'uiux',
@@ -172,7 +178,8 @@ export const HOME_DATA = {
       description:
         'Clear, consistent interfaces grounded in user research, clickable prototypes before code is written, and cohesive brand identity.',
       ctaLabel: 'View Details',
-      to: '/solutions#software'
+      to: '/solutions',
+      scrollTo: 'software'
     },
     {
       id: 'software',
@@ -180,7 +187,8 @@ export const HOME_DATA = {
       description:
         'Custom business software, ERPs, APIs, and workflow automation tuned around how your organization actually operates.',
       ctaLabel: 'Explore Software',
-      to: '/solutions#software'
+      to: '/solutions',
+      scrollTo: 'software'
     },
     {
       id: 'robotics-ai',
@@ -188,7 +196,8 @@ export const HOME_DATA = {
       description:
         'Custom LLM assistants, computer vision OCR, embedded robotics, and digital learning tools simple for teams and educators to run.',
       ctaLabel: 'Explore AI & Hardware',
-      to: '/solutions#applied-ai'
+      to: '/solutions',
+      scrollTo: 'applied-ai'
     }
   ] satisfies HomeServiceItem[],
 

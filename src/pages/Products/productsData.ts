@@ -28,15 +28,15 @@ export const PRODUCTS_DATA = {
       'From flagship AI systems (Mulyankan AI & MIRA Workstation) to configurable E-commerce, LMS, and Point of Sale platforms customized for your business.',
     railLabel: 'Systems',
     railLinks: [
-      { label: '01 · Mulyankan AI', href: '#mulyankan-deep-dive' },
-      { label: '02 · MIRA Workstation', href: '#mira-deep-dive' },
-      { label: '03 · Business Platforms', href: '#configurable-platforms' }
+      { label: '01 · Mulyankan AI', scrollTo: 'mulyankan' },
+      { label: '02 · MIRA Workstation', scrollTo: 'mira' },
+      { label: '03 · Business Platforms', scrollTo: 'platforms' }
     ],
     railRightText: 'Tailored to Go Live Faster'
   },
 
   mulyankan: {
-    id: 'mulyankan-deep-dive',
+    id: 'mulyankan',
     badge: 'Academic Assessment',
     icon: SITE.logos.mulyankanIcon,
     name: 'Mulyankan',
@@ -70,7 +70,7 @@ export const PRODUCTS_DATA = {
   },
 
   mira: {
-    id: 'mira-deep-dive',
+    id: 'mira',
     badge: 'Offline Research Appliance',
     icon: SITE.logos.miraIcon,
     name: 'MIRA',

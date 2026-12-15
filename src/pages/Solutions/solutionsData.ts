@@ -17,6 +17,7 @@ export interface SolutionTrack {
   secondaryLinks?: Array<{
     label: string;
     to: string;
+    scrollTo?: string;
   }>;
 }
 
@@ -36,9 +37,9 @@ export const SOLUTIONS_DATA = {
       'We build mobile apps, web platforms, intuitive UI/UX design, custom business software, robotics, and practical LLM & AI tools—crafted around your team and built to scale cleanly.',
     railLabel: 'Verticals',
     railLinks: [
-      { label: 'Software', href: '#software' },
-      { label: 'Hardware', href: '#hardware' },
-      { label: 'Applied AI', href: '#applied-ai' }
+      { label: 'Software', scrollTo: 'software' },
+      { label: 'Hardware', scrollTo: 'hardware' },
+      { label: 'Applied AI', scrollTo: 'applied-ai' }
     ],
     railRightText: 'End-to-End Delivery'
   },
@@ -115,8 +116,8 @@ export const SOLUTIONS_DATA = {
       description:
         'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own hardware.',
       secondaryLinks: [
-        { label: 'Mulyankan AI', to: '/products#mulyankan-deep-dive' },
-        { label: 'MIRA Workstation', to: '/products#mira-deep-dive' },
+        { label: 'Mulyankan AI', to: '/products', scrollTo: 'mulyankan' },
+        { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' },
         { label: 'Engineering Stack', to: '/technology' }
       ],
       items: [

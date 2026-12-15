@@ -24,7 +24,7 @@ export function About() {
         railRightText={ABOUT_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href="#practice">
+            <CapsuleButton variant="light" scrollTo="practice">
               <span>Our Story</span>
               <ArrowDownIcon />
             </CapsuleButton>

@@ -11,6 +11,7 @@ export interface NavLinkItem {
 export interface FooterLinkItem {
   label: string;
   to?: string;
+  scrollTo?: string;
   href?: string;
   external?: boolean;
 }
@@ -99,8 +100,8 @@ export const SITE: SiteConfig = {
   },
 
   footerPlatforms: [
-    { label: 'Mulyankan AI', to: '/products#mulyankan-deep-dive' },
-    { label: 'MIRA Workstation', to: '/products#mira-deep-dive' }
+    { label: 'Mulyankan AI', to: '/products', scrollTo: 'mulyankan' },
+    { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' }
   ],
 
   footerCompany: [

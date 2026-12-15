@@ -475,12 +475,12 @@
 }
 
 @keyframes headerDrop {
-  0% { opacity: 0; transform: translate3d(0, -10px, 0); }
-  100% { opacity: 1; transform: translate3d(0, 0, 0); }
+  0% { opacity: 0; }
+  100% { opacity: 1; }
 }
 
 .site-header {
-  animation: headerDrop 0.75s var(--jt-ease-out-expo) both;
+  animation: headerDrop 0.55s var(--jt-ease-out-expo) both;
 }
 
 /* Cards & Discipline Icons */

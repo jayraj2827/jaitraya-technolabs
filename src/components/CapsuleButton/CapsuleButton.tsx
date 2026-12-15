@@ -1,5 +1,6 @@
 import type { ButtonHTMLAttributes, MouseEvent, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { scrollToSection } from '../../utils/scroll';
 import './CapsuleButton.css';
 
 export type CapsuleVariant =
@@ -16,6 +17,7 @@ export interface CapsuleButtonProps {
   size?: 'default' | 'sm';
   fullWidth?: boolean;
   to?: string;
+  scrollTo?: string;
   href?: string;
   external?: boolean;
   type?: ButtonHTMLAttributes<HTMLButtonElement>['type'];
@@ -40,6 +42,7 @@ export function CapsuleButton({
   size = 'default',
   fullWidth = false,
   to,
+  scrollTo,
   href,
   external = false,
   type = 'button',
@@ -85,6 +88,7 @@ export function CapsuleButton({
       <Link
         id={id}
         to={to}
+        state={scrollTo ? { scrollTo } : undefined}
         className={classes}
         onClick={onClick}
         onMouseMove={handleMouseMove}
@@ -92,6 +96,25 @@ export function CapsuleButton({
       >
         {children}
       </Link>
+    );
+  }
+
+  if (scrollTo && !href) {
+    return (
+      <button
+        id={id}
+        type="button"
+        disabled={disabled}
+        className={classes}
+        onClick={() => {
+          scrollToSection(scrollTo);
+          if (onClick) onClick();
+        }}
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+      >
+        {children}
+      </button>
     );
   }
 

@@ -24,11 +24,11 @@ export function Products() {
         railRightText={PRODUCTS_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href="#mulyankan-deep-dive">
+            <CapsuleButton variant="light" scrollTo="mulyankan">
               <span>Mulyankan AI</span>
               <ArrowDownIcon />
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" href="#configurable-platforms">
+            <CapsuleButton variant="ghost-dark" scrollTo="platforms">
               <span>Business Platforms</span>
             </CapsuleButton>
           </>
@@ -170,7 +170,7 @@ export function Products() {
       </section>
 
       {/* Section 3: Configurable Platforms (Alternating Left/Right Visual Showcase) */}
-      <section id="configurable-platforms" className="jt-section surface-paper" data-header-theme="light">
+      <section id="platforms" className="jt-section surface-paper" data-header-theme="light">
         <div className="jt-container">
           <div className="configurable-header reveal-rows">
             <span className="font-mono-kicker jt-kicker">{configurableIntro.kicker}</span>

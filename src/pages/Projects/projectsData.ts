@@ -14,9 +14,9 @@ export const PROJECTS_DATA = {
       'Alongside our institutional platforms and client work, our team builds internal hardware and software prototypes to test emerging capabilities firsthand.',
     railLabel: 'Prototypes',
     railLinks: [
-      { label: 'FRIDAY', href: '#friday' },
-      { label: 'MK1 Robotics', href: '#mk1' },
-      { label: 'Veronica Arm', href: '#veronica' }
+      { label: 'FRIDAY', scrollTo: 'friday' },
+      { label: 'MK1 Robotics', scrollTo: 'mk1' },
+      { label: 'Veronica Arm', scrollTo: 'veronica' }
     ],
     railRightText: 'Gujarat Hardware & AI Lab'
   },

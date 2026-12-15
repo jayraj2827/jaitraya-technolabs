@@ -14,9 +14,9 @@ export const TECHNOLOGY_DATA = {
       'Our team matches every system with proven, practical architecture—combining computer vision, local AI retrieval, modern web & mobile frameworks, and embedded hardware.',
     railLabel: 'Disciplines',
     railLinks: [
-      { label: 'Computer Vision', href: '#disciplines' },
-      { label: 'Offline RAG', href: '#disciplines' },
-      { label: 'R&D Tracks', href: '#rnd-tracks' }
+      { label: 'Computer Vision', scrollTo: 'disciplines' },
+      { label: 'Offline RAG', scrollTo: 'disciplines' },
+      { label: 'R&D Tracks', scrollTo: 'rnd-tracks' }
     ],
     railRightText: 'Production Verified'
   },

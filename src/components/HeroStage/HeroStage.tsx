@@ -1,12 +1,14 @@
 import { Fragment, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useHeroScrub } from '../../hooks/useHeroScrub';
+import { scrollToSection } from '../../utils/scroll';
 import { ArrowDownIcon } from '../Icons';
 import './HeroStage.css';
 
 export interface HeroRailLink {
   label: string;
   to?: string;
+  scrollTo?: string;
   href?: string;
 }
 
@@ -77,9 +79,21 @@ export function HeroStage({
                 </span>
               ) : null}
               {item.to ? (
-                <Link to={item.to} className="hero-rail-link">
+                <Link
+                  to={item.to}
+                  state={item.scrollTo ? { scrollTo: item.scrollTo } : undefined}
+                  className="hero-rail-link"
+                >
                   {item.label}
                 </Link>
+              ) : item.scrollTo ? (
+                <button
+                  type="button"
+                  onClick={() => scrollToSection(item.scrollTo!)}
+                  className="hero-rail-link hero-rail-btn"
+                >
+                  {item.label}
+                </button>
               ) : item.href ? (
                 <a href={item.href} className="hero-rail-link">
                   {item.label}

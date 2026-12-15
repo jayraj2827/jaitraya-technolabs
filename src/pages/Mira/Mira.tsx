@@ -46,7 +46,7 @@ export function Mira() {
               <span>Request Research Pilot</span>
               <ArrowRightIcon />
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" href="#architecture">
+            <CapsuleButton variant="ghost-dark" scrollTo="architecture">
               <span>Explore Architecture</span>
               <ArrowDownIcon />
             </CapsuleButton>

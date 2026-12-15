@@ -21,13 +21,13 @@ export function Solutions() {
         railRightText={SOLUTIONS_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href="#software">
+            <CapsuleButton variant="light" scrollTo="software">
               <span>Software &amp; IT</span>
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" href="#hardware">
+            <CapsuleButton variant="ghost-dark" scrollTo="hardware">
               <span>Hardware &amp; Robotics</span>
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" href="#applied-ai">
+            <CapsuleButton variant="ghost-dark" scrollTo="applied-ai">
               <span>Applied AI</span>
             </CapsuleButton>
           </>
@@ -62,7 +62,13 @@ export function Solutions() {
                 {track.secondaryLinks ? (
                   <div className="solutions-secondary-row">
                     {track.secondaryLinks.map((linkItem) => (
-                      <CapsuleButton key={linkItem.to} variant="ghost-light" size="sm" to={linkItem.to}>
+                      <CapsuleButton
+                        key={linkItem.label}
+                        variant="ghost-light"
+                        size="sm"
+                        to={linkItem.to}
+                        scrollTo={linkItem.scrollTo}
+                      >
                         <span>{linkItem.label}</span>
                       </CapsuleButton>
                     ))}

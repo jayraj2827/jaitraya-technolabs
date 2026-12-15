@@ -107,8 +107,8 @@ export const MULYANKAN_DATA = {
       'Built for universities, colleges, and examination boards. Automates answer-sheet scanning, question segmentation, and rubric-based evaluation while leaving final moderation firmly with educators.',
     railLabel: 'Portal',
     railLinks: [
-      { label: SITE.mulyankanDisplayHost, href: '#showcase' },
-      { label: 'Interactive Sandbox', href: '#evaluation-playground' }
+      { label: SITE.mulyankanDisplayHost, scrollTo: 'showcase' },
+      { label: 'Interactive Sandbox', scrollTo: 'evaluation-playground' }
     ],
     railRightText: 'EdTech & Assessment Platform'
   },

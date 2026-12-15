@@ -36,7 +36,12 @@ export function Footer() {
                   {item.label}
                 </a>
               ) : (
-                <Link key={item.label} to={item.to || '/'} className="footer-nav-link">
+                <Link
+                  key={item.label}
+                  to={item.to || '/'}
+                  state={item.scrollTo ? { scrollTo: item.scrollTo } : undefined}
+                  className="footer-nav-link"
+                >
                   {item.label}
                 </Link>
               )

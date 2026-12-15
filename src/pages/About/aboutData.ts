@@ -13,7 +13,7 @@ export const ABOUT_DATA = {
     subtitle:
       'We build custom software, mobile and web apps, embedded robotics, and applied AI tools that help teams work smarter.',
     railLabel: 'Identity',
-    railLinks: [{ label: 'Idea · Intelligence · Impact', href: '#practice' }],
+    railLinks: [{ label: 'Idea · Intelligence · Impact', scrollTo: 'practice' }],
     railRightText: ''
   },
 

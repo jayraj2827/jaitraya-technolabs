@@ -66,7 +66,7 @@ export function Home() {
         railRightText={HOME_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href={HOME_DATA.hero.primaryCta.href}>
+            <CapsuleButton variant="light" scrollTo={HOME_DATA.hero.primaryCta.scrollTo}>
               <span>{HOME_DATA.hero.primaryCta.label}</span>
               <ArrowRightIcon />
             </CapsuleButton>
@@ -129,6 +129,7 @@ export function Home() {
                 <Link
                   key={service.id}
                   to={service.to}
+                  state={service.scrollTo ? { scrollTo: service.scrollTo } : undefined}
                   className="service-card-clean"
                 >
                   <div>

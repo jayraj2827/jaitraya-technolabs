@@ -127,7 +127,12 @@ export function ProductSlider() {
                   {slide.primaryCta.external ? <ArrowUpRightIcon /> : <ArrowRightIcon />}
                 </CapsuleButton>
 
-                <CapsuleButton variant="ghost-light" size="sm" to={slide.secondaryCta.to}>
+                <CapsuleButton
+                  variant="ghost-light"
+                  size="sm"
+                  to={slide.secondaryCta.to}
+                  scrollTo={slide.secondaryCta.scrollTo}
+                >
                   <span>{slide.secondaryCta.label}</span>
                   <ArrowRightIcon />
                 </CapsuleButton>

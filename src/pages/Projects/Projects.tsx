@@ -21,11 +21,11 @@ export function Projects() {
         railRightText={PROJECTS_DATA.hero.railRightText}
         actions={
           <>
-            <CapsuleButton variant="light" href="#rnd-list">
+            <CapsuleButton variant="light" scrollTo="rnd-list">
               <span>Explore Prototypes</span>
               <ArrowDownIcon />
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" to="/solutions#hardware">
+            <CapsuleButton variant="ghost-dark" to="/solutions" scrollTo="hardware">
               <span>Robotics Solutions</span>
             </CapsuleButton>
           </>

@@ -85,8 +85,8 @@ export const MIRA_DATA = {
       'Indexes research papers, engineering diagrams, and recorded symposiums right on your local workstation—giving research teams instant cited answers with zero external network exposure.',
     railLabel: 'Architecture',
     railLinks: [
-      { label: 'Interactive Simulator', href: '#mira-simulator' },
-      { label: 'System Architecture', href: '#architecture' }
+      { label: 'Interactive Simulator', scrollTo: 'mira-simulator' },
+      { label: 'System Architecture', scrollTo: 'architecture' }
     ],
     railRightText: '100% Air-Gapped Ready'
   },
