@@ -98,7 +98,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     sections: [
       {
         heading: '1. Corporate Identity',
-        body: 'Jaitraya TechnoLabs LLP is a multidisciplinary software, embedded robotics, EdTech, and applied AI company registered in Gujarat, India.'
+        body: 'Jaitraya TechnoLabs LLP is a multidisciplinary software, EdTech, and applied AI company registered in Gujarat, India.'
       },
       {
         heading: '2. Operational & Commercial Scope',

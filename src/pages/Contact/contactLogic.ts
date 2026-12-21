@@ -20,7 +20,6 @@ export const INQUIRY_OPTIONS = [
   { value: 'uiux_design', label: 'UI/UX Design · Product & Design Systems' },
   { value: 'custom_software', label: 'Software & IT Solutions · Custom Architecture' },
   { value: 'edtech', label: 'EdTech Solutions · Learning & Assessment Platforms' },
-  { value: 'robotics', label: 'Hardware & Robotics · Embedded & Kinematics' },
   { value: 'applied_ai', label: 'Applied AI · LLMs & Private Systems' },
   { value: 'careers', label: 'Careers · Engineering Groups' },
   { value: 'general', label: 'General Company Inquiry' }

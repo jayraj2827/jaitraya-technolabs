@@ -93,18 +93,18 @@ export function evaluatePlaygroundState(
 
 export const MULYANKAN_DATA = {
   meta: {
-    title: 'Mulyankan AI — Intelligent Descriptive Assessment | Jaitraya TechnoLabs LLP',
+    title: 'Mulyankan AI — Live Automated Assessment & Academic Insights | Jaitraya TechnoLabs LLP',
     description:
-      'Mulyankan AI reads handwritten exam booklets, maps answers to your institutional rubric, and puts final grading control in faculty hands.',
+      'Live at mulyankanai.in: Mulyankan AI digitizes handwritten exam scripts across 10+ languages, generates student and faculty insights, and keeps final grading control in educator hands.',
     canonicalPath: '/mulyankan-ai'
   },
 
   hero: {
-    eyebrow: 'Flagship Platform · Version 2.4 Live Beta',
+    eyebrow: 'Flagship Platform · Live at mulyankanai.in',
     titleLead: 'Mulyankan AI for fair,',
-    titleMuted: 'teacher-led descriptive grading.',
+    titleMuted: 'teacher-led descriptive grading & insights.',
     subtitle:
-      'Built for universities, colleges, and examination boards. Automates answer-sheet scanning, question segmentation, and rubric-based evaluation while leaving final moderation firmly with educators.',
+      'Live in production for universities, colleges, examination controllers, and coaching institutes. Digitize handwritten scripts across 10+ languages, deliver personalized student insights and faculty analytics, and leave final moderation firmly with educators.',
     railLabel: 'Portal',
     railLinks: [
       { label: SITE.mulyankanDisplayHost, scrollTo: 'showcase' },
@@ -131,37 +131,37 @@ export const MULYANKAN_DATA = {
   workflowStages: [
     {
       num: 'Stage 01',
-      title: 'Exam Blueprint Setup',
-      desc: 'Upload the question paper, configure course codes, set maximum marks per question, and define your master scoring rubric.'
+      title: 'Exam Blueprint & Dashboard',
+      desc: 'Track active exam batches and credits, upload master question papers, and configure blueprints, marks, and durations.'
     },
     {
       num: 'Stage 02',
-      title: 'Vision OCR & Segmentation',
-      desc: 'Scanned booklets go through automatic deskewing, noise cleanup, and handwriting extraction mapped question by question.'
+      title: 'Answer Key & Rubric Strategy',
+      desc: 'Choose AI-generated answer keys, course material grounding, or custom key uploads paired with editable marking rubrics.'
     },
     {
       num: 'Stage 03',
-      title: 'Rubric & Step Scoring',
-      desc: 'Answers are scored step-by-step against marking rules under Balanced, Lenient, or Strict institutional profiles.'
+      title: 'Multilingual OCR & Grading',
+      desc: 'Process handwritten scripts across 10+ languages (95.0% OCR accuracy) with inline canvas annotations and step-by-step scoring.'
     },
     {
       num: 'Stage 04',
-      title: 'Faculty Moderation',
-      desc: 'Professors review annotated scripts in one workspace with instant approvals, manual score adjustments, and clean Excel export.'
+      title: 'Faculty Moderation & Insights',
+      desc: '1-click score approval or override, detailed student scorecards and faculty cohort analytics, and direct Google Drive / Excel export.'
     }
   ],
 
   features: [
-    { num: '01 / Ingestion', title: 'Answer-Sheet Upload & Batch Processing', desc: 'Fast ingestion of multi-page scanned booklets in PDF, TIFF, or JPEG formats.' },
-    { num: '02 / Vision', title: 'Document Preprocessing & Text Extraction', desc: 'Automatic contrast normalization, skew cleanup, and handwriting reading across diverse pen inks.' },
-    { num: '03 / Segmentation', title: 'Automated Question-Answer Segmentation', desc: 'Bounding-box detection identifying question labels, sub-parts, and multi-page answers.' },
-    { num: '04 / Reasoning', title: 'Rubric-Based AI Evaluation', desc: 'Matches student concepts directly against your official marking criteria.' },
-    { num: '05 / Answer-Keys', title: 'Answer-Key Verification', desc: 'Step-by-step verification against model derivations and STEM numerical outputs.' },
-    { num: '06 / Creation', title: 'Automated Rubric Generation', desc: 'Generates structured grading rubrics directly from question papers and model answers.' },
-    { num: '07 / Calibration', title: 'Balanced, Lenient & Strict Modes', desc: 'Adjusts grading strictness for formative quizzes, semester exams, or competitive certifications.' },
-    { num: '08 / Moderation', title: 'Professor Moderation & Marks Review', desc: 'Educators keep 100% final approval authority with one-click verification and overrides.' },
-    { num: '09 / Reporting', title: 'Structured Evaluation Reports', desc: 'Detailed criterion-wise student feedback sheets with annotated booklet views.' },
-    { num: '10 / Analytics', title: 'Excel Assessment Analytics', desc: 'Cohort score distributions, question difficulty tracking, and one-click Excel export.' }
+    { num: '01 / Workspace', title: 'Centralized Exam & Evaluation Dashboard', desc: 'Real-time visibility into active exam sessions, course configurations, evaluated script counts, and credit tracking.' },
+    { num: '02 / Blueprints', title: 'Question Paper & Blueprint Management', desc: 'Organize papers across streams and semesters with automatic marks, duration, and multi-part question parsing.' },
+    { num: '03 / Grounding', title: 'Answer Key & Rubric Flexibility', desc: 'Supports AI-generated answer keys, reference course material grounding, and custom rubric upload.' },
+    { num: '04 / Multilingual OCR', title: 'Handwritten Script & Diagram Recognition', desc: 'Extracts cursive handwriting, equations, and diagrams across 10+ languages with 95.0% OCR accuracy.' },
+    { num: '05 / Calibration', title: 'Strict, Balanced & Lenient Checking Modes', desc: 'Adjusts grading strictness per subject for formative quizzes, semester exams, or competitive tests.' },
+    { num: '06 / Moderation', title: '1-Click Faculty Moderation & Audit Trail', desc: 'Authorized faculty approve or adjust inline annotated scores while every action stays permanently auditable.' },
+    { num: '07 / Student Insights', title: 'Question-Wise Scorecards & Concept Gaps', desc: 'Delivers clear student insights with question-level feedback, visual performance bars, and improvement cues.' },
+    { num: '08 / Faculty Insights', title: 'Class & Cohort Academic Analytics', desc: 'Surfaces topic mastery trends, question difficulty distribution, and batch-wide evaluation consistency (95.6%).' },
+    { num: '09 / Governance', title: 'Role-Based Institutional Portals', desc: 'Dedicated workflows for Universities, COE, Departments (HOD), Faculty, Moderators, and Coaching Educators.' },
+    { num: '10 / Privacy & Export', title: 'Zero AI Training & Google Drive Export', desc: 'AI models never train on student scripts; export verified marksheets and reports directly to Google Drive or Excel.' }
   ],
 
   segments: [

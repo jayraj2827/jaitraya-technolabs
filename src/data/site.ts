@@ -67,7 +67,7 @@ export const SITE: SiteConfig = {
   cmxcixUrl: 'https://cmxcixtechnolabs.com/',
   cmxcixDisplayHost: 'cmxcixtechnolabs.com',
   footerSummary:
-    'Custom software, mobile and web applications, embedded robotics, and AI & EdTech platforms built for real-world impact.',
+    'Custom software, mobile and web applications, and AI & EdTech platforms built for real-world impact.',
   copyright: 'Copyright © 2026 Jaitraya TechnoLabs LLP. All rights reserved.',
 
   features: {

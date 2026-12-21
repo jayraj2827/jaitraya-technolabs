@@ -37,36 +37,36 @@ export const PRODUCTS_DATA = {
 
   mulyankan: {
     id: 'mulyankan',
-    badge: 'Student & Faculty Insights',
+    badge: 'Live Platform · Student & Faculty Insights',
     icon: SITE.logos.mulyankanIcon,
     name: 'Mulyankan',
     nameAccent: 'AI',
-    tagline: 'Descriptive Assessment & Academic Insights Platform',
+    tagline: 'Live Automated Assessment & Academic Insights Platform',
     description:
-      'Built for universities, colleges, and examination boards. Mulyankan AI turns handwritten descriptive answer scripts into personalized feedback for students and cohort-level academic insights for faculty—backed by 1 Lakh+ evaluated pages across 80+ subjects.',
+      'Live in production at mulyankanai.in for universities, colleges, Controllers of Examination, and coaching academies. Converts handwritten descriptive answer sheets into question-wise student learning insights and faculty cohort analytics—backed by 1 Lakh+ evaluated pages and 5,000+ answer sheets across 120+ subjects.',
     highlights: [
       {
-        title: 'Student Learning Insights',
-        desc: 'Delivers clear question-level feedback so every student sees conceptual gaps and how to improve'
+        title: 'Student Learning Insights & Scorecards',
+        desc: '100% student insights with question-wise breakdowns, visual performance bars, and actionable concept feedback'
       },
       {
-        title: 'Faculty & Cohort Analytics',
-        desc: 'Surfaces topic mastery across classes with 95.6% grading consistency and full moderation control'
+        title: 'Faculty Moderation & Academic Analytics',
+        desc: '1-click approvals, manual score overrides, 95.6% grading consistency, and role-based COE & department workflows'
       },
       {
-        title: 'Multilingual Script & Diagram OCR',
-        desc: '95.0% OCR accuracy across handwritten cursive, equations, diagrams, and 10+ languages'
+        title: 'Multilingual Script OCR & Zero Training Guarantee',
+        desc: '95.0% OCR accuracy across 10+ languages (93.3%) with native Google Drive export—student scripts never train AI models'
       }
     ],
     metrics: [
-      { value: '1 Lakh+', label: 'Pages Evaluated · 80+ Subjects', cobalt: false },
-      { value: '100%', label: 'Student Insights Delivered', cobalt: true },
+      { value: '1 Lakh+', label: 'Pages Evaluated · 5,000+ Answer Sheets', cobalt: false },
+      { value: '120+', label: 'Subjects · 100% Student Insights', cobalt: true },
       { value: '95.6%', label: 'Consistency · 95.0% OCR Accuracy', cobalt: false }
     ],
     specs: [
-      { key: 'Languages', val: '10+ Languages (93.3% Accuracy)' },
-      { key: 'Hosting', val: 'Private Institutional Environment' },
-      { key: 'Supported Input', val: 'Scripts, Equations, Diagrams' }
+      { key: 'Languages & Export', val: '10+ Languages (93.3%) · Google Drive Export' },
+      { key: 'Data Privacy', val: 'Role-Based Access · Zero AI Model Training' },
+      { key: 'Live Portals', val: 'Universities, Departments, Faculty & Educators' }
     ]
   },
 

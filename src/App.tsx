@@ -8,7 +8,6 @@ import { Contact } from './pages/Contact/Contact';
 import { MulyankanAI } from './pages/MulyankanAI/MulyankanAI';
 import { Mira } from './pages/Mira/Mira';
 import { Technology } from './pages/Technology/Technology';
-import { Projects } from './pages/Projects/Projects';
 import { LegalPage } from './pages/Legal/LegalPage';
 
 export function AppRoutes() {
@@ -23,7 +22,6 @@ export function AppRoutes() {
         <Route path="/mulyankan-ai" element={<MulyankanAI />} />
         <Route path="/mira" element={<Mira />} />
         <Route path="/technology" element={<Technology />} />
-        <Route path="/projects" element={<Projects />} />
         <Route path="/legal/privacy" element={<LegalPage slug="privacy" />} />
         <Route path="/legal/terms" element={<LegalPage slug="terms" />} />
         <Route path="/legal/cookies" element={<LegalPage slug="cookies" />} />
@@ -38,7 +36,8 @@ export function AppRoutes() {
         <Route path="/mulyankan-ai.html" element={<Navigate to="/mulyankan-ai" replace />} />
         <Route path="/mira.html" element={<Navigate to="/mira" replace />} />
         <Route path="/technology.html" element={<Navigate to="/technology" replace />} />
-        <Route path="/projects.html" element={<Navigate to="/projects" replace />} />
+        <Route path="/projects" element={<Navigate to="/solutions" replace />} />
+        <Route path="/projects.html" element={<Navigate to="/solutions" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Layout>

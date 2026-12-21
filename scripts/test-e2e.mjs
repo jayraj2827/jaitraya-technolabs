@@ -15,7 +15,6 @@ const routes = [
   { url: '/mulyankan-ai', file: 'mulyankan-ai.html' },
   { url: '/mira', file: 'mira.html' },
   { url: '/technology', file: 'technology.html' },
-  { url: '/projects', file: 'projects.html' },
   { url: '/legal/privacy', file: 'legal/privacy.html' },
   { url: '/legal/terms', file: 'legal/terms.html' },
   { url: '/legal/cookies', file: 'legal/cookies.html' },
@@ -60,7 +59,6 @@ test('Tier 1', 'Every page folder is colocated with TSX + CSS', () => {
     ['MulyankanAI', 'MulyankanAI.tsx', 'MulyankanAI.css'],
     ['Mira', 'Mira.tsx', 'Mira.css'],
     ['Technology', 'Technology.tsx', 'Technology.css'],
-    ['Projects', 'Projects.tsx', 'Projects.css'],
     ['Legal', 'LegalPage.tsx', 'LegalPage.css']
   ]) {
     const [folder, tsx, css] = page;
@@ -135,7 +133,7 @@ test('Tier 2', 'Home stays focused on flagship platforms + centered How We Work 
 });
 
 // Tier 3: Pre-Rendering, Extensionless URLs & Production Toggles
-test('Tier 3', 'All 13 routes pre-rendered with canonical tags & zero .html internal links', () => {
+test('Tier 3', 'All 12 routes pre-rendered with canonical tags & zero .html internal links', () => {
   for (const r of routes) {
     const html = readDist(r.file);
     assert.ok(html.includes('<header id="site-header"'), `${r.file} not pre-rendered`);

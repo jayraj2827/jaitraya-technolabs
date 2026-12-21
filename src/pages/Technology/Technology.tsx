@@ -94,11 +94,11 @@ export function Technology() {
 
       <section className="jt-section-compact surface-oled" data-header-theme="dark">
         <div className="jt-container-narrow jt-cta-band reveal-on-scroll">
-          <span className="font-mono-kicker jt-kicker">Explore R&amp;D</span>
-          <h2 className="jt-heading-xl">See What We&rsquo;re Building in the Lab</h2>
+          <span className="font-mono-kicker jt-kicker">Production Platforms</span>
+          <h2 className="jt-heading-xl">See These Systems Running in Production</h2>
           <div className="jt-cta-actions">
-            <CapsuleButton variant="light" to="/projects">
-              <span>Explore R&amp;D Projects</span>
+            <CapsuleButton variant="light" to="/products">
+              <span>Explore Flagship Platforms</span>
               <ArrowRightIcon />
             </CapsuleButton>
           </div>

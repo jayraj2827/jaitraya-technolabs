@@ -24,9 +24,6 @@ export function Solutions() {
             <CapsuleButton variant="light" scrollTo="software">
               <span>Software &amp; IT</span>
             </CapsuleButton>
-            <CapsuleButton variant="ghost-dark" scrollTo="hardware">
-              <span>Hardware &amp; Robotics</span>
-            </CapsuleButton>
             <CapsuleButton variant="ghost-dark" scrollTo="applied-ai">
               <span>Applied AI</span>
             </CapsuleButton>

@@ -17,7 +17,6 @@ export const INQUIRY_LABELS = {
   uiux_design: 'UI/UX Design · Product & Design Systems',
   custom_software: 'Software & IT Solutions · Custom Architecture',
   edtech: 'EdTech Solutions · Learning & Assessment Platforms',
-  robotics: 'Hardware & Robotics · Embedded & Kinematics',
   applied_ai: 'Applied AI · LLMs & Private Systems',
   careers: 'Careers · Engineering Groups',
   general: 'General Company Inquiry'

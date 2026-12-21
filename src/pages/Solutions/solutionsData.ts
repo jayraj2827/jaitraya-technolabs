@@ -23,22 +23,21 @@ export interface SolutionTrack {
 
 export const SOLUTIONS_DATA = {
   meta: {
-    title: 'Solutions — Jaitraya TechnoLabs LLP | Software, Hardware & Applied AI',
+    title: 'Solutions — Jaitraya TechnoLabs LLP | Custom Software & Applied AI',
     description:
-      'Custom software, mobile and web apps, UI/UX design, robotics hardware, and LLM & Applied AI platforms tailored cleanly around how your team actually works.',
+      'Custom software, mobile and web apps, UI/UX design, and LLM & Applied AI platforms tailored cleanly around how your team actually works.',
     canonicalPath: '/solutions'
   },
 
   hero: {
-    eyebrow: 'Custom Software · Hardware · Applied AI',
+    eyebrow: 'Custom Software · Enterprise Systems · Applied AI',
     titleLead: 'From the first idea to software built',
     titleMuted: 'around how you work.',
     subtitle:
-      'We build mobile apps, web platforms, intuitive UI/UX design, custom business software, robotics, and practical LLM & AI tools—crafted around your team and built to scale cleanly.',
+      'We build mobile apps, web platforms, intuitive UI/UX design, custom business software, and practical LLM & AI tools—crafted around your team and built to scale cleanly.',
     railLabel: 'Verticals',
     railLinks: [
       { label: 'Software', scrollTo: 'software' },
-      { label: 'Hardware', scrollTo: 'hardware' },
       { label: 'Applied AI', scrollTo: 'applied-ai' }
     ],
     railRightText: 'End-to-End Delivery'
@@ -80,41 +79,12 @@ export const SOLUTIONS_DATA = {
       ]
     },
     {
-      id: 'hardware',
-      surface: 'slate',
-      kicker: 'Embedded & Physical Systems',
-      title: 'Hardware & Robotics',
-      description:
-        'Real-time embedded firmware, multi-axis kinematics, and rugged field hardware engineered for dependable physical operation.',
-      primaryAction: {
-        label: 'Discuss Robotics Engineering',
-        to: '/contact?inquiryType=robotics'
-      },
-      items: [
-        {
-          title: 'Real-Time Embedded Control',
-          description:
-            'Microcontroller control loops and single-board computer nodes running cleanly under strict real-time timing budgets.'
-        },
-        {
-          title: 'Multi-Axis Manipulator Kinematics',
-          description:
-            'Inverse kinematics solvers, torque-feedback actuation, and smooth collision-aware trajectory planning.'
-        },
-        {
-          title: 'Sensor Fusion & Field Validation',
-          description:
-            'Tight IMU, optical, and spatial tracking verified inside hardware-in-the-loop test harnesses before deployment.'
-        }
-      ]
-    },
-    {
       id: 'applied-ai',
-      surface: 'paper',
+      surface: 'slate',
       kicker: 'EdTech & Applied AI',
       title: 'Applied AI, LLMs & EdTech Systems',
       description:
-        'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own hardware.',
+        'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own infrastructure.',
       secondaryLinks: [
         { label: 'Mulyankan AI', to: '/products', scrollTo: 'mulyankan' },
         { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' },

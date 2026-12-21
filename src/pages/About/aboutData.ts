@@ -2,7 +2,7 @@ export const ABOUT_DATA = {
   meta: {
     title: 'About Us — Jaitraya TechnoLabs LLP | People, Vision & Values',
     description:
-      'Jaitraya TechnoLabs LLP builds custom software, robotics, EdTech, and AI products from Idea through Intelligence to Impact.',
+      'Jaitraya TechnoLabs LLP builds custom software, EdTech, and applied AI products from Idea through Intelligence to Impact.',
     canonicalPath: '/about'
   },
 
@@ -11,7 +11,7 @@ export const ABOUT_DATA = {
     titleLead: 'Our strength is our people,',
     titleMuted: 'vision, and craft.',
     subtitle:
-      'We build custom software, mobile and web apps, embedded robotics, and applied AI tools that help teams work smarter.',
+      'We build custom software, mobile and web apps, EdTech platforms, and applied AI tools that help teams work smarter.',
     railLabel: 'Identity',
     railLinks: [{ label: 'Idea · Intelligence · Impact', scrollTo: 'practice' }],
     railRightText: ''

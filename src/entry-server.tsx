@@ -8,7 +8,6 @@ import { ABOUT_DATA } from './pages/About/aboutData';
 import { MULYANKAN_DATA } from './pages/MulyankanAI/mulyankanData';
 import { MIRA_DATA } from './pages/Mira/miraData';
 import { TECHNOLOGY_DATA } from './pages/Technology/technologyData';
-import { PROJECTS_DATA } from './pages/Projects/projectsData';
 import { LEGAL_DOCUMENTS } from './pages/Legal/legalData';
 import { SITE } from './data/site';
 
@@ -38,7 +37,6 @@ export const PRERENDER_ROUTES: RouteMetaEntry[] = [
   { url: '/mulyankan-ai', outFile: 'mulyankan-ai.html', ...MULYANKAN_DATA.meta },
   { url: '/mira', outFile: 'mira.html', ...MIRA_DATA.meta },
   { url: '/technology', outFile: 'technology.html', ...TECHNOLOGY_DATA.meta },
-  { url: '/projects', outFile: 'projects.html', ...PROJECTS_DATA.meta },
   {
     url: '/legal/privacy',
     outFile: 'legal/privacy.html',

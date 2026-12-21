@@ -418,7 +418,7 @@ export function Contact() {
                       <span className="font-mono-kicker desk-pill">Direct Desk</span>
                       <h3 className="contact-card-title">Direct Engineering Access</h3>
                       <p className="contact-card-sub">
-                        Speak directly with our team for Mulyankan AI pilots, offline MIRA workstations, and custom engineering projects.
+                        Speak directly with our team for Mulyankan AI pilots, offline MIRA workstations, and custom software projects.
                       </p>
                     </div>
 
@@ -482,7 +482,7 @@ export function Contact() {
                         </div>
                         <div>
                           <div className="desk-label">Delivery Scope</div>
-                          <div className="desk-value">Custom Software · Mobile &amp; Web · Robotics · Applied AI</div>
+                          <div className="desk-value">Custom Software · Mobile &amp; Web · EdTech · Applied AI</div>
                         </div>
                       </div>
 

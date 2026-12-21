@@ -37,7 +37,7 @@ export interface ProductSlideItem {
 }
 
 export interface HomeServiceItem {
-  id: 'mobile' | 'web' | 'uiux' | 'software' | 'robotics-ai';
+  id: 'mobile' | 'web' | 'uiux' | 'software' | 'applied-ai';
   title: string;
   description: string;
   ctaLabel: string;
@@ -49,7 +49,7 @@ export const HOME_DATA = {
   meta: {
     title: 'Jaitraya TechnoLabs LLP — Technology That Turns Ideas Into Real Impact',
     description:
-      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, embedded robotics, and AI & EdTech platforms including Mulyankan AI and MIRA Workstation.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, and AI & EdTech platforms including Mulyankan AI and MIRA Workstation.',
     canonicalPath: '/'
   },
 
@@ -58,7 +58,7 @@ export const HOME_DATA = {
     titleLead: 'Technology that turns ideas into',
     titleMuted: 'real impact.',
     subtitle:
-      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, embedded robotics, and AI & EdTech solutions for institutions and growing organizations. We work alongside you to shape, build, and refine systems that move your work forward.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, and AI & EdTech solutions for institutions and growing organizations. We work alongside you to shape, build, and refine systems that move your work forward.',
     primaryCta: { label: 'Explore Platforms', scrollTo: 'products-showcase' },
     secondaryCta: { label: 'About Us', to: '/about' },
     railLabel: 'Platforms',
@@ -88,19 +88,19 @@ export const HOME_DATA = {
   slides: [
     {
       id: 'mulyankan',
-      kicker: 'Student & Faculty Insights',
+      kicker: 'Live · Student & Faculty Insights',
       badgeType: 'link',
       badgeLabel: SITE.mulyankanDisplayHost,
       badgeHref: SITE.mulyankanUrl,
       icon: SITE.logos.mulyankanIcon,
       iconBg: 'white',
       title: 'Mulyankan AI',
-      subtitle: 'Descriptive Assessment & Academic Insights Platform',
+      subtitle: 'Live Automated Assessment & Academic Insights Platform',
       description:
-        'Turns descriptive answer sheets into clear, actionable insights for students and faculty. Reveals question-level concept gaps, rubric parity, and cohort trends while leaving final academic moderation firmly with educators.',
+        'Live in production for universities, colleges, and coaching institutes. Digitize handwritten answer scripts across 10+ languages, deliver question-level insights for students and cohort analytics for faculty, and keep final grading authority in educator hands.',
       metrics: [
         { staticText: '1 Lakh+', label: 'Pages Evaluated', accent: 'ink' },
-        { target: 80, decimals: 0, suffix: '+', label: 'Subjects Evaluated', accent: 'cobalt' },
+        { target: 120, decimals: 0, suffix: '+', label: 'Subjects Evaluated', accent: 'cobalt' },
         { target: 100, decimals: 0, suffix: '%', label: 'Student Insights', accent: 'ink' }
       ],
       primaryCta: {
@@ -148,7 +148,7 @@ export const HOME_DATA = {
     kicker: 'What We Do',
     title: 'Our Services & Core Practice',
     description:
-      'We build custom software, mobile and web applications, thoughtful UI/UX systems, hardware robotics, and practical LLM & AI platforms tailored cleanly around how your team actually works.',
+      'We build custom software, mobile and web applications, thoughtful UI/UX systems, and practical LLM & AI platforms tailored cleanly around how your team actually works.',
     ctaLabel: 'Explore All Solutions',
     ctaTo: '/solutions'
   },
@@ -191,11 +191,11 @@ export const HOME_DATA = {
       scrollTo: 'software'
     },
     {
-      id: 'robotics-ai',
-      title: 'AI, LLMs & Robotics',
+      id: 'applied-ai',
+      title: 'Applied AI & EdTech',
       description:
-        'Custom LLM assistants, computer vision OCR, embedded robotics, and digital learning tools simple for teams and educators to run.',
-      ctaLabel: 'Explore AI & Hardware',
+        'Custom LLM assistants, computer vision OCR, document intelligence, and digital learning tools built for teams and educators to run easily.',
+      ctaLabel: 'Explore Applied AI',
       to: '/solutions',
       scrollTo: 'applied-ai'
     }
@@ -228,7 +228,7 @@ export const HOME_DATA = {
         kicker: 'Intelligence',
         title: 'Smart, modern engineering',
         description:
-          'We bring clean software architecture, modern stacks, embedded hardware, and AI where it genuinely adds speed and accuracy.'
+          'We bring clean software architecture, modern stacks, and practical AI where it genuinely adds speed and accuracy.'
       },
       {
         num: '03',

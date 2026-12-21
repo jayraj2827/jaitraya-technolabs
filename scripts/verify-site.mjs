@@ -12,7 +12,6 @@ const routes = [
   'mulyankan-ai.html',
   'mira.html',
   'technology.html',
-  'projects.html',
   'legal/privacy.html',
   'legal/terms.html',
   'legal/cookies.html',

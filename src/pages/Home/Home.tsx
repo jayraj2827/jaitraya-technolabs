@@ -137,7 +137,7 @@ export function Home() {
                       <div className="service-icon-box">
                         <ServiceIcon id={service.id} />
                       </div>
-                      {service.id === 'robotics-ai' ? (
+                      {service.id === 'applied-ai' ? (
                         <span className="service-badge-new">NEW</span>
                       ) : null}
                     </div>

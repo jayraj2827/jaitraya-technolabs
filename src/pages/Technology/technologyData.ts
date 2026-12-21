@@ -2,7 +2,7 @@ export const TECHNOLOGY_DATA = {
   meta: {
     title: 'Technology & Engineering Capabilities | Jaitraya TechnoLabs LLP',
     description:
-      'Core technical capabilities across computer vision OCR, rubric alignment, offline vector search, air-gapped systems, embedded robotics, and multi-agent architectures.',
+      'Core technical capabilities across computer vision OCR, rubric alignment, offline vector search, and zero-egress institutional systems.',
     canonicalPath: '/technology'
   },
 
@@ -11,7 +11,7 @@ export const TECHNOLOGY_DATA = {
     titleLead: 'Choosing the right technology',
     titleMuted: 'for lasting, dependable results.',
     subtitle:
-      'Our team matches every system with proven, practical architecture—combining computer vision, local AI retrieval, modern web & mobile frameworks, and embedded hardware.',
+      'Our team matches every system with proven, practical architecture—combining computer vision, local AI retrieval, modern web & mobile frameworks, and cloud-grade security.',
     railLabel: 'Disciplines',
     railLinks: [
       { label: 'Computer Vision', scrollTo: 'disciplines' },
@@ -64,28 +64,6 @@ export const TECHNOLOGY_DATA = {
         'Native Desktop Shell: Electron.js interface with local hardware acceleration.',
         'Local Microservices: Python FastAPI services communicating over local IPC.',
         'Protected Local Storage: Encrypted indices stored directly on campus drives.'
-      ]
-    },
-    {
-      id: 'robotics-kinematics',
-      badge: 'Hardware & Robotics',
-      title: 'Edge AI & Robotics Kinematics',
-      desc: 'Connecting intelligent software to physical hardware through inverse kinematics, closed-loop servo control, and on-device vision tracking.',
-      bullets: [
-        'SBC Controllers: Raspberry Pi compute nodes wired to SPI/I2C sensors.',
-        'Servo Synchronization: Precision PWM actuation for multi-axis joints.',
-        'Edge Optical Tracking: On-device OpenCV guidance for grasping and navigation.'
-      ]
-    },
-    {
-      id: 'agent-systems',
-      badge: 'Agentic R&D',
-      title: 'Multi-Agent Task Architectures',
-      desc: 'Modular assistant workflows combining structured task planning, persistent local memory, and verifiable tool execution.',
-      bullets: [
-        'Persistent Memory: Structured SQLite & vector context across sessions.',
-        'Sandboxed Tool Use: Strict schema checks around every external action.',
-        'Multimodal Input: Parallel channels for speech, vision, and code analysis.'
       ]
     }
   ],
