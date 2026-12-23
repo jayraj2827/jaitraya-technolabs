@@ -102,6 +102,10 @@ test('Tier 2', 'Home hero, 6-sector strip & extracted copy verified', () => {
 test('Tier 2', 'Products & Solutions use extracted human copy, keep mulyankanai.in & fill business platforms gap', () => {
   const products = readDist('products.html');
   const solutions = readDist('solutions.html');
+  const home = readDist('index.html');
+  assert.ok(home.includes('Examveriq'));
+  assert.ok(products.includes('Examveriq'));
+  assert.ok(products.includes('Intelligence in Every Assessment'));
   assert.ok(products.includes('Ready platforms tailored to make'));
   assert.ok(products.includes('https://mulyankanai.in/'));
   assert.ok(!products.includes('mulyankanai.com'));

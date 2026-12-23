@@ -11,6 +11,7 @@ export interface ContactFormValues {
 
 export const INQUIRY_OPTIONS = [
   { value: 'mulyankan-pilot', label: 'Mulyankan AI · Institutional Examination Pilot' },
+  { value: 'examveriq-pilot', label: 'Examveriq · Unified AI Assessment Platform' },
   { value: 'mira-pilot', label: 'MIRA Workstation · Offline Research Deployment' },
   { value: 'ecommerce', label: 'E-commerce Solution · B2B & B2C Commerce' },
   { value: 'lms', label: 'Learning Management System · Education & Training' },
@@ -31,6 +32,7 @@ export function resolveInitialSubject(search: string): string {
   const typeParam = params.get('type') || params.get('inquiryType');
 
   if (productParam === 'mira') return 'mira-pilot';
+  if (productParam === 'examveriq' || productParam === 'examveriq-pilot') return 'examveriq-pilot';
   if (productParam === 'mulyankan' || productParam === 'mulyankan-pilot') return 'mulyankan-pilot';
   if (typeParam && INQUIRY_OPTIONS.some((o) => o.value === typeParam)) return typeParam;
   return '';

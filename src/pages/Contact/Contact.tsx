@@ -33,7 +33,7 @@ export function Contact() {
       ? 'Contact Us — Coming Soon | Jaitraya TechnoLabs LLP'
       : 'Contact Us — Jaitraya TechnoLabs LLP',
     description:
-      'Connect with Jaitraya TechnoLabs LLP for custom software, Mulyankan AI pilots, MIRA Workstation deployments, or engineering collaboration.',
+      'Connect with Jaitraya TechnoLabs LLP for custom software, Mulyankan AI pilots, Examveriq deployments, MIRA Workstation, or engineering collaboration.',
     canonicalPath: '/contact',
     noindex: isComingSoon
   });
@@ -195,7 +195,7 @@ export function Contact() {
               <span className="font-mono-kicker jt-kicker">Let&rsquo;s Talk</span>
               <h2 className="jt-heading-xl">Institutional &amp; Project Inquiries</h2>
               <p className="jt-lead">
-                Drop us a message regarding Mulyankan AI, MIRA Workstation, custom software, mobile/web apps, or partnerships.
+                Drop us a message regarding Mulyankan AI, Examveriq, MIRA Workstation, custom software, mobile/web apps, or partnerships.
               </p>
             </div>
 
@@ -418,7 +418,7 @@ export function Contact() {
                       <span className="font-mono-kicker desk-pill">Direct Desk</span>
                       <h3 className="contact-card-title">Direct Engineering Access</h3>
                       <p className="contact-card-sub">
-                        Speak directly with our team for Mulyankan AI pilots, offline MIRA workstations, and custom software projects.
+                        Speak directly with our team for Mulyankan AI pilots, Examveriq demos, offline MIRA workstations, and custom software projects.
                       </p>
                     </div>
 
@@ -464,6 +464,10 @@ export function Contact() {
                           <div className="desk-value">
                             <Link to="/products" state={{ scrollTo: 'mulyankan' }} className="desk-link">
                               Mulyankan AI
+                            </Link>
+                            <span style={{ marginInline: '0.4rem', color: 'var(--jt-border-strong)' }}>&middot;</span>
+                            <Link to="/products" state={{ scrollTo: 'examveriq' }} className="desk-link">
+                              Examveriq
                             </Link>
                             <span style={{ marginInline: '0.4rem', color: 'var(--jt-border-strong)' }}>&middot;</span>
                             <Link to="/products" state={{ scrollTo: 'mira' }} className="desk-link">

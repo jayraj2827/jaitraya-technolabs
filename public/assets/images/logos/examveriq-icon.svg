@@ -1,0 +1,23 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Upper E Crown (Violet-Indigo #3B389E) -->
+  <path
+    d="M128 24 L48 70 V142 L74 127 V85 L128 54 L182 85 L208 70 L128 24 Z"
+    fill="#3B389E"
+  />
+  <path
+    d="M84 95 L128 70 L152 84 L132 96 L128 93 L106 106 L84 95 Z"
+    fill="#3B389E"
+  />
+
+  <!-- Center Verification Checkmark (Teal-Cyan #14A3B8) -->
+  <path
+    d="M80 120 L118 158 L208 68 L224 84 L118 190 L64 136 Z"
+    fill="#14A3B8"
+  />
+
+  <!-- Lower Q Base with Tail (Deep Navy #0F1E36) -->
+  <path
+    d="M48 152 V186 L128 232 L168 209 L196 226 H226 L186 198 L208 186 V112 L182 138 V171 L128 202 L74 171 V167 Z"
+    fill="#0F1E36"
+  />
+</svg>

@@ -31,7 +31,7 @@ export const PRERENDER_ROUTES: RouteMetaEntry[] = [
       ? 'Contact Us — Coming Soon | Jaitraya TechnoLabs LLP'
       : 'Contact Us — Jaitraya TechnoLabs LLP',
     description:
-      'Connect with Jaitraya TechnoLabs LLP for custom software, Mulyankan AI pilots, MIRA Workstation deployments, or engineering collaboration.',
+      'Connect with Jaitraya TechnoLabs LLP for custom software, Mulyankan AI pilots, Examveriq deployments, MIRA Workstation, or engineering collaboration.',
     noindex: SITE.features.contactComingSoon
   },
   { url: '/mulyankan-ai', outFile: 'mulyankan-ai.html', ...MULYANKAN_DATA.meta },

@@ -51,7 +51,7 @@ export function ProductSlider() {
       <div
         id="slideshow-track"
         className="slideshow-track"
-        style={{ transform: `translate3d(-${currentIdx * 50}%, 0, 0)` }}
+        style={{ transform: `translate3d(-${currentIdx * 100}%, 0, 0)` }}
       >
         {slides.map((slide) => (
           <div key={slide.id} id={`slide-${slide.id}`} className="slide-panel">

@@ -14,9 +14,9 @@ export interface ConfigurableProduct {
 
 export const PRODUCTS_DATA = {
   meta: {
-    title: 'Products — Jaitraya TechnoLabs LLP | Mulyankan AI, MIRA & Business Platforms',
+    title: 'Products — Jaitraya TechnoLabs LLP | Mulyankan AI, Examveriq, MIRA & Business Platforms',
     description:
-      'Flagship AI platforms (Mulyankan AI & MIRA Workstation) alongside configurable enterprise solutions including E-commerce, Learning Management System (LMS), and Point of Sale (POS).',
+      'Flagship AI platforms (Mulyankan AI, Examveriq, and MIRA Workstation) alongside configurable enterprise solutions including E-commerce, Learning Management System (LMS), and Point of Sale (POS).',
     canonicalPath: '/products'
   },
 
@@ -25,12 +25,13 @@ export const PRODUCTS_DATA = {
     titleLead: 'Ready platforms tailored to make',
     titleMuted: 'institutional work simpler.',
     subtitle:
-      'From flagship AI systems (Mulyankan AI & MIRA Workstation) to configurable E-commerce, LMS, and Point of Sale platforms customized for your business.',
+      'From flagship AI systems (Mulyankan AI, Examveriq & MIRA Workstation) to configurable E-commerce, LMS, and Point of Sale platforms customized for your business.',
     railLabel: 'Systems',
     railLinks: [
       { label: '01 · Mulyankan AI', scrollTo: 'mulyankan' },
-      { label: '02 · MIRA Workstation', scrollTo: 'mira' },
-      { label: '03 · Business Platforms', scrollTo: 'platforms' }
+      { label: '02 · Examveriq', scrollTo: 'examveriq' },
+      { label: '03 · MIRA Workstation', scrollTo: 'mira' },
+      { label: '04 · Business Platforms', scrollTo: 'platforms' }
     ],
     railRightText: 'Tailored to Go Live Faster'
   },
@@ -41,32 +42,31 @@ export const PRODUCTS_DATA = {
     icon: SITE.logos.mulyankanIcon,
     name: 'Mulyankan',
     nameAccent: 'AI',
-    tagline: 'Live Automated Assessment & Academic Insights Platform',
+    tagline: 'Automated Assessment & Academic Insights Platform',
     description:
-      'Live in production at mulyankanai.in for universities, colleges, Controllers of Examination, and coaching academies. Converts handwritten descriptive answer sheets into question-wise student learning insights and faculty cohort analytics—backed by 1 Lakh+ evaluated pages and 5,000+ answer sheets across 120+ subjects.',
+      'Built for universities, colleges, and coaching academies. Turns handwritten descriptive answer sheets into clear insights for students and faculty—backed by 1 Lakh+ evaluated pages and 5,000+ answer sheets across 120+ subjects.',
     highlights: [
       {
-        title: 'Student Learning Insights & Scorecards',
-        desc: '100% student insights with question-wise breakdowns, visual performance bars, and actionable concept feedback'
+        title: 'Student Insights',
+        desc: 'Clear question-wise feedback highlighting concept gaps and where each student can improve.'
       },
       {
-        title: 'Faculty Moderation & Academic Analytics',
-        desc: '1-click approvals, manual score overrides, 95.6% grading consistency, and role-based COE & department workflows'
+        title: 'Faculty Moderation',
+        desc: '1-click approvals, easy manual score adjustments, and complete educator control in one place.'
       },
       {
-        title: 'Multilingual Script OCR & Zero Training Guarantee',
-        desc: '95.0% OCR accuracy across 10+ languages (93.3%) with native Google Drive export—student scripts never train AI models'
+        title: 'Cohort Analytics',
+        desc: 'Track class performance, topic mastery, and batch-wide evaluation consistency across subjects.'
+      },
+      {
+        title: 'Multilingual OCR',
+        desc: '95.0% OCR accuracy across 10+ languages, cursive handwriting, equations, and diagrams.'
       }
     ],
     metrics: [
       { value: '1 Lakh+', label: 'Pages Evaluated · 5,000+ Answer Sheets', cobalt: false },
       { value: '120+', label: 'Subjects · 100% Student Insights', cobalt: true },
       { value: '95.6%', label: 'Consistency · 95.0% OCR Accuracy', cobalt: false }
-    ],
-    specs: [
-      { key: 'Languages & Export', val: '10+ Languages (93.3%) · Google Drive Export' },
-      { key: 'Data Privacy', val: 'Role-Based Access · Zero AI Model Training' },
-      { key: 'Live Portals', val: 'Universities, Departments, Faculty & Educators' }
     ]
   },
 
@@ -82,25 +82,59 @@ export const PRODUCTS_DATA = {
     highlights: [
       {
         title: 'Runs 100% Offline',
-        desc: 'Zero internet calls, zero external APIs, zero data leaves your network'
+        desc: 'Zero internet calls and zero external APIs so sensitive institutional data never leaves your network.'
       },
       {
         title: 'Fast Local Search',
-        desc: 'Embedded FAISS & ChromaDB semantic search with exact citations'
+        desc: 'Sub-150ms local vector retrieval returning exact cited passages directly on campus storage.'
       },
       {
         title: 'Docs, Diagrams & Audio',
-        desc: 'Unified search across research PDFs, schematics, and lecture audio'
+        desc: 'Unified search across research PDFs, technical schematics, and recorded lecture or symposium audio.'
+      },
+      {
+        title: 'Campus-Contained Privacy',
+        desc: 'Encrypted local knowledge indices and isolated workstation deployment built for confidential R&D labs.'
       }
     ],
     metrics: [
       { value: '100%', label: 'Offline Data Privacy', cobalt: false },
       { value: '< 150 ms', label: 'Local Semantic Retrieval', cobalt: true },
       { value: 'Tri-Modal', label: 'PDF · CAD · Audio Archive', cobalt: false }
+    ]
+  },
+
+  examveriq: {
+    id: 'examveriq',
+    badge: 'Unified Exam Lifecycle · Partnered Platform',
+    icon: SITE.logos.examveriqIcon,
+    name: 'Examveriq',
+    nameAccent: '',
+    tagline: 'Intelligence in Every Assessment · Exam Generation, Delivery & Evaluation',
+    description:
+      'A unified AI-enabled assessment platform for students, faculty, and institutions covering question generation, structured exam delivery, evaluation, and academic reporting. Combines local Ollama RAG inference with strict role-based oversight so faculty control approvals, criteria, and final published marks.',
+    highlights: [
+      {
+        title: 'Local AI Paper Generation',
+        desc: 'Generates syllabus-aligned question drafts in English, Hindi, and Gujarati using local Ollama inference.'
+      },
+      {
+        title: 'Question Bank & Blueprints',
+        desc: 'Organize reusable question banks with configurable marks, difficulty, and subpart patterns.'
+      },
+      {
+        title: '6-Stage Exam Lifecycle',
+        desc: 'Prepare, Generate, Validate, Deliver, Evaluate, and Publish with independent academic review.'
+      },
+      {
+        title: 'Role-Scoped Portals & Reports',
+        desc: 'Dedicated access for Students, Faculty, Institution Admins, and Super Admins with marks analytics.'
+      }
     ],
-    specs: [
-      { key: 'Hosting', val: 'On-Premise Workstation' },
-      { key: 'Supported Input', val: 'PDF, DOCX, Schematics, Audio' }
+    metrics: [
+      { value: '6 Stages', label: 'Prepare · Generate · Validate · Deliver · Evaluate · Publish', cobalt: false },
+      { value: 'Local Ollama', label: 'On-Premise RAG · No External AI Keys', cobalt: true },
+      { value: '4 Portals', label: 'Student · Faculty · Institution Admin · Super Admin', cobalt: false }
     ]
   },
 

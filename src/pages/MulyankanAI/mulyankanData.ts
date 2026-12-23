@@ -147,7 +147,7 @@ export const MULYANKAN_DATA = {
     {
       num: 'Stage 04',
       title: 'Faculty Moderation & Insights',
-      desc: '1-click score approval or override, detailed student scorecards and faculty cohort analytics, and direct Google Drive / Excel export.'
+      desc: '1-click score approval or override, detailed student scorecards and faculty cohort analytics, and clean Excel report export.'
     }
   ],
 
@@ -161,7 +161,7 @@ export const MULYANKAN_DATA = {
     { num: '07 / Student Insights', title: 'Question-Wise Scorecards & Concept Gaps', desc: 'Delivers clear student insights with question-level feedback, visual performance bars, and improvement cues.' },
     { num: '08 / Faculty Insights', title: 'Class & Cohort Academic Analytics', desc: 'Surfaces topic mastery trends, question difficulty distribution, and batch-wide evaluation consistency (95.6%).' },
     { num: '09 / Governance', title: 'Role-Based Institutional Portals', desc: 'Dedicated workflows for Universities, COE, Departments (HOD), Faculty, Moderators, and Coaching Educators.' },
-    { num: '10 / Privacy & Export', title: 'Zero AI Training & Google Drive Export', desc: 'AI models never train on student scripts; export verified marksheets and reports directly to Google Drive or Excel.' }
+    { num: '10 / Privacy & Export', title: 'Isolated Campus Data & Report Export', desc: 'Keeps student scripts isolated per institution and exports verified marksheets and analytics cleanly to Excel.' }
   ],
 
   segments: [

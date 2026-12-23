@@ -7,9 +7,116 @@ import { ArrowDownIcon, ArrowRightIcon, ArrowUpRightIcon } from '../../component
 import { PRODUCTS_DATA } from './productsData';
 import './Products.css';
 
+interface FlagshipSectionProps {
+  product: {
+    id: string;
+    badge: string;
+    icon: string;
+    name: string;
+    nameAccent: string;
+    tagline: string;
+    description: string;
+    highlights: Array<{ title: string; desc: string }>;
+    metrics: Array<{ value: string; label: string; cobalt: boolean }>;
+  };
+  surface: 'paper' | 'slate';
+  darkIcon?: boolean;
+  metricsLabel: string;
+  cta: {
+    label: string;
+    href?: string;
+    to?: string;
+    external?: boolean;
+  };
+}
+
+function FlagshipProductSection({
+  product,
+  surface,
+  darkIcon = false,
+  metricsLabel,
+  cta
+}: FlagshipSectionProps) {
+  const isPaperSection = surface === 'paper';
+
+  return (
+    <section id={product.id} className={`jt-section surface-${surface}`} data-header-theme="light">
+      <div className="jt-container">
+        <div className="jt-split-12">
+          <div className="jt-span-7">
+            <div className="reveal-rows">
+              <span className="font-mono-kicker jt-kicker">{product.badge}</span>
+
+              <div className="product-header-lockup">
+                <img
+                  src={product.icon}
+                  alt={`${product.name}${product.nameAccent ? ` ${product.nameAccent}` : ''}`}
+                  className={`product-icon-box${darkIcon ? ' is-dark' : ''}`}
+                />
+                <div>
+                  <h2 className="jt-heading-xl" style={{ marginBottom: 0 }}>
+                    {product.name}
+                    {product.nameAccent ? (
+                      <>
+                        {' '}
+                        <span className="heading-accent">{product.nameAccent}</span>
+                      </>
+                    ) : null}
+                  </h2>
+                  <span className="product-subtag">{product.tagline}</span>
+                </div>
+              </div>
+
+              <p className="jt-lead" style={{ maxWidth: '42rem' }}>
+                {product.description}
+              </p>
+            </div>
+
+            <div className="product-features-grid reveal-rows">
+              {product.highlights.map((item) => (
+                <div key={item.title} className="product-feature-card">
+                  <span className="product-spec-title">{item.title}</span>
+                  <span className="product-spec-desc">{item.desc}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="product-actions reveal-rows">
+              <CapsuleButton variant="ink" size="sm" href={cta.href} to={cta.to} external={cta.external}>
+                <span>{cta.label}</span>
+                {cta.external ? <ArrowUpRightIcon /> : <ArrowRightIcon />}
+              </CapsuleButton>
+            </div>
+          </div>
+
+          <div
+            className={`jt-span-5 metrics-card metrics-sticky reveal-rows ${isPaperSection ? 'is-slate' : 'is-white'}`}
+          >
+            <span
+              className="font-mono-kicker"
+              style={{ color: 'var(--jt-ink-subtle)', display: 'block', marginBottom: '1.5rem' }}
+            >
+              {metricsLabel}
+            </span>
+
+            <div className="metrics-stack reveal-rows">
+              {product.metrics.map((m) => (
+                <div key={m.label}>
+                  <div className={`metric-big-val${m.cobalt ? ' is-cobalt' : ''}`}>{m.value}</div>
+                  <div className="font-mono-kicker metric-big-label">{m.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function Products() {
   usePageMeta(PRODUCTS_DATA.meta);
-  const { mulyankan, mira, configurableIntro, configurableProducts, ctaBand } = PRODUCTS_DATA;
+  const { mulyankan, mira, examveriq, configurableIntro, configurableProducts, ctaBand } = PRODUCTS_DATA;
 
   return (
     <>
@@ -36,141 +143,42 @@ export function Products() {
       />
 
       {/* Product 01: Mulyankan AI */}
-      <section id={mulyankan.id} className="jt-section surface-paper" data-header-theme="light">
-        <div className="jt-container">
-          <div className="jt-split-12">
-            <div className="jt-span-7">
-              <div className="reveal-rows">
-                <span className="font-mono-kicker jt-kicker">{mulyankan.badge}</span>
+      <FlagshipProductSection
+        product={mulyankan}
+        surface="paper"
+        metricsLabel="Validated Metrics & Execution"
+        cta={{
+          label: `Launch Portal (${SITE.mulyankanDisplayHost})`,
+          href: SITE.mulyankanUrl,
+          external: true
+        }}
+      />
 
-                <div className="product-header-lockup">
-                  <img src={mulyankan.icon} alt={`${mulyankan.name} ${mulyankan.nameAccent}`} className="product-icon-box" />
-                  <div>
-                    <h2 className="jt-heading-xl" style={{ marginBottom: 0 }}>
-                      {mulyankan.name} <span className="heading-accent">{mulyankan.nameAccent}</span>
-                    </h2>
-                    <span className="product-subtag">{mulyankan.tagline}</span>
-                  </div>
-                </div>
+      {/* Product 02: Examveriq */}
+      <FlagshipProductSection
+        product={examveriq}
+        surface="slate"
+        metricsLabel="Architecture & Lifecycle"
+        cta={{
+          label: 'Request Examveriq Demo',
+          to: '/contact?product=examveriq'
+        }}
+      />
 
-                <p className="jt-lead" style={{ maxWidth: '42rem' }}>
-                  {mulyankan.description}
-                </p>
-              </div>
+      {/* Product 03: MIRA Workstation */}
+      <FlagshipProductSection
+        product={mira}
+        surface="paper"
+        darkIcon
+        metricsLabel="Validated Metrics & Execution"
+        cta={{
+          label: 'Request Workstation Pilot',
+          to: '/contact?product=mira'
+        }}
+      />
 
-              <div className="jt-divide-list product-spec-list reveal-rows">
-                {mulyankan.highlights.map((item) => (
-                  <div key={item.title} className="jt-divide-item product-spec-row">
-                    <span className="product-spec-title">{item.title}</span>
-                    <span className="product-spec-desc">{item.desc}</span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="product-actions reveal-rows">
-                <CapsuleButton variant="ink" size="sm" href={SITE.mulyankanUrl} external>
-                  <span>Launch Portal ({SITE.mulyankanDisplayHost})</span>
-                  <ArrowUpRightIcon />
-                </CapsuleButton>
-              </div>
-            </div>
-
-            <div className="jt-span-5 reveal-on-scroll reveal-right metrics-card is-slate">
-              <span className="font-mono-kicker" style={{ color: 'var(--jt-ink-subtle)', display: 'block', marginBottom: '1.5rem' }}>
-                Validated Metrics &amp; Execution
-              </span>
-
-              <div className="metrics-stack reveal-rows">
-                {mulyankan.metrics.map((m) => (
-                  <div key={m.label}>
-                    <div className={`metric-big-val${m.cobalt ? ' is-cobalt' : ''}`}>{m.value}</div>
-                    <div className="font-mono-kicker metric-big-label">{m.label}</div>
-                  </div>
-                ))}
-              </div>
-
-              <dl className="spec-dl reveal-rows">
-                {mulyankan.specs.map((spec) => (
-                  <div key={spec.key} className="spec-dl-row">
-                    <dt className="font-mono-kicker">{spec.key}</dt>
-                    <dd>{spec.val}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Product 02: MIRA Workstation */}
-      <section id={mira.id} className="jt-section surface-slate" data-header-theme="light">
-        <div className="jt-container">
-          <div className="jt-split-12">
-            <div className="jt-span-5 jt-order-1 reveal-on-scroll reveal-left metrics-card is-white">
-              <span className="font-mono-kicker" style={{ color: 'var(--jt-ink-subtle)', display: 'block', marginBottom: '1.5rem' }}>
-                Validated Metrics &amp; Execution
-              </span>
-
-              <div className="metrics-stack reveal-rows">
-                {mira.metrics.map((m) => (
-                  <div key={m.label}>
-                    <div className={`metric-big-val${m.cobalt ? ' is-cobalt' : ''}`}>{m.value}</div>
-                    <div className="font-mono-kicker metric-big-label">{m.label}</div>
-                  </div>
-                ))}
-              </div>
-
-              <dl className="spec-dl reveal-rows">
-                {mira.specs.map((spec) => (
-                  <div key={spec.key} className="spec-dl-row">
-                    <dt className="font-mono-kicker">{spec.key}</dt>
-                    <dd>{spec.val}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-
-            <div className="jt-span-7 jt-order-2">
-              <div className="reveal-rows">
-                <span className="font-mono-kicker jt-kicker">{mira.badge}</span>
-
-                <div className="product-header-lockup">
-                  <img src={mira.icon} alt={`${mira.name} ${mira.nameAccent}`} className="product-icon-box is-dark" />
-                  <div>
-                    <h2 className="jt-heading-xl" style={{ marginBottom: 0 }}>
-                      {mira.name} <span className="heading-accent">{mira.nameAccent}</span>
-                    </h2>
-                    <span className="product-subtag">{mira.tagline}</span>
-                  </div>
-                </div>
-
-                <p className="jt-lead" style={{ maxWidth: '42rem' }}>
-                  {mira.description}
-                </p>
-              </div>
-
-              <div className="jt-divide-list product-spec-list reveal-rows">
-                {mira.highlights.map((item) => (
-                  <div key={item.title} className="jt-divide-item product-spec-row">
-                    <span className="product-spec-title">{item.title}</span>
-                    <span className="product-spec-desc">{item.desc}</span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="product-actions reveal-rows">
-                <CapsuleButton variant="ink" size="sm" to="/contact?product=mira">
-                  <span>Request Workstation Pilot</span>
-                  <ArrowRightIcon />
-                </CapsuleButton>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Section 3: Configurable Platforms (Alternating Left/Right Visual Showcase) */}
-      <section id="platforms" className="jt-section surface-paper" data-header-theme="light">
+      {/* Section 4: Configurable Platforms (Alternating Left/Right Visual Showcase) */}
+      <section id="platforms" className="jt-section surface-slate" data-header-theme="light">
         <div className="jt-container">
           <div className="configurable-header reveal-rows">
             <span className="font-mono-kicker jt-kicker">{configurableIntro.kicker}</span>

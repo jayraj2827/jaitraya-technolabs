@@ -56,7 +56,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
     sections: [
       {
         heading: '1. Acceptance of Terms',
-        body: 'By accessing the Jaitraya TechnoLabs LLP website, you agree to these terms. Institutions deploying Mulyankan AI or MIRA Workstation are governed by their signed Master Services Agreements (MSAs).'
+        body: 'By accessing the Jaitraya TechnoLabs LLP website, you agree to these terms. Institutions deploying Mulyankan AI, Examveriq, or MIRA Workstation are governed by their signed Master Services Agreements (MSAs).'
       },
       {
         heading: '2. Intellectual Property Rights',
@@ -102,7 +102,7 @@ export const LEGAL_DOCUMENTS: Record<LegalSlug, LegalDocument> = {
       },
       {
         heading: '2. Operational & Commercial Scope',
-        body: 'Research, engineering, and institutional deployments for Mulyankan AI (https://mulyankanai.in/), MIRA Workstation, and custom architecture projects are maintained by Jaitraya TechnoLabs LLP.'
+        body: 'Research, engineering, and institutional deployments for Mulyankan AI (https://mulyankanai.in/), Examveriq, MIRA Workstation, and custom architecture projects are maintained or partnered by Jaitraya TechnoLabs LLP.'
       }
     ]
   }

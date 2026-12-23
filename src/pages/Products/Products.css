@@ -33,37 +33,60 @@
   margin-top: 0.2rem;
 }
 
-.product-spec-list {
-  margin-top: 1.75rem;
+.product-features-grid {
+  margin-top: 2rem;
   margin-bottom: 2.25rem;
-  max-width: 42rem;
-}
-
-.product-spec-row {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  padding-block: 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
 }
 
 @media (min-width: 640px) {
-  .product-spec-row {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1.5rem;
+  .product-features-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+.product-feature-card {
+  background-color: var(--jt-paper);
+  border: 1px solid var(--jt-border);
+  border-radius: var(--jt-radius-md);
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: transform 0.38s var(--jt-ease-out-expo),
+              border-color 0.28s var(--jt-ease-out-expo),
+              box-shadow 0.38s var(--jt-ease-out-expo);
+}
+
+.surface-paper .product-feature-card {
+  background-color: var(--jt-slate);
+}
+
+.product-feature-card:hover {
+  transform: translate3d(0, -4px, 0);
+  border-color: var(--jt-cobalt);
+  box-shadow: 0 18px 36px -14px rgba(32, 56, 100, 0.14);
 }
 
 .product-spec-title {
   font-family: var(--jt-font-display);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   font-weight: 700;
+  letter-spacing: -0.015em;
   color: var(--jt-ink);
+  line-height: 1.3;
+  transition: color 0.25s ease;
+}
+
+.product-feature-card:hover .product-spec-title {
+  color: var(--jt-cobalt);
 }
 
 .product-spec-desc {
   font-size: 0.875rem;
+  line-height: 1.6;
   color: var(--jt-ink-muted);
 }
 
@@ -78,6 +101,14 @@
   border-radius: 0.75rem;
   border: 1px solid var(--jt-border);
   padding: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .metrics-sticky {
+    position: sticky;
+    top: clamp(8.5rem, calc(50vh - 9.5rem), 15.5rem);
+    align-self: start;
+  }
 }
 
 .metrics-card.is-slate {
@@ -98,8 +129,6 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.5rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--jt-border);
 }
 
 .metric-big-val {
@@ -117,34 +146,6 @@
 .metric-big-label {
   color: var(--jt-ink-subtle);
   margin-top: 0.25rem;
-}
-
-.spec-dl {
-  margin: 0.5rem 0 0;
-  font-size: 0.875rem;
-}
-
-.spec-dl-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-block: 0.875rem;
-  border-top: 1px solid var(--jt-border);
-}
-
-.spec-dl-row:first-child {
-  border-top: none;
-}
-
-.spec-dl-row dt {
-  color: var(--jt-ink-subtle);
-}
-
-.spec-dl-row dd {
-  margin: 0;
-  font-weight: 500;
-  color: var(--jt-ink);
-  text-align: right;
 }
 
 /* Configurable Business Platforms: Ported Secondary Site CSS & Hover Transitions */

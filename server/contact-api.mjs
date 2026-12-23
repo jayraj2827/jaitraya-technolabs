@@ -8,6 +8,7 @@ import { createCaptchaEngine } from './captcha.mjs';
 
 export const INQUIRY_LABELS = {
   'mulyankan-pilot': 'Mulyankan AI · Institutional Examination Pilot',
+  'examveriq-pilot': 'Examveriq · Unified AI Assessment Platform',
   'mira-pilot': 'MIRA Workstation · Offline Research Deployment',
   ecommerce: 'E-commerce Solution · B2B & B2C Commerce',
   lms: 'Learning Management System · Education & Training',

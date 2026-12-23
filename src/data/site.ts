@@ -42,6 +42,7 @@ export interface SiteConfig {
     officialLight: string;
     mulyankanIcon: string;
     miraIcon: string;
+    examveriqIcon: string;
     cmxcixFavicon: string;
     cmxcixOfficial: string;
   };
@@ -83,6 +84,7 @@ export const SITE: SiteConfig = {
     officialLight: 'https://jaitrayatech.com/assets/images/logos/jaitraya-official-light.png',
     mulyankanIcon: '/assets/images/logos/mulyankan-icon.png',
     miraIcon: '/assets/images/logos/mira-icon.svg',
+    examveriqIcon: '/assets/images/logos/examveriq-icon.svg',
     cmxcixFavicon: '/assets/images/partners/cmxcix-favicon.png',
     cmxcixOfficial: '/assets/images/partners/cmxcix-technolabs-official.png'
   },
@@ -101,6 +103,7 @@ export const SITE: SiteConfig = {
 
   footerPlatforms: [
     { label: 'Mulyankan AI', to: '/products', scrollTo: 'mulyankan' },
+    { label: 'Examveriq', to: '/products', scrollTo: 'examveriq' },
     { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' }
   ],
 

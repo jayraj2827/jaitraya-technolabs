@@ -87,14 +87,15 @@ export const SOLUTIONS_DATA = {
         'Custom LLM-powered products, document search, and EdTech platforms that make work and learning faster—running reliably in the cloud or privately on your own infrastructure.',
       secondaryLinks: [
         { label: 'Mulyankan AI', to: '/products', scrollTo: 'mulyankan' },
+        { label: 'Examveriq', to: '/products', scrollTo: 'examveriq' },
         { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' },
         { label: 'Engineering Stack', to: '/technology' }
       ],
       items: [
         {
-          title: 'EdTech & Assessment Vision OCR',
+          title: 'EdTech, Question Generation & Assessment OCR',
           description:
-            'Handwritten answer-sheet reading, rubric alignment, and actionable student & faculty insights designed around real educators.'
+            'Syllabus-aligned AI paper generation (Examveriq), handwritten answer-sheet evaluation (Mulyankan AI), and actionable student & faculty insights.'
         },
         {
           title: 'Custom & Private LLM Systems',

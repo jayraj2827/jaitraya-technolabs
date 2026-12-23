@@ -49,7 +49,7 @@ export const HOME_DATA = {
   meta: {
     title: 'Jaitraya TechnoLabs LLP — Technology That Turns Ideas Into Real Impact',
     description:
-      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, and AI & EdTech platforms including Mulyankan AI and MIRA Workstation.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, and AI & EdTech platforms including Mulyankan AI, Examveriq, and MIRA Workstation.',
     canonicalPath: '/'
   },
 
@@ -64,6 +64,7 @@ export const HOME_DATA = {
     railLabel: 'Platforms',
     railLinks: [
       { label: 'Mulyankan AI', scrollTo: 'products-showcase' },
+      { label: 'Examveriq', to: '/products', scrollTo: 'examveriq' },
       { label: 'MIRA Workstation', to: '/products', scrollTo: 'mira' },
       { label: 'Services', scrollTo: 'core-disciplines' }
     ],
@@ -114,6 +115,33 @@ export const HOME_DATA = {
         scrollTo: 'mulyankan'
       },
       domainTag: 'Higher Education'
+    },
+    {
+      id: 'examveriq',
+      kicker: 'Intelligence in Every Assessment',
+      badgeType: 'pill',
+      badgeLabel: 'Local AI Lifecycle',
+      icon: SITE.logos.examveriqIcon,
+      iconBg: 'white',
+      title: 'Examveriq',
+      subtitle: 'Unified Examination Lifecycle & Local AI Platform',
+      description:
+        'AI-enabled examination platform covering syllabus-aligned paper generation (local Ollama RAG), structured exam delivery, objective & descriptive evaluation, and academic reporting—keeping faculty in control from draft to published results.',
+      metrics: [
+        { target: 6, decimals: 0, suffix: ' Stages', label: 'Prepare to Publish', accent: 'ink' },
+        { staticText: 'Local AI', label: 'Zero External API Keys', accent: 'cobalt' },
+        { target: 3, decimals: 0, suffix: '+ Languages', label: 'EN · HI · GU Drafts', accent: 'ink' }
+      ],
+      primaryCta: {
+        label: 'Request Examveriq Demo',
+        to: '/contact?product=examveriq'
+      },
+      secondaryCta: {
+        label: 'Specifications',
+        to: '/products',
+        scrollTo: 'examveriq'
+      },
+      domainTag: 'Institutions & Educators'
     },
     {
       id: 'mira',
