@@ -162,30 +162,30 @@
 }
 
 .header-on-light .nav-cta-pill {
-  --nav-cta-bg: #203864;
-  --nav-cta-gradient: linear-gradient(112deg, #172A4D 0%, #2C4A82 46%, #203864 54%, #203864 100%);
+  --nav-cta-bg: #024794;
+  --nav-cta-gradient: linear-gradient(112deg, #013670 0%, #0356B3 46%, #024794 54%, #024794 100%);
   --nav-cta-color: #FFFFFF;
-  --nav-cta-border: #203864;
-  --nav-cta-hover-bg: #2C4A82;
+  --nav-cta-border: #024794;
+  --nav-cta-hover-bg: #0356B3;
   --nav-cta-hover-color: #FFFFFF;
-  --nav-cta-hover-border: #2C4A82;
-  --nav-cta-hover-shadow: 0 10px 22px -8px rgba(32, 56, 100, 0.42);
+  --nav-cta-hover-border: #0356B3;
+  --nav-cta-hover-shadow: 0 10px 22px -8px rgba(2, 71, 148, 0.42);
   --nav-cta-sheen: rgba(255, 255, 255, 0.16);
-  --nav-cta-active-bg: #172A4D;
-  --nav-cta-active-border: #172A4D;
+  --nav-cta-active-bg: #013670;
+  --nav-cta-active-border: #013670;
 }
 
 .header-on-dark .nav-cta-pill {
   --nav-cta-bg: rgba(255, 255, 255, 0.08);
-  --nav-cta-gradient: linear-gradient(112deg, #203864 0%, #2C4A82 46%, rgba(255, 255, 255, 0.08) 54%, rgba(255, 255, 255, 0.08) 100%);
+  --nav-cta-gradient: linear-gradient(112deg, #024794 0%, #0356B3 46%, rgba(255, 255, 255, 0.08) 54%, rgba(255, 255, 255, 0.08) 100%);
   --nav-cta-color: #FFFFFF;
   --nav-cta-border: rgba(255, 255, 255, 0.22);
-  --nav-cta-hover-bg: #203864;
+  --nav-cta-hover-bg: #024794;
   --nav-cta-hover-color: #FFFFFF;
   --nav-cta-hover-border: rgba(255, 255, 255, 0.68);
-  --nav-cta-hover-shadow: 0 10px 24px -8px rgba(32, 56, 100, 0.56);
+  --nav-cta-hover-shadow: 0 10px 24px -8px rgba(2, 71, 148, 0.56);
   --nav-cta-sheen: rgba(255, 255, 255, 0.15);
-  --nav-cta-active-bg: #203864;
+  --nav-cta-active-bg: #024794;
   --nav-cta-active-border: rgba(255, 255, 255, 0.34);
 }
 

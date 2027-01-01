@@ -7,11 +7,16 @@ export interface HomeMetric {
   suffix?: string;
   staticText?: string;
   label: string;
+  sublabel: string;
   accent: 'ink' | 'cobalt';
 }
 
 export interface ProductSlideItem {
   id: string;
+  index: string;
+  shortName: string;
+  statusLabel: string;
+  statusTone: 'live' | 'dev' | 'appliance';
   kicker: string;
   badgeType: 'link' | 'pill';
   badgeLabel: string;
@@ -19,6 +24,7 @@ export interface ProductSlideItem {
   icon: string;
   iconBg: 'white' | 'black';
   title: string;
+  titleAccent?: string;
   subtitle: string;
   description: string;
   metrics: HomeMetric[];
@@ -89,20 +95,25 @@ export const HOME_DATA = {
   slides: [
     {
       id: 'mulyankan',
-      kicker: 'Live · Student & Faculty Insights',
+      index: '01',
+      shortName: 'Mulyankan AI',
+      statusLabel: 'Live Platform',
+      statusTone: 'live',
+      kicker: '',
       badgeType: 'link',
       badgeLabel: SITE.mulyankanDisplayHost,
       badgeHref: SITE.mulyankanUrl,
       icon: SITE.logos.mulyankanIcon,
-      iconBg: 'white',
-      title: 'Mulyankan AI',
+      iconBg: 'black',
+      title: 'Mulyankan',
+      titleAccent: 'AI',
       subtitle: 'Live Automated Assessment & Academic Insights Platform',
       description:
         'Live in production for universities, colleges, and coaching institutes. Digitize handwritten answer scripts across 10+ languages, deliver question-level insights for students and cohort analytics for faculty, and keep final grading authority in educator hands.',
       metrics: [
-        { staticText: '1 Lakh+', label: 'Pages Evaluated', accent: 'ink' },
-        { target: 120, decimals: 0, suffix: '+', label: 'Subjects Evaluated', accent: 'cobalt' },
-        { target: 100, decimals: 0, suffix: '%', label: 'Student Insights', accent: 'ink' }
+        { staticText: '1 Lakh+', label: 'Pages Evaluated', sublabel: '5,000+ answer sheets', accent: 'ink' },
+        { target: 120, decimals: 0, suffix: '+', label: 'Subjects Evaluated', sublabel: '100% student insights', accent: 'cobalt' },
+        { target: 95.6, decimals: 1, suffix: '%', label: 'Consistency', sublabel: '95.0% OCR accuracy', accent: 'ink' }
       ],
       primaryCta: {
         label: `Launch Portal (${SITE.mulyankanDisplayHost})`,
@@ -118,6 +129,10 @@ export const HOME_DATA = {
     },
     {
       id: 'examveriq',
+      index: '02',
+      shortName: 'Examveriq',
+      statusLabel: 'Partnered Platform',
+      statusTone: 'appliance',
       kicker: 'Intelligence in Every Assessment',
       badgeType: 'pill',
       badgeLabel: 'Local AI Lifecycle',
@@ -126,11 +141,11 @@ export const HOME_DATA = {
       title: 'Examveriq',
       subtitle: 'Unified Examination Lifecycle & Local AI Platform',
       description:
-        'AI-enabled examination platform covering syllabus-aligned paper generation (local Ollama RAG), structured exam delivery, objective & descriptive evaluation, and academic reporting—keeping faculty in control from draft to published results.',
+        'AI-enabled examination platform covering syllabus-aligned paper generation using local AI, structured exam delivery, objective & descriptive evaluation, and academic reporting—keeping faculty in control from draft to published results.',
       metrics: [
-        { target: 6, decimals: 0, suffix: ' Stages', label: 'Prepare to Publish', accent: 'ink' },
-        { staticText: 'Local AI', label: 'Zero External API Keys', accent: 'cobalt' },
-        { target: 3, decimals: 0, suffix: '+ Languages', label: 'EN · HI · GU Drafts', accent: 'ink' }
+        { target: 6, decimals: 0, suffix: ' Stages', label: 'Prepare to Publish', sublabel: 'Structured exam workflow', accent: 'ink' },
+        { staticText: 'Local AI', label: 'Zero External API Keys', sublabel: 'Private institutional execution', accent: 'cobalt' },
+        { target: 3, decimals: 0, suffix: '+ Languages', label: 'EN · HI · GU Drafts', sublabel: 'Multilingual paper creation', accent: 'ink' }
       ],
       primaryCta: {
         label: 'Request Examveriq Demo',
@@ -145,19 +160,23 @@ export const HOME_DATA = {
     },
     {
       id: 'mira',
+      index: '03',
+      shortName: 'MIRA Workstation',
+      statusLabel: 'Offline Appliance',
+      statusTone: 'appliance',
       kicker: 'Offline Research Appliance',
       badgeType: 'pill',
       badgeLabel: '100% Offline',
       icon: SITE.logos.miraIcon,
       iconBg: 'black',
       title: 'MIRA Workstation',
-      subtitle: 'Multimodal Institutional Research Appliance',
+      subtitle: 'Private Institutional Research Appliance',
       description:
-        'Self-contained offline workstation built for research labs and confidential archives. Searches papers, technical schematics, and recorded talks locally so sensitive knowledge never leaves your campus.',
+        'Self-contained offline workstation built for research institutes, universities, and organizations with confidential archives. Search papers, technical schematics, and recorded talks locally so private knowledge never leaves your premises.',
       metrics: [
-        { target: 100, decimals: 0, suffix: '%', label: 'Offline Privacy', accent: 'ink' },
-        { target: 150, decimals: 0, prefix: '< ', suffix: ' ms', label: 'Local Vector Search', accent: 'cobalt' },
-        { staticText: 'Tri-Modal', label: 'Docs · Visuals · Audio', accent: 'ink' }
+        { target: 100, decimals: 0, suffix: '%', label: 'Offline Privacy', sublabel: 'Zero cloud or external API calls', accent: 'ink' },
+        { staticText: 'Institutions', label: 'Research & Universities', sublabel: 'Built for labs & academic teams', accent: 'cobalt' },
+        { staticText: 'Any Org', label: 'Private Archives', sublabel: 'Confidential internal knowledge', accent: 'ink' }
       ],
       primaryCta: {
         label: 'Request Workstation Pilot',
@@ -168,7 +187,7 @@ export const HOME_DATA = {
         to: '/products',
         scrollTo: 'mira'
       },
-      domainTag: 'Private Research Enclave'
+      domainTag: 'Research & Private Archives'
     }
   ] as ProductSlideItem[],
 

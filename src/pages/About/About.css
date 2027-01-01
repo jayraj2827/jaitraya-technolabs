@@ -44,7 +44,7 @@
 .promise-card:hover {
   transform: translate3d(0, -4px, 0);
   border-color: var(--jt-cobalt);
-  box-shadow: 0 14px 30px -12px rgba(32, 56, 100, 0.12);
+  box-shadow: 0 14px 30px -12px rgba(2, 71, 148, 0.12);
 }
 
 .promise-card-title {
@@ -262,7 +262,7 @@
 
 .process-step-card:hover {
   transform: translate3d(0, -4px, 0);
-  box-shadow: 0 12px 26px -10px rgba(32, 56, 100, 0.12);
+  box-shadow: 0 12px 26px -10px rgba(2, 71, 148, 0.12);
 }
 
 .process-step-num {
@@ -271,7 +271,7 @@
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.02em;
-  color: rgba(32, 56, 100, 0.28);
+  color: rgba(2, 71, 148, 0.28);
   margin-bottom: 0.6rem;
 }
 

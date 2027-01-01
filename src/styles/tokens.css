@@ -1,7 +1,7 @@
 /**
  * Jaitraya TechnoLabs — Global Design Tokens
  * Single source of truth for palette, typography, spacing, surfaces, and easing.
- * Derived directly from official Jaitraya brand marks (#203864 / #000000 / #FFFFFF).
+ * Derived directly from official Jaitraya brand marks (#024794 / #000000 / #FFFFFF).
  */
 
 :root {
@@ -15,11 +15,11 @@
   --jt-border-dark: rgba(255, 255, 255, 0.10);
 
   /* Brand & Accent */
-  --jt-cobalt: #203864;
-  --jt-cobalt-hover: #2C4A82;
-  --jt-cobalt-accent: #2B4D8A;
-  --jt-navy: #203864;
-  --jt-cobalt-tint: rgba(220, 228, 243, 0.72);
+  --jt-cobalt: #024794;
+  --jt-cobalt-hover: #0356B3;
+  --jt-cobalt-accent: #0462CC;
+  --jt-navy: #024794;
+  --jt-cobalt-tint: rgba(2, 71, 148, 0.09);
   --jt-mira: #3B387E;
   --jt-mira-tint: #F5F4FA;
   --jt-success: #059669;

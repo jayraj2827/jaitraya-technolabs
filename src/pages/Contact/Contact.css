@@ -141,7 +141,7 @@
   outline: none;
   background-color: var(--jt-paper);
   border-color: var(--jt-cobalt);
-  box-shadow: 0 0 0 3px rgba(32, 56, 100, 0.14);
+  box-shadow: 0 0 0 3px rgba(2, 71, 148, 0.16);
 }
 
 .contact-textarea {
@@ -293,7 +293,7 @@
 }
 
 .desk-pill {
-  background-color: rgba(220, 228, 243, 0.75);
+  background-color: rgba(2, 71, 148, 0.09);
   color: var(--jt-cobalt);
   padding: 0.3rem 0.8rem;
   border-radius: 9999px;
@@ -322,7 +322,7 @@
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 0.5rem;
-  background-color: rgba(220, 228, 243, 0.75);
+  background-color: rgba(2, 71, 148, 0.09);
   color: var(--jt-cobalt);
   display: flex;
   align-items: center;

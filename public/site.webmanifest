@@ -1,0 +1,16 @@
+{
+  "name": "Jaitraya TechnoLabs LLP",
+  "short_name": "Jaitraya",
+  "description": "Custom software, mobile and web applications, and AI & EdTech platforms.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0C10",
+  "theme_color": "#0A0C10",
+  "icons": [
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

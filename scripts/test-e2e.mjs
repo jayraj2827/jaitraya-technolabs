@@ -74,10 +74,10 @@ test('Tier 1', 'Zero Tailwind CDN anywhere in dist/ HTML', () => {
   }
 });
 
-test('Tier 1', 'Global CSS foundation & brand blue token #203864 intact', () => {
+test('Tier 1', 'Global CSS foundation & brand blue token #024794 intact', () => {
   const tokens = readSrc('styles/tokens.css');
-  assert.ok(tokens.includes('--jt-cobalt: #203864'));
-  assert.ok(tokens.includes('--jt-cobalt-hover: #2C4A82'));
+  assert.ok(tokens.includes('--jt-cobalt: #024794'));
+  assert.ok(tokens.includes('--jt-cobalt-hover: #0356B3'));
   assert.ok(tokens.includes('--jt-obsidian: #000000'));
 });
 

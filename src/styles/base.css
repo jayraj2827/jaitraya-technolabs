@@ -262,7 +262,7 @@ button {
 .jt-badge-active {
   color: var(--jt-cobalt);
   background-color: var(--jt-cobalt-tint);
-  border-color: rgba(32, 56, 100, 0.2);
+  border-color: rgba(2, 71, 148, 0.22);
 }
 
 .jt-badge-mira {
