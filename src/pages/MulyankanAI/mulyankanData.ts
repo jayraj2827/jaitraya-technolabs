@@ -95,7 +95,7 @@ export const MULYANKAN_DATA = {
   meta: {
     title: 'Mulyankan AI — Live Automated Assessment & Academic Insights | Jaitraya TechnoLabs LLP',
     description:
-      'Live at mulyankanai.in: Mulyankan AI digitizes handwritten exam scripts across 10+ languages, generates student and faculty insights, and keeps final grading control in educator hands.',
+      'Live at mulyankanai.in: Mulyankan AI digitizes handwritten scripts in 10+ languages with student & faculty insights and full educator moderation.',
     canonicalPath: '/mulyankan-ai'
   },
 

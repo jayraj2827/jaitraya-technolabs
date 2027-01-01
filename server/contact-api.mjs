@@ -124,6 +124,7 @@ function setSecurityHeaders(res, extra = {}) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'DENY');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow, noarchive');
   res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
   for (const [k, v] of Object.entries(extra)) {
     res.setHeader(k, v);

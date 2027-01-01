@@ -49,7 +49,7 @@ export const HOME_DATA = {
   meta: {
     title: 'Jaitraya TechnoLabs LLP — Technology That Turns Ideas Into Real Impact',
     description:
-      'Jaitraya TechnoLabs LLP builds custom software, mobile and web applications, and AI & EdTech platforms including Mulyankan AI, Examveriq, and MIRA Workstation.',
+      'Jaitraya TechnoLabs LLP builds custom software, mobile and web apps, and AI & EdTech platforms like Mulyankan AI, Examveriq, and MIRA Workstation.',
     canonicalPath: '/'
   },
 

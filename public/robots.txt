@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
+Allow: /products
+Allow: /solutions
+Allow: /about
+Allow: /contact
+Allow: /mulyankan-ai
+Allow: /mira
+Allow: /technology
+Allow: /assets/
+Allow: /og-image.png
+Allow: /llms.txt
+Allow: /favicon.ico
+Allow: /favicon.svg
+Allow: /favicon-16x16.png
+Allow: /favicon-32x32.png
+Allow: /apple-touch-icon.png
+Disallow: /api/
+Disallow: /legal/
 
 Sitemap: https://jaitrayatech.com/sitemap.xml

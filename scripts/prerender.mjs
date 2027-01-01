@@ -19,7 +19,9 @@ function escapeHtmlAttr(str) {
 function injectRouteMeta(html, route) {
   const canonicalPath = route.url === '/' ? '/' : route.url;
   const canonicalUrl = `https://jaitrayatech.com${canonicalPath}`;
-  const robots = route.noindex ? 'noindex, follow' : 'index, follow';
+  const robots = route.noindex
+    ? 'noindex, nofollow'
+    : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtmlAttr(route.title)}</title>`)
@@ -46,6 +48,18 @@ function injectRouteMeta(html, route) {
     .replace(
       /<meta property="og:url" content="[^"]*">/,
       `<meta property="og:url" content="${canonicalUrl}">`
+    )
+    .replace(
+      /<meta name="twitter:title" content="[^"]*">/,
+      `<meta name="twitter:title" content="${escapeHtmlAttr(route.title)}">`
+    )
+    .replace(
+      /<meta name="twitter:description" content="[^"]*">/,
+      `<meta name="twitter:description" content="${escapeHtmlAttr(route.description)}">`
+    )
+    .replace(
+      /<meta name="twitter:url" content="[^"]*">/,
+      `<meta name="twitter:url" content="${canonicalUrl}">`
     );
 }
 

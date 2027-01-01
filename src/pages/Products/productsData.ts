@@ -16,7 +16,7 @@ export const PRODUCTS_DATA = {
   meta: {
     title: 'Products — Jaitraya TechnoLabs LLP | Mulyankan AI, Examveriq, MIRA & Business Platforms',
     description:
-      'Flagship AI platforms (Mulyankan AI, Examveriq, and MIRA Workstation) alongside configurable enterprise solutions including E-commerce, Learning Management System (LMS), and Point of Sale (POS).',
+      'Explore Mulyankan AI, Examveriq, and MIRA Workstation alongside configurable E-commerce, Learning Management System (LMS), and Point of Sale platforms.',
     canonicalPath: '/products'
   },
 

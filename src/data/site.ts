@@ -40,6 +40,7 @@ export interface SiteConfig {
     headerDark: string;
     headerLight: string;
     officialLight: string;
+    ogImage: string;
     mulyankanIcon: string;
     miraIcon: string;
     examveriqIcon: string;
@@ -82,6 +83,7 @@ export const SITE: SiteConfig = {
     headerDark: '/assets/images/logos/jt-mark-dark.png',
     headerLight: '/assets/images/logos/jt-mark-light.png',
     officialLight: 'https://jaitrayatech.com/assets/images/logos/jaitraya-official-light.png',
+    ogImage: 'https://jaitrayatech.com/og-image.png',
     mulyankanIcon: '/assets/images/logos/mulyankan-icon.png',
     miraIcon: '/assets/images/logos/mira-icon.svg',
     examveriqIcon: '/assets/images/logos/examveriq-icon.svg',
